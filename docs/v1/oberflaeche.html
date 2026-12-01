@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oberfläche und Bedienung – Siphunix Design-Dokument</title>
+<meta name="description" content="HUD, Menüs, Werkbuch, Karte, Tastenbelegung, Einstellungen und Barrierefreiheit.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a class="aktiv" aria-current="page" href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="oberflaeche-und-bedienung">Oberfläche und Bedienung</h1><p class="kapitel-meta">Gestaltung · Kapitel 19</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#grundsatz">Grundsatz</a></li><li><a href="#gestaltung">Gestaltung</a></li><li><a href="#hud-anzeige-im-spiel">HUD (Anzeige im Spiel)</a></li><li><a href="#fenster-und-buecher">Fenster und Bücher</a></li><li><a href="#tastenbelegung-standard">Tastenbelegung (Standard)</a></li><li><a href="#werkstatt-bedienung">Werkstatt-Bedienung</a></li><li><a href="#karte">Karte</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#barrierefreiheit">Barrierefreiheit</a></li><li><a href="#erste-schritte-einfuehrung">Erste Schritte (Einführung)</a></li><li><a href="#demo-umfang">Demo-Umfang</a></li><li><a href="#entscheidungen">Entscheidungen</a></li><li><a href="#offene-fragen">Offene Fragen</a></li></ul></details>
+<h2 id="grundsatz">Grundsatz</h2>
+<p><strong>So wenig wie möglich auf dem Bildschirm, so viel wie nötig.</strong> Die Welt ist schön, sie soll man sehen. Anzeigen erscheinen, wenn sie gebraucht werden, und verschwinden danach.</p>
+<h2 id="gestaltung">Gestaltung</h2>
+<ul>
+<li><strong>Farben:</strong> Dunkles Navy (Hintergrund von Fenstern), Gold (Rahmen, Überschriften, wichtige Knöpfe), warmes Weiß (Text), Pergament (Bücher, Tagebuch).</li>
+<li><strong>Schrift:</strong> Eine Schrift mit Charakter für Überschriften (z. B. Cinzel), eine gut lesbare für Text (z. B. Nunito Sans). Beide mit freier Lizenz (SIL Open Font License).</li>
+<li><strong>Rahmen:</strong> Wie geschmiedetes Eisen mit kleinen Nieten in den Ecken.</li>
+<li><strong>Symbole:</strong> Einheitlicher Stil, einfache Formen, einfarbig.</li>
+</ul>
+<h2 id="hud-anzeige-im-spiel">HUD (Anzeige im Spiel)</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Ort</th>
+<th>Wann sichtbar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Leben, Ausdauer</td>
+<td>Unten links, schmale Balken</td>
+<td>Immer im Kampf, sonst nur wenn nicht voll</td>
+</tr>
+<tr>
+<td>Wärme, Sättigung</td>
+<td>Kleine Symbole neben den Balken</td>
+<td>Nur wenn niedrig</td>
+</tr>
+<tr>
+<td>Kompass</td>
+<td>Oben Mitte, schmal</td>
+<td>Draußen</td>
+</tr>
+<tr>
+<td>Aktueller Auftrag</td>
+<td>Rechts, 1–2 Zeilen</td>
+<td>Abschaltbar</td>
+</tr>
+<tr>
+<td>Schnellleiste (Q/E/R, Gegenstände 1–4)</td>
+<td>Unten Mitte</td>
+<td>Im Kampf und mit gezogener Waffe</td>
+</tr>
+<tr>
+<td>Geld</td>
+<td>Nur im Rucksack und beim Handeln</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Uhrzeit und Wetter</td>
+<td>Kleines Symbol am Kompass</td>
+<td>Draußen</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>In der Werkstatt</strong> verschwindet fast alles. Stattdessen:
+- Hitze des Werkstücks (optional als Zahl, sonst nur Farbe).
+- Takt-Anzeige (optional).
+- Sollform als feine Linie auf dem Werkstück.
+- Ausdauer, wenn sie sinkt.</p>
+<h2 id="fenster-und-buecher">Fenster und Bücher</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Taste</th>
+<th>Fenster</th>
+<th>Inhalt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>I</strong></td>
+<td>Rucksack</td>
+<td>Gegenstände nach Gewicht, Sortieren, Vergleich mit Ausrüstung</td>
+</tr>
+<tr>
+<td><strong>C</strong></td>
+<td>Charakter</td>
+<td>Ausrüstung am Körper, Werte, Fertigkeiten, Titel</td>
+</tr>
+<tr>
+<td><strong>B</strong></td>
+<td><strong>Werkbuch</strong></td>
+<td>Bekannte Rezepte, Entdeckungen, Notizen zu Materialien, Glüh- und Anlauffarben-Tafel</td>
+</tr>
+<tr>
+<td><strong>J</strong></td>
+<td>Tagebuch</td>
+<td>Aufträge (aktiv, erledigt), Geschichte, Figuren, Gerüchte</td>
+</tr>
+<tr>
+<td><strong>M</strong></td>
+<td>Karte</td>
+<td>Weltkarte mit Wärmekarte, besuchte Orte, eigene Markierungen</td>
+</tr>
+<tr>
+<td><strong>G</strong></td>
+<td>Gilde</td>
+<td>Mitglieder, Kasse, Lager, Aufträge</td>
+</tr>
+<tr>
+<td><strong>P</strong></td>
+<td>Gruppe</td>
+<td>Mitglieder, Einladen</td>
+</tr>
+<tr>
+<td><strong>Esc</strong></td>
+<td>Menü</td>
+<td>Einstellungen, Speichern (Demo), Beenden</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Bücher sehen aus wie Bücher:</strong> Werkbuch und Tagebuch sind Pergamentseiten mit Zeichnungen, die beim Umblättern wechseln. Trotzdem gibt es eine <strong>Suche</strong> und <strong>Filter</strong>, weil Bedienbarkeit wichtiger ist als Stil.</p>
+<h2 id="tastenbelegung-standard">Tastenbelegung (Standard)</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Taste</th>
+<th>Aktion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W A S D</td>
+<td>Laufen</td>
+</tr>
+<tr>
+<td>Umschalt</td>
+<td>Rennen</td>
+</tr>
+<tr>
+<td>Leertaste</td>
+<td>Springen / Ausweichen</td>
+</tr>
+<tr>
+<td>E</td>
+<td>Benutzen, Sprechen, Aufheben</td>
+</tr>
+<tr>
+<td>F</td>
+<td>Waffe ziehen / wegstecken</td>
+</tr>
+<tr>
+<td>Linke Maustaste</td>
+<td>Angriff / Hammerschlag</td>
+</tr>
+<tr>
+<td>Rechte Maustaste</td>
+<td>Blocken / Zange (Werkstück drehen)</td>
+</tr>
+<tr>
+<td>Mausrad</td>
+<td>Werkstück drehen / Kamera-Abstand</td>
+</tr>
+<tr>
+<td>Q, E, R</td>
+<td>Fähigkeiten (im Kampfmodus)</td>
+</tr>
+<tr>
+<td>1–4</td>
+<td>Schnellgegenstände</td>
+</tr>
+<tr>
+<td>Tab</td>
+<td>Ziel anvisieren</td>
+</tr>
+<tr>
+<td>V</td>
+<td>Ego-Sicht / Schulterkamera wechseln</td>
+</tr>
+<tr>
+<td>Enter</td>
+<td>Chat</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Alle Tasten sind frei belegbar.</strong> Controller-Unterstützung ist für die Vollversion geplant, nicht für die Demo.</p>
+<h2 id="werkstatt-bedienung">Werkstatt-Bedienung</h2>
+<ul>
+<li>Werkstück greift man mit der Zange (rechte Maustaste halten), dreht es mit dem Mausrad, bewegt es zwischen Esse, Amboss und Trog mit einer kurzen automatischen Bewegung (ein Druck auf A/D wechselt die Station).</li>
+<li>Hammerschlag: linke Maustaste halten (ausholen) und loslassen (schlagen).</li>
+<li>Blasebalg: Taste S rhythmisch drücken oder gedrückt halten.</li>
+</ul>
+<h2 id="karte">Karte</h2>
+<ul>
+<li>Gezeichnet wie eine alte Landkarte, aber mit klaren Symbolen.</li>
+<li>Besuchte Orte, Wegsteine, Werkstätten, Märkte, eigene Markierungen.</li>
+<li><strong>Wärmekarte</strong> als Farbschicht (blau = kalt, orange = warm).</li>
+<li>Gruppenmitglieder und Gildenmitglieder (mit Erlaubnis).</li>
+<li><strong>Keine Erzfundorte</strong>: Die muss man selbst finden oder kaufen.</li>
+</ul>
+<h2 id="einstellungen">Einstellungen</h2>
+<p><strong>Grafik:</strong>
+- Voreinstellungen: Niedrig, Mittel, Hoch, Episch (Unreal-Stufen)
+- Auflösung, Fenstermodus, Bildwiederholrate-Grenze, V-Sync
+- Hochskalierung (z. B. DLSS, FSR, TSR je nach Verfügbarkeit)
+- Einzelne Regler: Schatten, Globale Beleuchtung, Spiegelungen, Volumetrischer Nebel, Vegetationsdichte, Sichtweite, Texturen</p>
+<p><strong>Klang:</strong> Lautstärkegruppen (siehe Kapitel Klang).</p>
+<p><strong>Bedienung:</strong> Maus-Empfindlichkeit, Y-Achse umkehren, Tastenbelegung.</p>
+<p><strong>Spiel:</strong> Sprache (Deutsch, Englisch), Hilfsanzeigen beim Schmieden, Schwierigkeit beim Schmieden (Gemütlich/Normal), Auftragsmarkierungen an/aus, Untertitel.</p>
+<h2 id="barrierefreiheit">Barrierefreiheit</h2>
+<ul>
+<li>Textgröße der Oberfläche (3 Stufen).</li>
+<li>Farbenblind-Modi (3 Arten), besonders wichtig für Glüh- und Anlauffarben: zusätzliche Muster und Zahlen.</li>
+<li>Hoher Kontrast für Oberfläche.</li>
+<li>Untertitel für alle Laute und wichtigen Geräusche („[Zischen – Riss]“).</li>
+<li>Bildschirmwackeln, Bewegungsunschärfe und Blitzeffekte abschaltbar.</li>
+<li>Halten statt Drücken (und umgekehrt) für alle Halte-Aktionen.</li>
+</ul>
+<h2 id="erste-schritte-einfuehrung">Erste Schritte (Einführung)</h2>
+<ul>
+<li>Kein Textschwall am Anfang. Die Einführung passiert <strong>im Spiel</strong> durch Brann.</li>
+<li>Hinweise erscheinen beim ersten Mal und kurz. Man kann sie im Tagebuch nachlesen.</li>
+<li>Nach 10 Minuten soll der Spieler einen ersten Nagel geschmiedet haben.</li>
+</ul>
+<h2 id="demo-umfang">Demo-Umfang</h2>
+<ul>
+<li>HUD, Rucksack, Charakter, Werkbuch, Tagebuch, Karte (nur Demo-Gebiet), Menü mit Einstellungen.</li>
+<li>Gilde und Gruppe nur im Mehrspieler-Prototyp.</li>
+<li>Sprachen: Deutsch und Englisch.</li>
+</ul>
+<h2 id="entscheidungen">Entscheidungen</h2>
+<ul>
+<li>Minimales, kontextbezogenes HUD.</li>
+<li>Werkbuch als zentrales Wissensbuch des Spielers.</li>
+<li>Barrierefreiheit von Anfang an, besonders für Farben beim Schmieden.</li>
+</ul>
+<h2 id="offene-fragen">Offene Fragen</h2>
+<ol>
+<li>Soll die Demo schon Englisch können, oder reicht Deutsch?</li>
+</ol><nav class="blaettern"><a href="klang.html">← Klang und Musik</a><a href="technik.html">Technik mit Unreal Engine →</a></nav>
+</main>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

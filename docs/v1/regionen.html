@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welt und Regionen – Siphunix Design-Dokument</title>
+<meta name="description" content="Die Haldmark mit acht Regionen, jedem Ort, Rohstoffen, Gefahren und Stimmung.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a class="aktiv" aria-current="page" href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="welt-und-regionen">Welt und Regionen</h1><p class="kapitel-meta">Welt und Geschichte · Kapitel 4</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#uebersicht">Übersicht</a></li><li><a href="#1-das-esseltal-startgebiet">1. Das Esseltal (Startgebiet)</a></li><li><a href="#2-der-daemmerforst">2. Der Dämmerforst</a></li><li><a href="#3-die-tiefe-zeche-bergwerk">3. Die Tiefe Zeche (Bergwerk)</a></li><li><a href="#4-kronamboss-hauptstadt">4. Kronamboss (Hauptstadt)</a></li><li><a href="#5-der-graukamm">5. Der Graukamm</a></li><li><a href="#6-die-salzmarschen">6. Die Salzmarschen</a></li><li><a href="#7-die-aschenkueste">7. Die Aschenküste</a></li><li><a href="#8-die-frostgrenze">8. Die Frostgrenze</a></li><li><a href="#9-die-unterglut-endspiel">9. Die Unterglut (Endspiel)</a></li><li><a href="#reisen">Reisen</a></li><li><a href="#weltzustand-die-waermekarte">Weltzustand: Die Wärmekarte</a></li><li><a href="#entscheidungen">Entscheidungen</a></li><li><a href="#offene-fragen">Offene Fragen</a></li></ul></details>
+<figure class="karte"><img src="bilder/karte-haldmark.svg" alt="Eigene Übersichtskarte der Haldmark mit acht Regionen"><figcaption>Übersichtskarte der Haldmark (eigene Zeichnung, Entwurf). Nicht maßstabsgetreu.</figcaption></figure>
+
+<p>Die Haldmark ist ein Kontinent von etwa <strong>12 × 9 Kilometern Spielfläche</strong> im fertigen Spiel. Das klingt klein, ist aber für ein Handwerks-MMO groß genug: Wege sind lang genug, dass Transport und Handel zählen, und kurz genug, dass man Freunde schnell erreicht. Die Demo zeigt davon nur einen Ausschnitt von etwa <strong>1,5 × 1,5 Kilometern</strong>.</p>
+<p><strong>Grundregel der Weltgestaltung:</strong> Jede Region hat <strong>einen Rohstoff, den es nur dort gibt</strong>, <strong>eine eigene Gefahr</strong> und <strong>eine eigene Stimmung</strong>. So entsteht Handel zwischen den Regionen ganz von selbst.</p>
+<h2 id="uebersicht">Übersicht</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Region</th>
+<th>Stufe</th>
+<th>Einzigartiger Rohstoff</th>
+<th>Gefahr</th>
+<th>Stimmung</th>
+<th>In der Demo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Esseltal</td>
+<td>1–10</td>
+<td>Raseneisenerz, Buchenholz</td>
+<td>Wölfe, Rostratten</td>
+<td>Warm, ländlich, Morgennebel</td>
+<td><strong>Ja</strong></td>
+</tr>
+<tr>
+<td>Dämmerforst</td>
+<td>5–15</td>
+<td>Eichenkohle, Moosharz</td>
+<td>Waldgeister, Banditen</td>
+<td>Dicht, grün, Lichtstrahlen</td>
+<td><strong>Rand, ja</strong></td>
+</tr>
+<tr>
+<td>Die Tiefe Zeche</td>
+<td>5–20</td>
+<td>Kupfer, Zinn, erste Erzseelen</td>
+<td>Grubengas, Rostfäule</td>
+<td>Eng, dunkel, Laternenlicht</td>
+<td><strong>2 Ebenen</strong></td>
+</tr>
+<tr>
+<td>Kronamboss</td>
+<td>Stadt</td>
+<td>Handel, Zünfte</td>
+<td>Intrigen, Diebe</td>
+<td>Groß, laut, Rauch</td>
+<td>Nein (Ausblick)</td>
+</tr>
+<tr>
+<td>Graukamm</td>
+<td>15–30</td>
+<td>Bergeisen, Silber</td>
+<td>Steinschlag, Trolle</td>
+<td>Kalt, weit, Wolken</td>
+<td>Nein</td>
+</tr>
+<tr>
+<td>Salzmarschen</td>
+<td>20–35</td>
+<td>Salz, Glassand, Torf</td>
+<td>Moorlichter, Versinken</td>
+<td>Grau, still, Nebel</td>
+<td>Nein</td>
+</tr>
+<tr>
+<td>Aschenküste</td>
+<td>30–45</td>
+<td>Obsidian, Schwefel, Feuererz</td>
+<td>Lava, Aschenwürmer</td>
+<td>Rot, heiß, schwarz</td>
+<td>Nein</td>
+</tr>
+<tr>
+<td>Frostgrenze</td>
+<td>40–50</td>
+<td>Nordstahl, Eiskristall</td>
+<td>Die Kalten, Frost</td>
+<td>Weiß, blau, Stille</td>
+<td>Nein</td>
+</tr>
+<tr>
+<td>Die Unterglut</td>
+<td>Endspiel</td>
+<td>Reine Glut, Sternenerz</td>
+<td>Alles</td>
+<td>Glühend, unheimlich</td>
+<td>Nein</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="1-das-esseltal-startgebiet">1. Das Esseltal (Startgebiet)</h2>
+<p><strong>Stimmung:</strong> Ein grünes Flusstal zwischen sanften Hügeln. Morgens liegt Nebel über den Wiesen, mittags summen Bienen über den Feldern, abends leuchten die Fenster warm. Es ist der Ort, an dem man sich zuhause fühlen soll, bevor die Welt härter wird.</p>
+<p><strong>Esseldorf</strong> ist das Startdorf. Etwa 40 Bewohner, Fachwerkhäuser mit Schieferdächern, ein Bach mit Mühle, eine Brücke aus Stein. Im Zentrum steht die <strong>Alte Dorfesse</strong>, eine verfallene Gemeinschaftsschmiede. Der Spieler übernimmt sie im ersten Kapitel und richtet sie wieder her.</p>
+<p><strong>Wichtige Orte:</strong>
+- <strong>Die Alte Dorfesse:</strong> Werkstatt des Spielers im Tutorial. Später die eigene Werkstatt.
+- <strong>Der Dorfbrunnen:</strong> Treffpunkt, Auftragsbrett der Gemeinde.
+- <strong>Die Mühle am Esselbach:</strong> Wasserrad, Mahlwerk. Später ein Wasserhammer für schwere Schmiedearbeit.
+- <strong>Das Gasthaus „Zum Kalten Amboss“:</strong> Essen, Schlafen, Gerüchte, Musik. Wirtin: Hilde Brannsdottir.
+- <strong>Der Kleine Markt:</strong> Drei Stände (Lebensmittel, Werkzeuge, Stoff).
+- <strong>Die Köhlerei am Waldrand:</strong> Hier wird Holzkohle gebrannt. Ein dauerhaft rauchender Meiler.
+- <strong>Das Raseneisenfeld:</strong> Sumpfige Wiese, auf der man Raseneisenerz sticht, die einfachste Erzquelle.
+- <strong>Der Rennofen:</strong> Ein Lehmofen, in dem man aus Erz und Holzkohle die erste Luppe gewinnt.
+- <strong>Die Steinbrücke</strong> und der <strong>Wegstein nach Kronamboss</strong>.</p>
+<p><strong>Rohstoffe:</strong> Raseneisenerz (geringe Qualität), Lehm, Buchenholz, Flusssand, Kräuter.
+<strong>Gefahren:</strong> Wölfe am Waldrand (nachts), Rostratten in alten Kellern, eine Bande Holzdiebe.
+<strong>Wetter:</strong> Häufig Morgennebel, mildes Wetter, Regen etwa jeden dritten Tag.</p>
+<h2 id="2-der-daemmerforst">2. Der Dämmerforst</h2>
+<p><strong>Stimmung:</strong> Ein alter, dichter Mischwald aus Buchen, Eichen und Fichten. Zwischen den Stämmen hängt Dunst, durch die Kronen fallen Lichtstrahlen. Moos auf allem. Je tiefer man geht, desto älter und größer werden die Bäume, bis man die <strong>Dämmeresse</strong> findet: eine Ruine aus Stein, in die lebende Bäume hineingewachsen sind.</p>
+<p><strong>Wichtige Orte:</strong>
+- <strong>Köhlerlichtung:</strong> Mehrere Meiler, Hütte des Köhlers Torvik. Hier gibt es die beste Holzkohle.
+- <strong>Der Wurzelpfad:</strong> Weg über riesige Wurzeln, bei Regen rutschig.
+- <strong>Die Hängenden Steine:</strong> Ein Kreis aus moosbedeckten Steinen. Nachts leuchtet hier schwach die Glut aus dem Boden.
+- <strong>Waldhüterposten:</strong> Ein Baumhaus der Waldhüter. Sie wachen darüber, dass nicht zu viel Holz geschlagen wird.
+- <strong>Die Dämmeresse (Ruine):</strong> Später ein großes Gemeinschaftsprojekt. Sie lässt sich wieder entzünden.</p>
+<p><strong>Rohstoffe:</strong> Eichenholz, Fichtenharz, Moosharz (für Schleifpasten), Pilze, Leder (Hirsch, Wildschwein).
+<strong>Gefahren:</strong> Waldgeister (Irrlichter, die Wanderer vom Weg locken), Wildschweine, Banditen, nachts Wölfe.
+<strong>Besonderheit:</strong> <strong>Holzschlag-Regel.</strong> Wer zu viel Holz an einem Ort schlägt, verärgert die Waldhüter und senkt die Holzmenge dort für alle eine Zeit lang. Das ist eine kleine Lektion in gemeinsamen Ressourcen.</p>
+<h2 id="3-die-tiefe-zeche-bergwerk">3. Die Tiefe Zeche (Bergwerk)</h2>
+<p><strong>Stimmung:</strong> Ein altes Bergwerk am Fuß des Graukamms. Holzstempel, Schienen für Loren, tropfendes Wasser, das Echo von Spitzhacken. Je tiefer, desto wärmer und desto mehr Glut im Gestein, aber auch mehr Rostfäule.</p>
+<p><strong>Aufbau (fertiges Spiel: 8 Ebenen, Demo: 2):</strong>
+1. <strong>Der Stollenmund:</strong> Eingang, Lager, Aufzug, Grubenmeisterin Mareth. Sicher.
+2. <strong>Die Kupfersohle:</strong> Kupfer und Zinn, erste Rostratten. <strong>(Demo)</strong>
+3. <strong>Die Wasserkammern:</strong> Überflutete Gänge, Pumpen müssen bedient werden. <strong>(Demo, mit Boss: die Rostmutter)</strong>
+4. <strong>Die Eisensohle:</strong> Bergeisen, Grubengas.
+5. <strong>Die Kristallgrotte:</strong> Silber, Edelsteine.
+6. <strong>Die Verlassenen Gänge:</strong> Rostfäule stark, gefährliche Gegner.
+7. <strong>Die Glutader:</strong> Erzseelen, große Hitze.
+8. <strong>Das Herz der Zeche:</strong> Endgegner, Weg zur Unterglut.</p>
+<p><strong>Bergbau-Mechanik:</strong> Erzadern sind im Fels sichtbar. Mit der Spitzhacke schlägt man im richtigen Winkel, um mehr Erz zu bekommen. Schlechte Schläge erzeugen Geröll. Tiefe Adern brauchen Stützbalken, sonst stürzt der Gang ein (Gefahr und Herausforderung).</p>
+<h2 id="4-kronamboss-hauptstadt">4. Kronamboss (Hauptstadt)</h2>
+<p><strong>Stimmung:</strong> Eine große Stadt auf einem Felsplateau, um den <strong>Uralten Amboss</strong> gebaut, einen Amboss so groß wie ein Haus. Rauch aus hunderten Schornsteinen, Lärm von Hämmern, enge Gassen, ein großer Markt, eine Burg der Krone und das Zunfthaus.</p>
+<p><strong>Viertel:</strong>
+- <strong>Das Ambossviertel:</strong> Rund um den Uralten Amboss, Tempel des Glutordens.
+- <strong>Die Hammergasse:</strong> Werkstätten der Spieler und der großen Zünfte.
+- <strong>Der Große Markt:</strong> Handelsplatz der Spieler, Auktionshaus der Zünfte.
+- <strong>Die Kronburg:</strong> Sitz des Königs, Kanzlei, Steuerbehörde.
+- <strong>Das Rußviertel:</strong> Arme Gegend, Diebe, Schwarzmarkt.
+- <strong>Der Hafen am Kronsee:</strong> Schiffe zu den Salzmarschen.</p>
+<p><strong>In der Demo:</strong> Nur als Ausblick vom Pass aus zu sehen und als Ziel des letzten Auftrags („Bring die Klinge nach Kronamboss.“). Die Stadt selbst kommt nach der Demo.</p>
+<h2 id="5-der-graukamm">5. Der Graukamm</h2>
+<p><strong>Stimmung:</strong> Hohe, kahle Berge mit Schneefeldern, Wolken unter den Gipfeln, Steinadler, Bergdörfer aus Stein. Das Grubenvolk lebt hier in Hallen im Fels.</p>
+<p><strong>Wichtige Orte:</strong> Die Steinhallen von <strong>Durnhalt</strong> (Stadt des Grubenvolks), die erloschene <strong>Graukammesse</strong>, der <strong>Pass der Windglocken</strong>, Hochalmen mit Ziegen.
+<strong>Rohstoffe:</strong> Bergeisen (gute Qualität), Silber, Granit, Ziegenleder.
+<strong>Gefahren:</strong> Steinschlag, Lawinen in der Kaltzeit, Bergtrolle, Kälte (warme Kleidung nötig).</p>
+<h2 id="6-die-salzmarschen">6. Die Salzmarschen</h2>
+<p><strong>Stimmung:</strong> Flaches, graues Land am Meer, Schilf, Holzstege, Salzgärten, Nebel. Leise. Die Salzesse ist halb im Moor versunken.</p>
+<p><strong>Wichtige Orte:</strong> Das Pfahldorf <strong>Sielwacht</strong>, die Salzgärten, die versunkene <strong>Salzesse</strong>, Glashütten.
+<strong>Rohstoffe:</strong> Salz (zum Härten und Konservieren), Glassand, Torf (Brennstoff), Fisch.
+<strong>Gefahren:</strong> Moorlichter, Versinken im Schlick, Schmuggler, Sumpfkreaturen.</p>
+<h2 id="7-die-aschenkueste">7. Die Aschenküste</h2>
+<p><strong>Stimmung:</strong> Schwarzer Sand, rote Lavaflüsse, Dampf, warmer Regen. Die einzige Gegend, in der es nie richtig kalt wird. Das Aschenvolk lebt hier.</p>
+<p><strong>Wichtige Orte:</strong> Die Stadt <strong>Glutmund</strong> am Hang des Vulkans, die unkontrollierte <strong>Aschenesse</strong>, Obsidianfelder, heiße Quellen.
+<strong>Rohstoffe:</strong> Obsidian, Schwefel, Feuererz (für hitzebeständige Legierungen), Basalt.
+<strong>Gefahren:</strong> Lavaströme, giftige Dämpfe, Aschenwürmer, Ausbrüche als Weltereignis.</p>
+<h2 id="8-die-frostgrenze">8. Die Frostgrenze</h2>
+<p><strong>Stimmung:</strong> Weiße Ebenen, gefrorene Seen, blaues Licht, Stille. Ruinen von Dörfern, die vom Eis überrollt wurden. Hier leben die Kalten.</p>
+<p><strong>Wichtige Orte:</strong> Die erloschene <strong>Nordesse</strong>, das Lager der Kalten <strong>Weißfeste</strong>, das Eismeer.
+<strong>Rohstoffe:</strong> Nordstahl (aus Erz, das unter Frost gereift ist, sehr zäh), Eiskristall (zum Kühlen beim Härten).
+<strong>Gefahren:</strong> Kälte (ohne Schutz verliert man Ausdauer und Leben), Schneestürme, die Kalten, Frostwesen.</p>
+<h2 id="9-die-unterglut-endspiel">9. Die Unterglut (Endspiel)</h2>
+<p>Unter der Haldmark liegen Höhlen, in denen die Glut noch rein fließt. Licht kommt aus dem Stein selbst. Hier liegt <strong>Sternenerz</strong>, das seltenste Material. Hier liegen auch die Antworten auf die großen Fragen der Geschichte. Zugang erst im späten Spiel, über das Herz der Zeche.</p>
+<h2 id="reisen">Reisen</h2>
+<ul>
+<li><strong>Zu Fuß und zu Pferd:</strong> Die wichtigste Art zu reisen. Pferde brauchen Hufeisen (vom Schmied!) und Futter.</li>
+<li><strong>Karren und Wagen:</strong> Schwere Güter (Erz, Kohle, Holz) lassen sich nur mit Karren transportieren. Wege sind dafür wichtig.</li>
+<li><strong>Fähren und Schiffe:</strong> Vom Kronsee zu den Salzmarschen und zur Aschenküste.</li>
+<li><strong>Wegsteine:</strong> Schnellreise zwischen besuchten Orten, aber <strong>nur ohne schwere Ladung</strong>. So bleibt Transport wichtig, und Händler haben Arbeit.</li>
+</ul>
+<h2 id="weltzustand-die-waermekarte">Weltzustand: Die Wärmekarte</h2>
+<p>Jede Region hat einen <strong>Wärmewert</strong> von 0 (erstarrt) bis 100 (Glut voll). Er steigt, wenn Spieler dort Essen betreiben, Gemeinschaftsprojekte abschließen und Rostfäule bekämpfen. Er sinkt mit der Zeit langsam von selbst.</p>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Wärme</th>
+<th>Wirkung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–20</td>
+<td>Frost, wenig Rohstoffe, starke Gegner, Händler ziehen weg</td>
+</tr>
+<tr>
+<td>21–50</td>
+<td>Normal</td>
+</tr>
+<tr>
+<td>51–80</td>
+<td>Mehr Ernte, mehr Erzseelen, Händler kommen, Feste</td>
+</tr>
+<tr>
+<td>81–100</td>
+<td>Blüte: besondere Ereignisse, seltene Händler, Bonus beim Schmieden</td>
+</tr>
+</tbody>
+</table></div>
+<p>Die Wärmekarte ist <strong>auf der Weltkarte und auf der Website sichtbar</strong>. So sehen alle Spieler, was ihre gemeinsame Arbeit bewirkt.</p>
+<h2 id="entscheidungen">Entscheidungen</h2>
+<ul>
+<li>Acht Regionen plus Unterglut. Jede mit einzigartigem Rohstoff, Gefahr und Stimmung.</li>
+<li>Demo: Esseltal, Rand des Dämmerforsts, zwei Ebenen der Tiefen Zeche.</li>
+<li>Schnellreise nur ohne schwere Ladung.</li>
+</ul>
+<h2 id="offene-fragen">Offene Fragen</h2>
+<ol>
+<li>Soll es Pferde schon in der Demo geben, oder erst später?</li>
+<li>Ist ein Spieltag von 2 echten Stunden richtig, oder lieber länger (z. B. 3 Stunden)?</li>
+</ol><nav class="blaettern"><a href="legenden.html">← Legenden, Lieder und Bücher</a><a href="esseldorf.html">Ortsführer Esseldorf →</a></nav>
+</main>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

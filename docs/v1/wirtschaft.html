@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wirtschaft und Handel – Siphunix Design-Dokument</title>
+<meta name="description" content="Wie Geld in die Welt kommt und wieder geht, Märkte, Aufträge, Transport, Steuern und Schutz vor Missbrauch.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a class="aktiv" aria-current="page" href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="wirtschaft-und-handel">Wirtschaft und Handel</h1><p class="kapitel-meta">Spielsysteme · Kapitel 10</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#grundsatz-eine-wirtschaft-der-spieler">Grundsatz: Eine Wirtschaft der Spieler</a></li><li><a href="#die-waehrung">Die Währung</a></li><li><a href="#geldquellen-und-geldsenken">Geldquellen und Geldsenken</a></li><li><a href="#maerkte">Märkte</a></li><li><a href="#auftraege-kundenauftraege">Aufträge (Kundenaufträge)</a></li><li><a href="#transport">Transport</a></li><li><a href="#preise-und-information">Preise und Information</a></li><li><a href="#steuern">Steuern</a></li><li><a href="#schutz-vor-missbrauch">Schutz vor Missbrauch</a></li><li><a href="#demo-umfang">Demo-Umfang</a></li><li><a href="#entscheidungen">Entscheidungen</a></li><li><a href="#offene-fragen">Offene Fragen</a></li></ul></details>
+<h2 id="grundsatz-eine-wirtschaft-der-spieler">Grundsatz: Eine Wirtschaft der Spieler</h2>
+<p>Siphunix hat eine <strong>spielergetriebene Wirtschaft</strong>. Das heißt: Fast alle guten Gegenstände kommen aus Spielerhand. NPC-Händler verkaufen nur Grundbedarf (einfache Werkzeuge, Lebensmittel, Lehm) und kaufen Überschüsse zu niedrigen Preisen an. Erfahrungen aus älteren Online-Spielen zeigen zwei Gefahren, die wir von Anfang an einplanen: <strong>gehortete, knappe Rohstoffe</strong> (dann bricht der Markt ein, weil nichts mehr da ist) und <strong>zu viel Geld im Umlauf</strong> (dann steigen alle Preise).</p>
+<h2 id="die-waehrung">Die Währung</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Münze</th>
+<th>Wert</th>
+<th>Aussehen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Kupferling</strong></td>
+<td>1</td>
+<td>Kleine Kupfermünze mit Hammer</td>
+</tr>
+<tr>
+<td><strong>Silberschild</strong></td>
+<td>100 Kupferlinge</td>
+<td>Silbermünze mit Amboss</td>
+</tr>
+<tr>
+<td><strong>Goldkrone</strong></td>
+<td>100 Silberschilde</td>
+<td>Goldmünze mit dem Uralten Amboss und der Krone</td>
+</tr>
+</tbody>
+</table></div>
+<p>Münzen sind <strong>echte Gegenstände</strong> mit Gewicht (gering). Große Summen lagert man bei der <strong>Zunftbank</strong>.</p>
+<h2 id="geldquellen-und-geldsenken">Geldquellen und Geldsenken</h2>
+<p>Eine gesunde Wirtschaft braucht ein Gleichgewicht zwischen Geld, das <strong>neu entsteht</strong> (Quellen), und Geld, das <strong>verschwindet</strong> (Senken).</p>
+<figure><img src="bilder/geldfluss.svg" alt="Eigene Grafik: Geldquellen und Geldsenken"><figcaption>Geldquellen und Geldsenken (eigene Grafik).</figcaption></figure>
+
+<p><strong>Quellen (Geld entsteht):</strong>
+- NPC-Aufträge (Gemeinde, Zunft, Krone) zahlen Belohnung.
+- Verkauf an NPC-Händler (niedrige Preise).
+- Beute von Gegnern (kleine Mengen Münzen).
+- Belohnungen für Weltereignisse.</p>
+<p><strong>Senken (Geld verschwindet):</strong>
+- <strong>Marktgebühren:</strong> 3–8 % auf jeden Verkauf am Markt.
+- <strong>Zunftbeiträge:</strong> wöchentlich, je nach Rang.
+- <strong>Werkstattmiete und -ausbau</strong> (Steine, Lehm, Arbeit von NPC-Handwerkern).
+- <strong>Reparatur bei NPCs</strong> (teuer).
+- <strong>Reisekosten</strong> (Fähren, Wegzoll, Pferdefutter).
+- <strong>Steuern der Krone</strong> (je nach Ansehen und Region).
+- <strong>Gemeinschaftsprojekte</strong> (z. B. Dämmeresse wieder entzünden) verschlingen große Summen und Materialien.
+- <strong>Verschleiß:</strong> Gegenstände verschwinden langsam, neues Material wird gebraucht.</p>
+<p><strong>Regel:</strong> Wir messen beides ständig. Steigt die Geldmenge auf dem Server schneller als die Warenmenge, werden Senken verstärkt (z. B. höhere Marktgebühren), nicht Quellen gestrichen.</p>
+<h2 id="maerkte">Märkte</h2>
+<h3 id="marktstaende-spieler-zu-spieler">Marktstände (Spieler zu Spieler)</h3>
+<ul>
+<li>In jedem Ort gibt es <strong>Marktplätze mit Ständen</strong>, die man für eine Gebühr pro Tag mietet.</li>
+<li>Man legt Waren aus und setzt Preise. Der Stand verkauft auch, wenn der Spieler nicht online ist.</li>
+<li><strong>Preise sind lokal.</strong> In Esseldorf kostet Erz anders als in Kronamboss. Händler verdienen am Unterschied.</li>
+</ul>
+<h3 id="zunfthaus-handel-kaufauftraege">Zunfthaus-Handel (Kaufaufträge)</h3>
+<ul>
+<li>Im Zunfthaus kann man <strong>Kaufaufträge</strong> aufgeben: „Suche 20 Bergeisen, zahle 15 Silber pro Stück.“ Andere Spieler liefern.</li>
+<li>Zentrale Handelsbörse <strong>nur in Kronamboss</strong>. Andere Orte haben nur lokale Bretter. So bleibt Reisen und Transport wichtig.</li>
+</ul>
+<h3 id="direkter-handel">Direkter Handel</h3>
+<ul>
+<li>Zwei Spieler können direkt tauschen, mit einem sicheren Handelsfenster (beide bestätigen, nichts geht verloren).</li>
+</ul>
+<h2 id="auftraege-kundenauftraege">Aufträge (Kundenaufträge)</h2>
+<p>Aufträge sind der Motor für Schmiede, gerade am Anfang.</p>
+<p><strong>Auftragsbrett:</strong> In jedem Ort. NPC-Kunden hängen Wünsche aus:
+- <em>„Brauche Hufeisen für vier Pferde. Lieferung bis morgen Abend. Zahle 40 Kupferlinge.“</em>
+- <em>„Eine Axt, die nicht stumpf wird. Mindestens Solide. 2 Silberschilde.“</em>
+- <em>„Ein Langschwert für meinen Sohn, der zur Kronwache geht. Fein oder besser. Mit Wicklung in Rot. 12 Silberschilde.“</em></p>
+<p><strong>Eigenschaften eines Auftrags:</strong>
+- Gegenstand, Mindestqualität, Wunschdetails (Farbe, Gewicht, Länge)
+- Frist (in Spieltagen)
+- Bezahlung + Ansehen bei der Fraktion
+- Bonus für Übererfüllung (bessere Qualität, frühere Lieferung)
+- Strafe bei Verspätung (weniger Geld und Ansehen)</p>
+<p><strong>Spieleraufträge:</strong> Spieler können selbst Aufträge an andere Spieler vergeben („Ich zahle 5 Silber für einen Streithammer in Fein“). Der Auftraggeber hinterlegt das Geld beim Zunfthaus; der Hersteller bekommt es bei Lieferung. <strong>Kein Betrug möglich.</strong></p>
+<h2 id="transport">Transport</h2>
+<ul>
+<li><strong>Schweres Material</strong> (Erz, Kohle, Holz, Barren in großen Mengen) passt nicht in den Rucksack. Man braucht <strong>Karren, Lasttiere oder Fuhrwerke</strong>.</li>
+<li><strong>Schnellreise</strong> funktioniert nicht mit schwerer Ladung.</li>
+<li><strong>Fuhrleute</strong> sind ein eigener Beruf: Spieler können Transportaufträge annehmen.</li>
+<li>Unterwegs gibt es Gefahren (Banditen in bestimmten Gebieten), die Wachen (andere Spieler) nötig machen können.</li>
+</ul>
+<h2 id="preise-und-information">Preise und Information</h2>
+<ul>
+<li>Jeder Spieler sieht in seinem <strong>Handelsbuch</strong> die zuletzt gesehenen Preise pro Ort (wie ein echtes Notizbuch). Kein allwissender Preisüberblick für alle Orte.</li>
+<li>Gerüchte im Gasthaus verraten Engpässe („In Durnhalt fehlt Holzkohle!“).</li>
+</ul>
+<h2 id="steuern">Steuern</h2>
+<p>Die Krone erhebt Steuern auf Verkäufe in ihren Städten. Wer bei der Krone geehrt ist, zahlt weniger. Wer beim Rußvolk handelt, zahlt keine Steuern, riskiert aber Ansehen und Strafen. Das ist eine bewusste Wahl für Spieler.</p>
+<h2 id="schutz-vor-missbrauch">Schutz vor Missbrauch</h2>
+<ul>
+<li><strong>Keine Echtgeld-Käufe von Spielgeld</strong>, keine Echtgeld-Auktionen.</li>
+<li>Erkennung von <strong>Bots</strong> (Muster bei Bergbau und Handel).</li>
+<li><strong>Handelsgrenzen für neue Konten</strong> in den ersten Stunden (gegen Goldverkäufer).</li>
+<li>Protokoll aller Handelsvorgänge auf dem Server (für Support).</li>
+<li><strong>Kein Item-Duplizieren:</strong> Gegenstände haben eindeutige Nummern auf dem Server.</li>
+</ul>
+<h2 id="demo-umfang">Demo-Umfang</h2>
+<p>Die Demo ist <strong>Einzelspieler</strong> (mit Mehrspieler-Prototyp). Deshalb hat die Demo:
+- Kupferlinge und Silberschilde.
+- Auftragsbrett mit 10 NPC-Aufträgen, die sich täglich erneuern.
+- Händler Gerd (kaufen und verkaufen).
+- Werkstatt-Ausbau als Geldsenke.
+- <strong>Kein</strong> Spielermarkt, keine Steuern, kein Transport mit Karren (das kommt mit dem Server).</p>
+<h2 id="entscheidungen">Entscheidungen</h2>
+<ul>
+<li>Spielergetriebene Wirtschaft mit klaren Quellen und Senken.</li>
+<li>Lokale Preise, zentrale Börse nur in der Hauptstadt.</li>
+<li>Spieleraufträge mit Hinterlegung beim Zunfthaus.</li>
+</ul>
+<h2 id="offene-fragen">Offene Fragen</h2>
+<ol>
+<li>Sollen Marktstände Tagesmiete kosten, oder eine einmalige Gebühr?</li>
+</ol><nav class="blaettern"><a href="handwerk.html">← Handwerk und Schmieden</a><a href="kampf.html">Kampf →</a></nav>
+</main>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

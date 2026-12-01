@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lore und Weltgeschichte – Siphunix Design-Dokument</title>
+<meta name="description" content="Schöpfung, Götter, Zeitalter, Magie der Glut und der große Konflikt der erkaltenden Welt.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a class="aktiv" aria-current="page" href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="lore-und-weltgeschichte">Lore und Weltgeschichte</h1><p class="kapitel-meta">Welt und Geschichte · Kapitel 1</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#1-der-schoepfungsmythos-die-welt-auf-dem-amboss">1. Der Schöpfungsmythos: Die Welt auf dem Amboss</a></li><li><a href="#2-die-goetter">2. Die Götter</a></li><li><a href="#3-die-glut-magie-in-siphunix">3. Die Glut: Magie in Siphunix</a></li><li><a href="#4-die-zeitalter">4. Die Zeitalter</a></li><li><a href="#5-der-grosse-konflikt">5. Der große Konflikt</a></li><li><a href="#6-kalender-und-zeit">6. Kalender und Zeit</a></li><li><a href="#7-sprache-namen-und-redensarten">7. Sprache, Namen und Redensarten</a></li><li><a href="#8-geheimnisse-fuer-spaeter-nicht-in-der-demo">8. Geheimnisse für später (nicht in der Demo)</a></li><li><a href="#entscheidungen">Entscheidungen</a></li><li><a href="#offene-fragen">Offene Fragen</a></li></ul></details>
+<p>Die Welt von Siphunix heißt <strong>Haldra</strong>. Ihr bewohnter Kontinent heißt <strong>die Haldmark</strong>. Alles in dieser Geschichte dreht sich um eine Frage, die jedes Kind in der Haldmark kennt: <em>Was geschieht, wenn das Feuer in der Erde ausgeht?</em></p>
+<h2 id="1-der-schoepfungsmythos-die-welt-auf-dem-amboss">1. Der Schöpfungsmythos: Die Welt auf dem Amboss</h2>
+<p>Die Priester des Glutordens erzählen es so:</p>
+<blockquote>
+<p>Am Anfang war nur Kälte und ein dunkles Meer ohne Ufer. Aus der Tiefe stieg <strong>Ommar, der Erste Schmied</strong>. Er trug einen Hammer aus Sternenlicht und eine Zange aus Donner. Er fand im Meer einen glühenden Klumpen, das Herz aller Dinge, und legte ihn auf den Rücken des großen Fisches <strong>Varrun</strong>, der ihm als Amboss diente.</p>
+<p>Ommar schlug zu. Mit dem ersten Schlag entstanden die Berge, mit dem zweiten die Täler, mit dem dritten die Flüsse, die als Zischen aus dem Wasser stiegen, als er die Welt abschreckte. Die Funken, die davonflogen, wurden die Sterne. Was im Inneren der Welt glühend blieb, nannte er <strong>die Glut</strong>.</p>
+<p>Dann sprach Ommar: „Ein Werk, das niemand pflegt, rostet." Er nahm Asche aus seiner Esse und formte daraus die Völker. Er gab ihnen Hände, damit sie die Welt weiter schmieden. Und er legte sich unter die Berge schlafen, um die Glut mit seinem Atem warm zu halten.</p>
+</blockquote>
+<p>Dieser Mythos ist im Spiel überall sichtbar: Die Sternbilder heißen nach Werkzeugen (<em>Der Hammer</em>, <em>Die Zange</em>, <em>Der Blasebalg</em>), das Jahr beginnt mit dem „Ersten Schlag", und das größte Heiligtum der Haldmark ist ein uralter, riesiger Amboss in der Hauptstadt.</p>
+<p><strong>Ob der Mythos wahr ist, bleibt offen.</strong> Die Spieler finden im Laufe des Spiels Hinweise, die ihn bestätigen, und andere, die ihm widersprechen. Diese Offenheit ist gewollt: Sie gibt Raum für Gespräche, Theorien und spätere Erweiterungen.</p>
+<h2 id="2-die-goetter">2. Die Götter</h2>
+<p>Die Haldmark kennt keine strenge Religion, sondern eine <strong>Familie von Werkgöttern</strong>. Jeder Beruf hat seinen Schutzpatron. Tempel sind meist Werkstätten mit Altar.</p>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Gott</th>
+<th>Bereich</th>
+<th>Zeichen</th>
+<th>Wer betet zu ihm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ommar</strong></td>
+<td>Der Erste Schmied, Schöpfer, Glut</td>
+<td>Hammer über Flamme</td>
+<td>Schmiede, Priester des Glutordens</td>
+</tr>
+<tr>
+<td><strong>Selva</strong></td>
+<td>Wald, Wachstum, Holz</td>
+<td>Blatt mit Jahresringen</td>
+<td>Köhler, Zimmerleute, Waldhüter</td>
+</tr>
+<tr>
+<td><strong>Durn</strong></td>
+<td>Stein, Erz, Tiefe</td>
+<td>Spitzhacke im Kreis</td>
+<td>Bergleute, Steinmetze</td>
+</tr>
+<tr>
+<td><strong>Ysolde</strong></td>
+<td>Wasser, Abschrecken, Heilung</td>
+<td>Tropfen auf Klinge</td>
+<td>Heiler, Brunnenbauer, Seeleute</td>
+</tr>
+<tr>
+<td><strong>Kaelith</strong></td>
+<td>Wind, Blasebalg, Atem</td>
+<td>Drei Linien</td>
+<td>Müller, Glasbläser, Reisende</td>
+</tr>
+<tr>
+<td><strong>Mor</strong></td>
+<td>Rost, Ende, Vergehen</td>
+<td>Gebrochener Ring</td>
+<td>Niemand betet zu ihm; man fürchtet ihn</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Mor</strong> ist kein Bösewicht im üblichen Sinn. Er ist das Vergehen selbst: Rost, Fäulnis, Vergessen. Die Haldmärker sagen: „Mor nimmt, was niemand pflegt." Dieser Satz ist zugleich ein Spielprinzip, denn Gegenstände nutzen sich ab und müssen gepflegt werden.</p>
+<h2 id="3-die-glut-magie-in-siphunix">3. Die Glut: Magie in Siphunix</h2>
+<p>Magie in Siphunix ist <strong>selten, sichtbar und an Material gebunden</strong>. Es gibt keine Feuerbälle aus dem Nichts.</p>
+<p><strong>Was die Glut ist:</strong> Ein Rest des Schöpfungsfeuers, der in der Erde, in Erz und in manchen Lebewesen steckt. Wo die Glut stark ist, wachsen Pflanzen schneller, Erz ist reicher, und Menschen sind gesünder.</p>
+<p><strong>Erzseele:</strong> Manche Erzbrocken tragen einen Funken Glut in sich. Man erkennt sie an einem schwachen inneren Leuchten in der Dunkelheit. Ein Schmied, der eine Erzseele richtig verarbeitet, kann eine <strong>beseelte Waffe</strong> schaffen. Sie ist nicht übermächtig, hat aber eine besondere Eigenschaft (sie wird nicht so schnell stumpf, sie wärmt in der Kälte, sie leuchtet schwach im Dunkeln).</p>
+<p><strong>Glutsprecher:</strong> Wenige Menschen spüren die Glut und können sie lenken. Sie arbeiten fast immer mit Werkzeugen: Ein Glutsprecher braucht einen Fokus aus Metall (Ring, Stab, Amulett), den ein Schmied gemacht hat. Ohne Fokus keine Magie. <strong>Das macht Magier von Schmieden abhängig</strong> und verbindet die Spielsysteme.</p>
+<p><strong>Grenzen der Glut:</strong>
+- Glut kann wärmen, härten, heilen (langsam), leuchten und Bewegung verstärken.
+- Glut kann nicht aus dem Nichts erschaffen, keine Toten zurückholen und nicht in die Zukunft sehen.
+- Wer zu viel Glut zieht, „brennt aus": Er wird für eine Zeit kalt, schwach und blass. Im Spiel ist das eine Erschöpfungsmechanik.</p>
+<h2 id="4-die-zeitalter">4. Die Zeitalter</h2>
+<p>Die Geschichte der Haldmark wird in <strong>Essen</strong> gezählt, also in den Zeiten, in denen bestimmte große Essen brannten.</p>
+<h3 id="das-erste-feuer-vor-ca-3000-jahren">Das Erste Feuer (vor ca. 3000 Jahren)</h3>
+<p>Die Völker lebten verstreut. Die Glut war stark, Winter waren kurz. Das Grubenvolk grub die ersten tiefen Stollen im Graukamm und fand die <strong>Herzader</strong>, ein Erzgebiet voller Erzseelen.</p>
+<h3 id="das-zeitalter-der-grossen-essen-ca-2200-bis-600-jahre-vor-heute">Das Zeitalter der Großen Essen (ca. 2200 bis 600 Jahre vor heute)</h3>
+<p>Die Völker lernten, die Glut zu bündeln. Sie bauten <strong>sieben Große Essen</strong>, riesige Schmiedetürme über Glutadern. Jede Große Esse wärmte ein ganzes Land. Um sie herum entstanden Städte. Die Zünfte wurden gegründet, und die <strong>Hammerkrone</strong> vereinte die Haldmark unter einem König, der zugleich Meister der Zünfte war.</p>
+<p>Die sieben Großen Essen:
+1. <strong>Kronamboss</strong> – in der Hauptstadt, um den Uralten Amboss gebaut. Brennt noch schwach.
+2. <strong>Graukammesse</strong> – tief im Gebirge, beim Grubenvolk. Erloschen.
+3. <strong>Dämmeresse</strong> – im Wald, aus Stein und lebenden Bäumen. Erloschen, überwuchert.
+4. <strong>Aschenesse</strong> – an der Vulkanküste, die heißeste. Brennt, aber unkontrolliert.
+5. <strong>Salzesse</strong> – in den Marschen, für Glas und Salz. Erloschen, halb versunken.
+6. <strong>Nordesse</strong> – an der Frostgrenze. Erloschen. Hier begann die Kälte.
+7. <strong>Die Verborgene Esse</strong> – nur in Legenden erwähnt. Ort unbekannt.</p>
+<h3 id="der-bruch-vor-ca-600-jahren">Der Bruch (vor ca. 600 Jahren)</h3>
+<p>Die Nordesse erlosch in einer einzigen Nacht. Niemand weiß genau warum. Manche sagen, die Schmiede dort hätten zu viel Glut gezogen. Andere sagen, etwas unter dem Eis habe sie gelöscht. Danach wurden die Winter länger. Eine Große Esse nach der anderen verlor ihre Kraft.</p>
+<p>Die Hammerkrone zerbrach in Streit: Die Krone wollte die letzte Glut für die Hauptstadt behalten, die Zünfte wollten sie teilen. Es folgte <strong>der Zunftkrieg</strong>. Am Ende gab es einen König ohne Zunft und Zünfte ohne König.</p>
+<h3 id="die-erkaltung-heute">Die Erkaltung (heute)</h3>
+<p>Heute brennen nur noch zwei Große Essen, und auch diese schwächer. Die Folgen spürt jeder:
+- Die Winter sind lang, die Ernten klein.
+- Erz verliert seine Seele. Erzseelen werden seltener.
+- Im Norden wachsen Eisfelder nach Süden.
+- In verlassenen Orten breitet sich <strong>Rostfäule</strong> aus: eine Krankheit, die Metall zerfrisst und aus der seltsame Wesen kriechen.
+- Die Menschen werden misstrauisch, die Städte schließen ihre Tore.</p>
+<p><strong>Hier beginnt das Spiel.</strong> Der Spieler ist ein junger Schmied, der in das Dorf Esseldorf kommt. Er weiß noch nichts von der großen Geschichte. Aber jede Esse, die er wieder entzündet, und jedes gute Werkzeug, das er macht, schiebt die Kälte ein kleines Stück zurück.</p>
+<h2 id="5-der-grosse-konflikt">5. Der große Konflikt</h2>
+<p>Siphunix hat keinen einzelnen Oberschurken, sondern <strong>drei Kräfte</strong>, die um die Zukunft streiten:</p>
+<ol>
+<li><strong>Die Bewahrer</strong> (Krone, Teile des Glutordens): Die letzte Glut soll geschützt und verteilt werden, aber nur an die, die gehorchen. Ordnung vor Freiheit.</li>
+<li><strong>Die Erneuerer</strong> (Zünfte, Freie Schmiede, die meisten Spieler): Die Großen Essen sollen wieder entzündet werden, egal wem das Land gehört. Arbeit vor Herkunft.</li>
+<li><strong>Die Kalten</strong> (ein Bund aus dem Norden): Sie glauben, dass die Glut ein Fluch ist. Ohne Feuer gäbe es keine Kriege um Erz, keine Gier, keine Herrschaft. Sie wollen die letzten Essen löschen. Sie sind keine Monster, sondern Menschen mit einem Grund. Ihre Anführerin, <strong>Isra Weißhand</strong>, war einst selbst Schmiedin an der Nordesse.</li>
+</ol>
+<p>Darunter liegt die <strong>Rostfäule</strong> als Bedrohung für alle. Sie gehört niemandem, sie frisst einfach. Sie zwingt selbst Feinde manchmal, zusammenzuarbeiten.</p>
+<h2 id="6-kalender-und-zeit">6. Kalender und Zeit</h2>
+<ul>
+<li>Ein Jahr hat <strong>vier Zeiten</strong>: Glutzeit (Frühling), Hochfeuer (Sommer), Aschenzeit (Herbst), Kaltzeit (Winter).</li>
+<li>Ein Spieltag dauert <strong>2 echte Stunden</strong> (Vorschlag; anpassbar). Eine Jahreszeit dauert <strong>7 echte Tage</strong>, ein ganzes Jahr 4 Wochen.</li>
+<li>Wichtige Feste:</li>
+<li><strong>Erster Schlag</strong> (Jahresanfang): Alle Schmiede schlagen um Mitternacht gleichzeitig auf den Amboss. Im Spiel ein weltweites Ereignis.</li>
+<li><strong>Funkennacht</strong> (Hochfeuer): Feuerwerk aus Schmiedefunken, Wettbewerbe.</li>
+<li><strong>Rostwache</strong> (Aschenzeit): Man pflegt Werkzeuge, bringt alte Dinge zum Schmied und gedenkt der Toten.</li>
+<li><strong>Lange Nacht</strong> (Kaltzeit): Die längste Nacht. Die Kalten sind dann am stärksten.</li>
+</ul>
+<h2 id="7-sprache-namen-und-redensarten">7. Sprache, Namen und Redensarten</h2>
+<p>Die Haldmark klingt <strong>deutsch-nordisch mit eigenem Klang</strong>. Ortsnamen sind oft zusammengesetzte Wörter aus Handwerk und Landschaft (Esseldorf, Kronamboss, Dämmerforst). Personennamen sind kurz und kräftig (Brann, Hilde, Torvik, Ysa, Mareth).</p>
+<p><strong>Redensarten, die NPCs benutzen:</strong>
+- „Mor nimmt, was niemand pflegt." (Kümmere dich um deine Sachen.)
+- „Kalt geschlagen, schnell zerbrochen." (Wer hetzt, macht Fehler.)
+- „Zwei Hämmer, ein Takt." (Gemeinsam geht es besser.)
+- „Die Esse fragt nicht nach deinem Vater." (Herkunft zählt nicht, nur Können.)
+- „Funken sind keine Sterne." (Lass dich nicht blenden.)
+- „Wer die Zange hält, hat die Hitze." (Wer die Kontrolle hat, hat die Macht.)</p>
+<p><strong>Flüche und Ausrufe:</strong> „Bei Ommars Hammer!", „Rost und Asche!", „Kalte Esse!" (für etwas Schlechtes).</p>
+<h2 id="8-geheimnisse-fuer-spaeter-nicht-in-der-demo">8. Geheimnisse für später (nicht in der Demo)</h2>
+<p>Diese Fäden werden in der Demo nur angedeutet und später aufgelöst:
+- <strong>Was löschte die Nordesse?</strong> (Antwort: Großmeister Hagen Frostbart versuchte 1012, aus reiner Glut ein Herz zu schmieden. Das Werk erwachte und verschlang die Glut. Es schläft unter dem Eis. 1570 weckte sein Nachfahre es beim Letzten Versuch erneut, und Brann und Isra waren dabei. Siehe Chronik.)
+- <strong>Wo ist die Verborgene Esse?</strong> (Antwort: Unter dem Uralten Amboss selbst. Der Amboss ist ein Deckel.)
+- <strong>Ist Ommar wirklich nur ein Mythos?</strong> (Antwort bleibt bewusst offen.)
+- <strong>Wer ist der Fremde mit der Rußmaske</strong>, der dem Spieler immer wieder Erz verkauft, das es eigentlich nicht mehr geben dürfte?</p>
+<h2 id="entscheidungen">Entscheidungen</h2>
+<ul>
+<li>Die Welt heißt <strong>Haldra</strong>, der Kontinent <strong>die Haldmark</strong>.</li>
+<li>Magie ist an Material und Werkzeug gebunden (Glut, Erzseelen, Fokus).</li>
+<li>Drei Kräfte im Konflikt (Bewahrer, Erneuerer, Kalte) plus die Rostfäule.</li>
+</ul>
+<h2 id="offene-fragen">Offene Fragen</h2>
+<ol>
+<li>Gefällt der Gedanke, dass die Spieler gemeinsam die Großen Essen wieder entzünden (ein weltweites Langzeitziel)?</li>
+<li>Sollen die Kalten später spielbar sein (eine Fraktion für Spieler), oder bleiben sie Gegner?</li>
+</ol><nav class="blaettern"><a href="uebersicht.html">← Übersicht und Vision</a><a href="chronik.html">Chronik der Haldmark →</a></nav>
+</main>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

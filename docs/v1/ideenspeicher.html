@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ideenspeicher – Siphunix Design-Dokument</title>
+<meta name="description" content="Über 80 Ideen, sortiert nach Bereich und bewertet als Muss, Soll oder Kann, mit Prüfnotiz.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a class="aktiv" aria-current="page" href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="ideenspeicher">Ideenspeicher</h1><p class="kapitel-meta">Produktion · Kapitel 26</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#schmieden">Schmieden</a></li><li><a href="#welt">Welt</a></li><li><a href="#geschichte-und-figuren">Geschichte und Figuren</a></li><li><a href="#gemeinschaft">Gemeinschaft</a></li><li><a href="#kampf">Kampf</a></li><li><a href="#oberflaeche-und-komfort">Oberfläche und Komfort</a></li><li><a href="#website-und-marketing">Website und Marketing</a></li><li><a href="#verworfene-ideen-mit-grund">Verworfene Ideen (mit Grund)</a></li></ul></details>
+<p>Hier landen alle Ideen, auch kleine und verrückte. Jede ist bewertet:
+- <strong>Muss</strong> – gehört zum Kern, ohne sie fehlt etwas Wichtiges
+- <strong>Soll</strong> – macht das Spiel deutlich besser, wenn Zeit da ist
+- <strong>Kann</strong> – schön, aber verzichtbar
+- <strong>Demo?</strong> – ✦ = in der Demo geplant</p>
+<p>Die Spalte <strong>Prüfung</strong> sagt kurz, warum die Idee so bewertet wurde (siehe die vier Prüffragen im Kapitel Qualität).</p>
+<h2 id="schmieden">Schmieden</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Idee</th>
+<th>Wert</th>
+<th>Demo?</th>
+<th>Prüfung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Glühfarben als Hauptanzeige der Hitze</td>
+<td>Muss</td>
+<td>✦</td>
+<td>Echt, schön, lehrreich</td>
+</tr>
+<tr>
+<td>Anlauffarben beim Anlassen</td>
+<td>Muss</td>
+<td>✦</td>
+<td>Einfach zu lernen, schwer zu meistern</td>
+</tr>
+<tr>
+<td>Takt und Glutserie</td>
+<td>Muss</td>
+<td>✦</td>
+<td>Macht Schmieden körperlich spürbar</td>
+</tr>
+<tr>
+<td>Klang verrät Hitze und Treffer</td>
+<td>Muss</td>
+<td>✦</td>
+<td>Echte Schmiede hören das auch</td>
+</tr>
+<tr>
+<td>Sollform als feine Linie</td>
+<td>Muss</td>
+<td>✦</td>
+<td>Ohne Ziel kein Können</td>
+</tr>
+<tr>
+<td>Zuschläger (zwei Spieler)</td>
+<td>Soll</td>
+<td>✦ wenn Zeit</td>
+<td>Bestes Mehrspieler-Erlebnis</td>
+</tr>
+<tr>
+<td>Feuerschweißen</td>
+<td>Soll</td>
+<td>–</td>
+<td>Wichtig für Damast, aber schwer</td>
+</tr>
+<tr>
+<td>Damast mit einzigartigem Muster</td>
+<td>Soll</td>
+<td>–</td>
+<td>Langzeitziel für Meister</td>
+</tr>
+<tr>
+<td>Ruß im Gesicht nach der Arbeit</td>
+<td>Kann</td>
+<td>✦</td>
+<td>Kleines Detail mit großer Wirkung</td>
+</tr>
+<tr>
+<td>Leerschlag auf den Amboss zum Takthalten</td>
+<td>Kann</td>
+<td>✦</td>
+<td>Echte Gewohnheit, macht Klang lebendig</td>
+</tr>
+<tr>
+<td>Funken brennen kleine Löcher in die Schürze</td>
+<td>Kann</td>
+<td>–</td>
+<td>Witzig, aber kann nerven</td>
+</tr>
+<tr>
+<td>Werkstück fällt bei schlechtem Griff herunter</td>
+<td>Kann</td>
+<td>–</td>
+<td>Physik-Spaß, Risiko Frust</td>
+</tr>
+<tr>
+<td>Gesenke für Serienarbeit (Nägel, Kettenringe schneller)</td>
+<td>Soll</td>
+<td>–</td>
+<td>Gegen Langeweile bei Massenware</td>
+</tr>
+<tr>
+<td>Wasserhammer an der Mühle</td>
+<td>Soll</td>
+<td>–</td>
+<td>Ausbau-Ziel, schwere Arbeit leichter</td>
+</tr>
+<tr>
+<td>Gravur und Ätzen mit Rostkern-Säure</td>
+<td>Kann</td>
+<td>–</td>
+<td>Verbindung Kampf–Handwerk</td>
+</tr>
+<tr>
+<td>Schmiedezeichen frei gestalten</td>
+<td>Muss</td>
+<td>✦ (einfach)</td>
+<td>Identität</td>
+</tr>
+<tr>
+<td>Chronik jeder Waffe</td>
+<td>Soll</td>
+<td>–</td>
+<td>Geschichten entstehen von selbst</td>
+</tr>
+<tr>
+<td>Werkbuch mit Entdeckungen</td>
+<td>Muss</td>
+<td>✦</td>
+<td>Wissen als Fortschritt</td>
+</tr>
+<tr>
+<td>Erstentdeckungen in der Zunftchronik</td>
+<td>Soll</td>
+<td>–</td>
+<td>Server-Ruhm</td>
+</tr>
+<tr>
+<td>Blasebalg-Lehrling (NPC) als Werkstatt-Ausbau</td>
+<td>Kann</td>
+<td>–</td>
+<td>Bequemlichkeit gegen Geld</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="welt">Welt</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Idee</th>
+<th>Wert</th>
+<th>Demo?</th>
+<th>Prüfung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wärmekarte als Weltzustand</td>
+<td>Muss</td>
+<td>–</td>
+<td>Gemeinsames Ziel für den Server</td>
+</tr>
+<tr>
+<td>Morgennebel im Tal</td>
+<td>Muss</td>
+<td>✦</td>
+<td>Stimmung, billig</td>
+</tr>
+<tr>
+<td>Regen mit Nässe und Pfützen</td>
+<td>Soll</td>
+<td>✦</td>
+<td>Sehr schön, gut für Videos</td>
+</tr>
+<tr>
+<td>Glocke läutet mittags (nach Nebenauftrag)</td>
+<td>Kann</td>
+<td>✦</td>
+<td>Welt verändert sich durch Spieler</td>
+</tr>
+<tr>
+<td>Brücke wird sichtbar repariert</td>
+<td>Soll</td>
+<td>✦</td>
+<td>Sichtbarer Erfolg</td>
+</tr>
+<tr>
+<td>Holzschlag-Regel im Wald</td>
+<td>Soll</td>
+<td>–</td>
+<td>Gemeingut, kleine Lektion</td>
+</tr>
+<tr>
+<td>Jahreszeiten</td>
+<td>Soll</td>
+<td>–</td>
+<td>Abwechslung, aber viel Arbeit</td>
+</tr>
+<tr>
+<td>Schnee bleibt liegen und wird geräumt</td>
+<td>Kann</td>
+<td>–</td>
+<td>Schön, teuer</td>
+</tr>
+<tr>
+<td>Spuren im Schnee und Schlamm</td>
+<td>Kann</td>
+<td>–</td>
+<td>Atmosphäre</td>
+</tr>
+<tr>
+<td>Tiere reagieren auf Spieler (Vögel fliegen auf)</td>
+<td>Soll</td>
+<td>✦ (einfach)</td>
+<td>Lebendige Welt</td>
+</tr>
+<tr>
+<td>Rauch aus allen bewohnten Schornsteinen</td>
+<td>Muss</td>
+<td>✦</td>
+<td>Zeigt Leben</td>
+</tr>
+<tr>
+<td>Dorfbewohner mit Tagesabläufen</td>
+<td>Soll</td>
+<td>✦</td>
+<td>Glaubwürdigkeit</td>
+</tr>
+<tr>
+<td>Fenster leuchten nachts warm</td>
+<td>Muss</td>
+<td>✦</td>
+<td>Kern der Nachtstimmung</td>
+</tr>
+<tr>
+<td>Glühwürmchen im Wald nachts</td>
+<td>Kann</td>
+<td>✦ wenn Zeit</td>
+<td>Wie im Vorbild 8</td>
+</tr>
+<tr>
+<td>Krähen auf Dächern</td>
+<td>Kann</td>
+<td>✦ wenn Zeit</td>
+<td>Wie im Vorbild 1</td>
+</tr>
+<tr>
+<td>Ausbrüche an der Aschenküste als Ereignis</td>
+<td>Soll</td>
+<td>–</td>
+<td>Spannung</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="geschichte-und-figuren">Geschichte und Figuren</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Idee</th>
+<th>Wert</th>
+<th>Demo?</th>
+<th>Prüfung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brann und Isra mit gemeinsamer Vergangenheit</td>
+<td>Muss</td>
+<td>✦ (angedeutet)</td>
+<td>Trägt die Hauptgeschichte</td>
+</tr>
+<tr>
+<td>Der Fremde mit der Rußmaske</td>
+<td>Soll</td>
+<td>✦ (kurz)</td>
+<td>Neugier auf mehr</td>
+</tr>
+<tr>
+<td>Hilde schreibt Lieder über den Spieler</td>
+<td>Kann</td>
+<td>–</td>
+<td>Persönlich, aber braucht Musik</td>
+</tr>
+<tr>
+<td>Geschenk für Brann (geheimer Auftrag)</td>
+<td>Soll</td>
+<td>✦</td>
+<td>Emotionaler Moment</td>
+</tr>
+<tr>
+<td>Krähe Ruß als Bote</td>
+<td>Kann</td>
+<td>–</td>
+<td>Charme</td>
+</tr>
+<tr>
+<td>Weltentscheidungen durch den Server</td>
+<td>Soll</td>
+<td>–</td>
+<td>Gemeinschaft, schwer zu bauen</td>
+</tr>
+<tr>
+<td>Mehrere Enden</td>
+<td>Soll</td>
+<td>–</td>
+<td>Wiederspielwert</td>
+</tr>
+<tr>
+<td>Alte Werkzeuge mit fremden Schmiedezeichen finden</td>
+<td>Soll</td>
+<td>✦</td>
+<td>Lore durch Gegenstände</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="gemeinschaft">Gemeinschaft</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Idee</th>
+<th>Wert</th>
+<th>Demo?</th>
+<th>Prüfung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Werkstatt als Zuhause</td>
+<td>Muss</td>
+<td>✦</td>
+<td>Kern der Identität</td>
+</tr>
+<tr>
+<td>Ladentheke, die offline verkauft</td>
+<td>Soll</td>
+<td>–</td>
+<td>Wirtschaft</td>
+</tr>
+<tr>
+<td>Lehrling-Meister zwischen Spielern</td>
+<td>Muss</td>
+<td>–</td>
+<td>Hilft Neulingen, bindet Veteranen</td>
+</tr>
+<tr>
+<td>Gildenwappen-Baukasten</td>
+<td>Soll</td>
+<td>–</td>
+<td>Identität</td>
+</tr>
+<tr>
+<td>Gemeinschaftsprojekte (Dämmeresse)</td>
+<td>Muss</td>
+<td>–</td>
+<td>Langzeitziel</td>
+</tr>
+<tr>
+<td>Wettbewerb „Bestes Schwert der Woche“</td>
+<td>Soll</td>
+<td>–</td>
+<td>Ruhm, leicht zu bauen</td>
+</tr>
+<tr>
+<td>Turniere in Kronamboss</td>
+<td>Soll</td>
+<td>–</td>
+<td>Kampf ohne Verlust</td>
+</tr>
+<tr>
+<td>Mentoren-Abzeichen im Hilfe-Chat</td>
+<td>Kann</td>
+<td>–</td>
+<td>Freundliche Gemeinschaft</td>
+</tr>
+<tr>
+<td>Gasthaus mit Spielleuten (Spieler können musizieren)</td>
+<td>Kann</td>
+<td>–</td>
+<td>Soziale Orte</td>
+</tr>
+<tr>
+<td>Emote „Werkstück prüfend anheben“</td>
+<td>Kann</td>
+<td>✦ wenn Zeit</td>
+<td>Charme</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="kampf">Kampf</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Idee</th>
+<th>Wert</th>
+<th>Demo?</th>
+<th>Prüfung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Geschmiedete Werte wirken direkt</td>
+<td>Muss</td>
+<td>✦</td>
+<td>Verbindet Handwerk und Kampf</td>
+</tr>
+<tr>
+<td>Boss nutzt vom Spieler Gebautes (Pumpen)</td>
+<td>Soll</td>
+<td>✦</td>
+<td>Starker Moment</td>
+</tr>
+<tr>
+<td>Streithammer stark gegen Rostwesen</td>
+<td>Muss</td>
+<td>✦</td>
+<td>Grund, verschiedene Waffen zu schmieden</td>
+</tr>
+<tr>
+<td>Halbschwert-Technik</td>
+<td>Kann</td>
+<td>–</td>
+<td>Historisch, für Kenner</td>
+</tr>
+<tr>
+<td>Kopfgeld auf Spieler, die Schwächere töten</td>
+<td>Soll</td>
+<td>–</td>
+<td>Fairness</td>
+</tr>
+<tr>
+<td>Grab mit Rucksack nach dem Tod</td>
+<td>Muss</td>
+<td>✦</td>
+<td>Fairer Verlust</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="oberflaeche-und-komfort">Oberfläche und Komfort</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Idee</th>
+<th>Wert</th>
+<th>Demo?</th>
+<th>Prüfung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Minimales HUD</td>
+<td>Muss</td>
+<td>✦</td>
+<td>Welt sehen</td>
+</tr>
+<tr>
+<td>Farbenblind-Modus für Glüh-/Anlauffarben</td>
+<td>Muss</td>
+<td>✦</td>
+<td>Barrierefreiheit</td>
+</tr>
+<tr>
+<td>Schwierigkeit „Gemütlich“ beim Schmieden</td>
+<td>Soll</td>
+<td>✦</td>
+<td>Mehr Spieler erreichen</td>
+</tr>
+<tr>
+<td>Fotomodus</td>
+<td>Soll</td>
+<td>–</td>
+<td>Spieler machen Werbung</td>
+</tr>
+<tr>
+<td>Werkbuch mit Zeichnungen</td>
+<td>Soll</td>
+<td>✦ (einfach)</td>
+<td>Stil</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="website-und-marketing">Website und Marketing</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Idee</th>
+<th>Wert</th>
+<th>Demo?</th>
+<th>Prüfung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wärmekarte live auf der Website</td>
+<td>Kann</td>
+<td>–</td>
+<td>Braucht Server</td>
+</tr>
+<tr>
+<td>Entwicklungstagebuch jede Woche</td>
+<td>Muss</td>
+<td>✦</td>
+<td>Vertrauen</td>
+</tr>
+<tr>
+<td>Kurze Schmiede-Videos für soziale Netze</td>
+<td>Muss</td>
+<td>✦</td>
+<td>Billigste Werbung</td>
+</tr>
+<tr>
+<td>Galerie berühmter Spielerklingen</td>
+<td>Kann</td>
+<td>–</td>
+<td>Braucht Server</td>
+</tr>
+<tr>
+<td>Presse-Paket</td>
+<td>Soll</td>
+<td>✦</td>
+<td>Erleichtert Berichte</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="verworfene-ideen-mit-grund">Verworfene Ideen (mit Grund)</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Idee</th>
+<th>Grund</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lootboxen</td>
+<td>Unfair, Glücksspiel</td>
+</tr>
+<tr>
+<td>Kaufbare Erfahrungspunkte</td>
+<td>Bezahlen für Stärke</td>
+</tr>
+<tr>
+<td>Echte Flüssigkeitssimulation für Pfützen</td>
+<td>Viel zu teuer für den Laptop</td>
+</tr>
+<tr>
+<td>Charakterstufen (Level 1–60)</td>
+<td>Trennt Spieler, passt nicht zu Fertigkeiten</td>
+</tr>
+<tr>
+<td>Feste Klassen</td>
+<td>Passt nicht zum Handwerk</td>
+</tr>
+<tr>
+<td>Offenes PvP überall</td>
+<td>Verjagt die Macher-Zielgruppe</td>
+</tr>
+<tr>
+<td>Fliegen (Reittiere)</td>
+<td>Macht Transport und Wege sinnlos</td>
+</tr>
+</tbody>
+</table></div><nav class="blaettern"><a href="qualitaet-risiken.html">← Qualität, Prüfung und Risiken</a><a href="offene-fragen.html">Offene Fragen an den Entwickler →</a></nav>
+</main>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" role="img" aria-labelledby="t">
+<title id="t">Geldquellen und Geldsenken (eigene Grafik)</title>
+<rect width="1000" height="420" rx="18" fill="#13233d"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c9a45c"/></marker></defs>
+<g font-family="Georgia, serif" fill="#e9e4d8">
+  <text x="140" y="44" text-anchor="middle" font-size="22" fill="#7fb58a">Quellen</text>
+  <text x="860" y="44" text-anchor="middle" font-size="22" fill="#d97a5a">Senken</text>
+  <g font-size="15">
+    <rect x="30" y="70" width="220" height="44" rx="10" fill="#1b3050" stroke="#7fb58a"/><text x="140" y="98" text-anchor="middle">NPC-Aufträge</text>
+    <rect x="30" y="130" width="220" height="44" rx="10" fill="#1b3050" stroke="#7fb58a"/><text x="140" y="158" text-anchor="middle">Verkauf an NPC-Händler</text>
+    <rect x="30" y="190" width="220" height="44" rx="10" fill="#1b3050" stroke="#7fb58a"/><text x="140" y="218" text-anchor="middle">Beute von Gegnern</text>
+    <rect x="30" y="250" width="220" height="44" rx="10" fill="#1b3050" stroke="#7fb58a"/><text x="140" y="278" text-anchor="middle">Weltereignisse</text>
+
+    <rect x="750" y="70" width="220" height="40" rx="10" fill="#1b3050" stroke="#d97a5a"/><text x="860" y="96" text-anchor="middle">Marktgebühren</text>
+    <rect x="750" y="118" width="220" height="40" rx="10" fill="#1b3050" stroke="#d97a5a"/><text x="860" y="144" text-anchor="middle">Werkstatt-Ausbau</text>
+    <rect x="750" y="166" width="220" height="40" rx="10" fill="#1b3050" stroke="#d97a5a"/><text x="860" y="192" text-anchor="middle">Reparatur, Verschleiß</text>
+    <rect x="750" y="214" width="220" height="40" rx="10" fill="#1b3050" stroke="#d97a5a"/><text x="860" y="240" text-anchor="middle">Steuern, Zunftbeiträge</text>
+    <rect x="750" y="262" width="220" height="40" rx="10" fill="#1b3050" stroke="#d97a5a"/><text x="860" y="288" text-anchor="middle">Reisen, Fähren</text>
+    <rect x="750" y="310" width="220" height="40" rx="10" fill="#1b3050" stroke="#d97a5a"/><text x="860" y="336" text-anchor="middle">Gemeinschaftsprojekte</text>
+  </g>
+  <circle cx="500" cy="210" r="110" fill="#1b3050" stroke="#c9a45c" stroke-width="3"/>
+  <text x="500" y="196" text-anchor="middle" font-size="22" fill="#c9a45c">Spieler-</text>
+  <text x="500" y="224" text-anchor="middle" font-size="22" fill="#c9a45c">wirtschaft</text>
+  <text x="500" y="254" text-anchor="middle" font-size="13" fill="#a9b2c3">Handel zwischen Spielern</text>
+  <text x="500" y="272" text-anchor="middle" font-size="13" fill="#a9b2c3">verschiebt Geld, erzeugt keins</text>
+  <text x="500" y="395" text-anchor="middle" font-size="14" fill="#a9b2c3">Ziel: Quellen und Senken im Gleichgewicht – sonst steigen alle Preise.</text>
+</g>
+<g stroke="#c9a45c" stroke-width="2.5" fill="none" marker-end="url(#pf)">
+  <path d="M252 92 C320 110 360 150 396 175"/><path d="M252 152 C320 160 360 180 390 195"/><path d="M252 212 H388"/><path d="M252 272 C320 260 360 240 392 228"/>
+  <path d="M606 170 C660 130 700 100 746 90"/><path d="M610 190 C670 160 710 145 746 138"/><path d="M612 205 C680 195 720 188 746 186"/><path d="M612 220 C680 228 720 232 746 234"/><path d="M608 238 C670 262 710 276 746 282"/><path d="M600 260 C660 300 700 322 746 330"/>
+</g>
+</svg>

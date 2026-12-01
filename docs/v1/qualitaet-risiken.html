@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qualität, Prüfung und Risiken – Siphunix Design-Dokument</title>
+<meta name="description" content="Arbeitsregeln, wie geprüft wird, die vier Prüffragen für jede Idee, und die größten Risiken mit Gegenmaßnahmen.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a class="aktiv" aria-current="page" href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="qualitaet-pruefung-und-risiken">Qualität, Prüfung und Risiken</h1><p class="kapitel-meta">Produktion · Kapitel 25</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#arbeitsregeln">Arbeitsregeln</a></li><li><a href="#die-vier-prueffragen-fuer-jede-idee-und-jedes-feature">Die vier Prüffragen (für jede Idee und jedes Feature)</a></li><li><a href="#pruefarten">Prüfarten</a></li><li><a href="#selbstpruefung-dieses-dokuments">Selbstprüfung dieses Dokuments</a></li><li><a href="#risiken">Risiken</a></li><li><a href="#aenderungsprotokoll-dieses-dokuments">Änderungsprotokoll dieses Dokuments</a></li></ul></details>
+<h2 id="arbeitsregeln">Arbeitsregeln</h2>
+<ol>
+<li><strong>Gebaut ist nicht geprüft.</strong> Etwas gilt erst als fertig, wenn es im Spiel getestet wurde, mit Beleg (Bild, Video, Messwert).</li>
+<li><strong>Nichts vortäuschen.</strong> Was nicht funktioniert, steht im Tagebuch. Prototypen heißen Prototypen.</li>
+<li><strong>Keine toten Knöpfe.</strong> Jeder Knopf tut etwas oder ist ausgegraut mit Erklärung.</li>
+<li><strong>Messen, nicht schätzen.</strong> Leistung wird auf dem Entwickler-Laptop gemessen.</li>
+<li><strong>Kleine Schritte.</strong> Jede Änderung einzeln, mit Sicherung davor.</li>
+<li><strong>Lizenz vor Verwendung.</strong> Kein Asset ohne Eintrag in der Lizenzliste.</li>
+<li><strong>Keine Ausgaben ohne Zustimmung.</strong></li>
+<li><strong>Der Plan ist verbindlich.</strong> Änderungen am Plan werden mit Datum im Änderungsprotokoll festgehalten.</li>
+</ol>
+<h2 id="die-vier-prueffragen-fuer-jede-idee-und-jedes-feature">Die vier Prüffragen (für jede Idee und jedes Feature)</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Frage</th>
+<th>Bedeutung</th>
+<th>Wenn nein</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Ergibt es Sinn?</strong></td>
+<td>Passt es zu den Säulen und zur Welt?</td>
+<td>Streichen oder auf die Ideenliste</td>
+</tr>
+<tr>
+<td><strong>2. Kommt es gut an?</strong></td>
+<td>Macht es Spielern Spaß? Würde der Entwickler es gern spielen?</td>
+<td>Überarbeiten oder streichen</td>
+</tr>
+<tr>
+<td><strong>3. Ist es zu viel?</strong></td>
+<td>Braucht man es jetzt, oder kann es warten? Kostet es zu viel Zeit oder Leistung?</td>
+<td>Verschieben</td>
+</tr>
+<tr>
+<td><strong>4. Ist es zu wenig?</strong></td>
+<td>Fehlt etwas, damit es wirkt?</td>
+<td>Ergänzen</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="pruefarten">Prüfarten</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Art</th>
+<th>Wer</th>
+<th>Wann</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Automatische Tests</strong></td>
+<td>Claude</td>
+<td>Bei jeder Änderung an Kernsystemen (Schmieden, Gegenstände, Speichern)</td>
+</tr>
+<tr>
+<td><strong>Im Editor gespielt</strong></td>
+<td>Claude</td>
+<td>Täglich</td>
+</tr>
+<tr>
+<td><strong>Fertiger Build auf dem Entwickler-PC</strong></td>
+<td>Claude (mit Zugriff) und Entwickler</td>
+<td>Am Ende jeder Woche</td>
+</tr>
+<tr>
+<td><strong>Gefühlsprüfung</strong></td>
+<td><strong>Nur der Entwickler</strong></td>
+<td>Nach Tag 4 (Schlag), Tag 7, Tag 14</td>
+</tr>
+<tr>
+<td><strong>Fremde Tester</strong></td>
+<td>Freunde, Discord</td>
+<td>Ab Phase 2</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="selbstpruefung-dieses-dokuments">Selbstprüfung dieses Dokuments</h2>
+<p>Claude hat dieses Dokument mit den vier Prüffragen durchgesehen. Ergebnis:</p>
+<p><strong>Ergibt es Sinn?</strong>
+- Ja: Die Säulen tragen sich gegenseitig. Schmieden braucht Erz (Abenteuer), Abenteurer brauchen Waffen (Handwerk), beide brauchen einander (Gemeinschaft), und das wirkt auf die Welt (Wärme, Ruf).
+- Risiko: Die Lore ist groß. Für die Demo wird nur ein kleiner Teil gebraucht (Prolog). Das ist so gewollt.</p>
+<p><strong>Kommt es gut an?</strong>
+- Schmieden mit echten Techniken (Glüh- und Anlauffarben) ist selten in Spielen und sieht in Videos gut aus. Das ist ein starkes Verkaufsargument.
+- Unsicher: Ob Spieler 60 Minuten Schmieden am Stück mögen. Deshalb hat der Prolog Kampf und Erkundung eingestreut.</p>
+<p><strong>Ist es zu viel?</strong>
+- <strong>Für die Demo ja, wenn man alles auf einmal will.</strong> Deshalb gibt es die Kürzungsliste.
+- 14 Tage für die Demo sind <strong>sehr knapp</strong>, auch mit klarer Planung. Ehrliche Schätzung: Das Schmieden in hoher Qualität braucht allein 5–6 Tage. Wenn Tag 4 länger dauert, verschiebt sich alles.
+- Das ganze Spiel (Vollversion) ist ein Projekt von <strong>mindestens 10–12 Monaten</strong>, eher länger.</p>
+<p><strong>Ist es zu wenig?</strong>
+- Bisher wenig über <strong>Langzeitmotivation nach der Demo</strong> (was machen Spieler nach 50 Stunden?). Antwort im Plan: Meisterränge, Damast, beseelte Waffen, Gemeinschaftsprojekte, Werkstatt-Ausbau, Wettbewerbe, Ruhm. Das sollte nach der Demo genauer ausgearbeitet werden.
+- Wenig über <strong>Einstieg für Spieler, die nicht schmieden wollen.</strong> Antwort: Sie können Bergleute, Händler, Fuhrleute oder Kämpfer sein, brauchen aber Schmiede. Das muss in Phase 3 getestet werden.</p>
+<h2 id="risiken">Risiken</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Risiko</th>
+<th>Wahrscheinlichkeit</th>
+<th>Folge</th>
+<th>Gegenmaßnahme</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Schmieden fühlt sich nicht gut an</strong></td>
+<td>Mittel</td>
+<td>Hoch – das Spiel steht und fällt damit</td>
+<td>Tag 4 als Prüfpunkt; lieber 2 Tage länger am Schmieden als ein schlechtes Spiel</td>
+</tr>
+<tr>
+<td><strong>14 Tage reichen nicht</strong></td>
+<td>Hoch</td>
+<td>Mittel</td>
+<td>Kürzungsliste; Demo-Termin ehrlich verschieben statt halbfertig veröffentlichen</td>
+</tr>
+<tr>
+<td><strong>Laptop schafft 60 FPS auf Mittel nicht</strong></td>
+<td>Mittel</td>
+<td>Mittel</td>
+<td>Tag 1 messen; Lumen auf Mittel aus; Hochskalierung</td>
+</tr>
+<tr>
+<td><strong>Claude kann den Unreal-Editor nur langsam bedienen</strong></td>
+<td>Hoch</td>
+<td>Mittel</td>
+<td>Möglichst viel in C++ und Datentabellen; Editor-Arbeit bündeln; Entwickler hilft bei Klickarbeit</td>
+</tr>
+<tr>
+<td><strong>Lizenzprobleme bei Assets</strong></td>
+<td>Mittel</td>
+<td>Hoch (Verkauf unmöglich)</td>
+<td>Lizenzliste vor Verwendung; im Zweifel eigene Modelle</td>
+</tr>
+<tr>
+<td><strong>Mehrspieler zu aufwendig</strong></td>
+<td>Hoch</td>
+<td>Hoch</td>
+<td>Stufenplan; Entscheidung nach Phase 2 anhand echter Zahlen</td>
+</tr>
+<tr>
+<td><strong>Serverkosten zu hoch</strong></td>
+<td>Mittel</td>
+<td>Hoch</td>
+<td>Erst Server, wenn Einnahmen da sind; Koop-Option</td>
+</tr>
+<tr>
+<td><strong>Missbrauch in der Wirtschaft</strong></td>
+<td>Mittel (später)</td>
+<td>Mittel</td>
+<td>Server entscheidet, Protokolle, Handelsgrenzen</td>
+</tr>
+<tr>
+<td><strong>Zu große Welt für zu wenig Inhalt</strong></td>
+<td>Mittel</td>
+<td>Mittel</td>
+<td>Erst kleine, dichte Gebiete, dann wachsen</td>
+</tr>
+<tr>
+<td><strong>Motivation sinkt bei langen Projekten</strong></td>
+<td>Mittel</td>
+<td>Hoch</td>
+<td>Jede Woche sichtbare Ergebnisse, Tagebuch, kleine Veröffentlichungen</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="aenderungsprotokoll-dieses-dokuments">Änderungsprotokoll dieses Dokuments</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Datum</th>
+<th>Version</th>
+<th>Änderung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>02.12.2026</td>
+<td>1</td>
+<td>Erste vollständige Fassung des Design-Dokuments (Neustart in Unreal). Wartet auf Prüfung durch den Entwickler.</td>
+</tr>
+</tbody>
+</table></div><nav class="blaettern"><a href="roadmap.html">← Roadmap nach der Demo</a><a href="ideenspeicher.html">Ideenspeicher →</a></nav>
+</main>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

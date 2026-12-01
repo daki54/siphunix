@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geschäftsmodell und Veröffentlichung – Siphunix Design-Dokument</title>
+<meta name="description" content="Preis, Plattform (Steam oder itch.io), faires Modell ohne Bezahlen für Stärke, Kosten, Marketing und Rechtliches.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a class="aktiv" aria-current="page" href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="geschaeftsmodell-und-veroeffentlichung">Geschäftsmodell und Veröffentlichung</h1><p class="kapitel-meta">Produktion · Kapitel 22</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#grundsatz">Grundsatz</a></li><li><a href="#modell-nach-phasen">Modell nach Phasen</a></li><li><a href="#plattform-steam-oder-itch-io">Plattform: Steam oder itch.io</a></li><li><a href="#unreal-lizenz">Unreal-Lizenz</a></li><li><a href="#kosten-bis-zur-demo">Kosten bis zur Demo</a></li><li><a href="#name">Name</a></li><li><a href="#marketing-kostenlos">Marketing (kostenlos)</a></li><li><a href="#rechtliches-ueberblick-keine-rechtsberatung">Rechtliches (Überblick, keine Rechtsberatung)</a></li><li><a href="#entscheidungen">Entscheidungen</a></li><li><a href="#offene-fragen">Offene Fragen</a></li></ul></details>
+<h2 id="grundsatz">Grundsatz</h2>
+<p><strong>Fair und ehrlich.</strong> Kein Bezahlen für Stärke. Kein Glücksspiel mit Echtgeld (keine Lootboxen). Kein künstliches Warten, das man wegkaufen muss. Wer Geld ausgibt, unterstützt das Spiel und bekommt Kosmetik oder Inhalte – nie einen Vorteil gegenüber anderen.</p>
+<h2 id="modell-nach-phasen">Modell nach Phasen</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Modell</th>
+<th>Preis (Vorschlag)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Demo</strong></td>
+<td>Einmalkauf oder kostenlos mit „Zahl, was du willst“</td>
+<td>0–5 €</td>
+</tr>
+<tr>
+<td><strong>Early Access</strong> (Mehrspieler Stufe 2–3)</td>
+<td>Einmalkauf, früher Zugang zur wachsenden Welt</td>
+<td>10–15 €</td>
+</tr>
+<tr>
+<td><strong>Vollversion</strong></td>
+<td>Einmalkauf, <strong>kein Abo</strong></td>
+<td>20–25 €</td>
+</tr>
+<tr>
+<td><strong>Danach</strong></td>
+<td>Kosmetik-Laden (Kleidung, Werkstatt-Einrichtung, Wappenteile), große Erweiterungen als bezahlte Inhalte</td>
+<td>je nach Inhalt</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Warum kein Abo?</strong> Abos schrecken neue Spieler ab und lohnen sich nur bei sehr großen Spielerzahlen. Einmalkauf plus Kosmetik ist für ein kleines Team fairer und verständlicher. Die laufenden Serverkosten müssen aus Verkäufen gedeckt werden; das wird vor dem Online-Start neu gerechnet.</p>
+<h2 id="plattform-steam-oder-itch-io">Plattform: Steam oder itch.io</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>itch.io</strong></th>
+<th><strong>Steam</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Einstiegskosten</td>
+<td>Kostenlos</td>
+<td>100 USD pro Spiel (Steam Direct Fee)</td>
+</tr>
+<tr>
+<td>Anteil der Plattform</td>
+<td>Frei wählbar, Standard 10 %</td>
+<td>Üblicherweise 30 %</td>
+</tr>
+<tr>
+<td>Reichweite</td>
+<td>Klein, aber offen für Indie-Spiele</td>
+<td>Sehr groß</td>
+</tr>
+<tr>
+<td>Gut für</td>
+<td>Demo, frühe Tests, Spender</td>
+<td>Early Access, Vollversion</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Fakten:</strong>
+- Bei itch.io legt der Verkäufer selbst fest, wie viel Prozent die Plattform bekommt, von 0 bis 100 %; der Standard liegt bei 10 %.
+- Steam verlangt pro neuer App 100 USD. Die Gebühr wird nicht erstattet, kann aber mit einer späteren Auszahlung verrechnet werden, sobald das Produkt mindestens 1.000 USD bereinigten Umsatz erreicht hat.</p>
+<p><strong>Empfehlung:</strong>
+1. <strong>Demo auf itch.io</strong> (kostenlos, sofort möglich, kein Geld nötig). Optional „Zahl, was du willst“.
+2. <strong>Gleichzeitig eine Steam-Seite vorbereiten</strong>, sobald das Spiel bereit für Early Access ist und der Entwickler die 100 USD freigibt. Wunschlisten auf Steam sind das wichtigste Werbemittel für spätere Verkäufe.
+3. <strong>Die Steam-Gebühr wird nur mit ausdrücklicher Zustimmung des Entwicklers bezahlt.</strong></p>
+<h2 id="unreal-lizenz">Unreal-Lizenz</h2>
+<ul>
+<li>Für Spieleentwickler ist Unreal Engine bis <strong>1 Million USD Brutto-Umsatz pro Produkt</strong> kostenlos; darüber fallen <strong>5 %</strong> an.</li>
+<li>Umsätze im Epic Games Store sind davon ausgenommen.</li>
+<li>Man muss Epic informieren, sobald man mit einem Produkt Einnahmen erzielt.</li>
+<li><strong>Das ist keine Rechtsberatung.</strong> Vor dem ersten Verkauf die aktuellen Bedingungen selbst lesen.</li>
+</ul>
+<h2 id="kosten-bis-zur-demo">Kosten bis zur Demo</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Posten</th>
+<th>Kosten</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Unreal Engine</td>
+<td>0 €</td>
+</tr>
+<tr>
+<td>Blender</td>
+<td>0 €</td>
+</tr>
+<tr>
+<td>Freie Assets (CC0)</td>
+<td>0 €</td>
+</tr>
+<tr>
+<td>GitHub (Website, Code)</td>
+<td>0 € (kostenlose Stufe)</td>
+</tr>
+<tr>
+<td>itch.io</td>
+<td>0 €</td>
+</tr>
+<tr>
+<td><strong>Summe</strong></td>
+<td><strong>0 €</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Spätere mögliche Kosten (nur mit Zustimmung): Steam-Gebühr (100 USD), Server (ab Mehrspieler Stufe 2), Musik vom Komponisten, Sprachausgabe, Rechtsberatung.</p>
+<h2 id="name">Name</h2>
+<p>„Siphunix“ ist kurz und einzigartig, aber schwer auszusprechen und verrät nicht, worum es geht. Vorschläge, falls ein neuer Name gewünscht ist (vor Verwendung auf Markenrechte prüfen):
+- <strong>Glutmark</strong>
+- <strong>Ambossherz</strong>
+- <strong>Die Letzte Esse</strong>
+- <strong>Hammerfall</strong> (wahrscheinlich besetzt – Beispiel für einen Namen, den man prüfen muss)
+- <strong>Forgebound</strong> (englisch, für internationalen Markt)
+- <strong>Emberkeep</strong> (englisch)</p>
+<p><strong>Empfehlung:</strong> Siphunix als Name behalten, mit Untertitel: <strong>„Siphunix – Die Letzte Esse“</strong> (englisch: <em>„Siphunix – The Last Forge“</em>). Das erklärt das Spiel und behält den Namen.</p>
+<h2 id="marketing-kostenlos">Marketing (kostenlos)</h2>
+<ol>
+<li><strong>Website</strong> (GitHub Pages, dieses Dokument) mit Entwicklungstagebuch.</li>
+<li><strong>Kurze Videos</strong> (15–30 Sekunden) vom Schmieden: Funken, Glühfarben, Abschrecken. Schmieden sieht auf Video gut aus. Für TikTok, YouTube Shorts, Instagram, Reddit.</li>
+<li><strong>Wöchentliches Entwicklungsupdate</strong> auf der Website und in sozialen Netzen.</li>
+<li><strong>Reddit:</strong> Unterforen für Indie-Spiele und Unreal (Regeln jedes Forums beachten, kein Spam).</li>
+<li><strong>Discord-Server</strong> für Tester und Fans (kostenlos).</li>
+<li><strong>Spielmessen und Steam Next Fest</strong> später (Steam Next Fest setzt eine Steam-Seite voraus).</li>
+<li><strong>Presse-Paket</strong> auf der Website: Logo, Bilder, Kurztext, Kontakt.</li>
+</ol>
+<h2 id="rechtliches-ueberblick-keine-rechtsberatung">Rechtliches (Überblick, keine Rechtsberatung)</h2>
+<ul>
+<li><strong>Impressum</strong> auf der Website (in Deutschland für geschäftsmäßige Seiten Pflicht).</li>
+<li><strong>Datenschutzerklärung</strong> (Website ohne Tracking braucht wenig; Online-Spiel braucht mehr).</li>
+<li><strong>Altersfreigabe:</strong> Für Steam und itch.io gibt es Fragebögen zum Inhalt. Für eine Veröffentlichung im Handel in Deutschland gäbe es die USK; für digitale Plattformen reicht meist das IARC-System oder die Selbstauskunft der Plattform – vor Veröffentlichung prüfen.</li>
+<li><strong>Lizenzliste</strong> aller Assets.</li>
+<li><strong>Steuern:</strong> Einnahmen aus Verkäufen sind steuerpflichtig. Vor dem ersten Verkauf mit einer Steuerberatung oder dem Finanzamt klären (z. B. Kleinunternehmerregelung).</li>
+</ul>
+<h2 id="entscheidungen">Entscheidungen</h2>
+<ul>
+<li>Kein Bezahlen für Stärke, keine Lootboxen, kein Abo.</li>
+<li>Demo zuerst auf itch.io, Steam später mit Zustimmung.</li>
+<li>Kosten bis zur Demo: 0 €.</li>
+</ul>
+<h2 id="offene-fragen">Offene Fragen</h2>
+<ol>
+<li>Demo kostenlos, „Zahl, was du willst“ oder fester kleiner Preis?</li>
+<li>Name „Siphunix – Die Letzte Esse“ einverstanden?</li>
+</ol><nav class="blaettern"><a href="server.html">← Mehrspieler und Server</a><a href="demo-plan.html">Der 14-Tage-Plan zur Demo →</a></nav>
+</main>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

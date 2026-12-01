@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kampf – Siphunix Design-Dokument</title>
+<meta name="description" content="Bodenständiger Nahkampf mit Gewicht, Waffenarten, Rüstung, Glutsprache, Gegner-KI und Regeln für Spielerkampf.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a class="aktiv" aria-current="page" href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="kampf">Kampf</h1><p class="kapitel-meta">Spielsysteme · Kapitel 11</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#grundsatz">Grundsatz</a></li><li><a href="#steuerung">Steuerung</a></li><li><a href="#ausdauer-im-kampf">Ausdauer im Kampf</a></li><li><a href="#waffenarten">Waffenarten</a></li><li><a href="#schadensarten-und-ruestung">Schadensarten und Rüstung</a></li><li><a href="#faehigkeiten">Fähigkeiten</a></li><li><a href="#glutsprache-magie">Glutsprache (Magie)</a></li><li><a href="#gegner-verhalten">Gegner-Verhalten</a></li><li><a href="#spieler-gegen-spieler-pvp">Spieler gegen Spieler (PvP)</a></li><li><a href="#gruppenkampf-pve">Gruppenkampf (PvE)</a></li><li><a href="#kampf-und-handwerk-verbinden">Kampf und Handwerk verbinden</a></li><li><a href="#demo-umfang">Demo-Umfang</a></li><li><a href="#entscheidungen">Entscheidungen</a></li><li><a href="#offene-fragen">Offene Fragen</a></li></ul></details>
+<h2 id="grundsatz">Grundsatz</h2>
+<p>Kampf in Siphunix ist <strong>bodenständig und körperlich</strong>. Kein Herumspringen, keine leuchtenden Zahlen über den Köpfen in Massen. Jeder Schlag hat Gewicht. Gute Ausrüstung macht einen spürbaren Unterschied, aber Können entscheidet. Und: <strong>Kampf ist wichtig, aber nicht der Mittelpunkt.</strong> Er liefert Erz, Trophäen, Gefahr und Abenteuer – und er nutzt die Ausrüstung ab, die Schmiede herstellen.</p>
+<h2 id="steuerung">Steuerung</h2>
+<ul>
+<li><strong>Linke Maustaste:</strong> leichter Angriff. Mehrmals = Kombination (max. 3).</li>
+<li><strong>Linke Maustaste halten:</strong> schwerer Angriff (lädt auf, verbraucht mehr Ausdauer).</li>
+<li><strong>Rechte Maustaste:</strong> blocken (mit Schild oder Waffe).</li>
+<li><strong>Rechte Maustaste genau beim Treffer:</strong> <strong>Parade</strong> (öffnet den Gegner kurz).</li>
+<li><strong>Leertaste + Richtung:</strong> Ausweichschritt.</li>
+<li><strong>Q / E / R:</strong> drei Fähigkeiten (siehe unten).</li>
+<li><strong>Tab:</strong> Gegner anvisieren (weiche Zielhilfe, kein hartes Festkleben).</li>
+</ul>
+<h2 id="ausdauer-im-kampf">Ausdauer im Kampf</h2>
+<p>Jeder Angriff, jeder Block und jeder Ausweichschritt kostet Ausdauer. Leere Ausdauer = langsame Angriffe, Blocken bricht durch. <strong>Ausdauer-Management</strong> ist der Kern des Kampfes. Schwere Rüstung kostet mehr Ausdauer pro Bewegung.</p>
+<h2 id="waffenarten">Waffenarten</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Waffe</th>
+<th>Stärken</th>
+<th>Schwächen</th>
+<th>Besonderheit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Dolch</strong></td>
+<td>Sehr schnell, wenig Ausdauer</td>
+<td>Kurze Reichweite, wenig Schaden gegen Rüstung</td>
+<td>Rückenangriff doppelter Schaden</td>
+</tr>
+<tr>
+<td><strong>Kurzschwert</strong></td>
+<td>Schnell, mit Schild</td>
+<td>Mittlere Reichweite</td>
+<td>Gute Paraden</td>
+</tr>
+<tr>
+<td><strong>Langschwert</strong></td>
+<td>Ausgewogen, einhändig oder beidhändig</td>
+<td>Nichts herausragend</td>
+<td>Halbschwert-Technik gegen Rüstung (Fähigkeit)</td>
+</tr>
+<tr>
+<td><strong>Streitaxt</strong></td>
+<td>Hoher Schaden, Schild brechen</td>
+<td>Langsam</td>
+<td>Hakt Schilde weg</td>
+</tr>
+<tr>
+<td><strong>Streithammer</strong></td>
+<td><strong>Stark gegen Rüstung und Rostwesen</strong></td>
+<td>Langsam, schwer</td>
+<td>Betäubt bei schwerem Treffer</td>
+</tr>
+<tr>
+<td><strong>Speer</strong></td>
+<td>Größte Reichweite</td>
+<td>Schwach im Gedränge</td>
+<td>Gut gegen Tiere</td>
+</tr>
+<tr>
+<td><strong>Hellebarde</strong></td>
+<td>Reichweite und Wucht</td>
+<td>Sehr langsam</td>
+<td>Gruppenkampf</td>
+</tr>
+<tr>
+<td><strong>Bogen</strong></td>
+<td>Fernkampf, leise</td>
+<td>Wenig Schaden gegen Rüstung</td>
+<td>Pfeilspitzen vom Schmied wählbar</td>
+</tr>
+<tr>
+<td><strong>Armbrust</strong></td>
+<td>Durchschlag</td>
+<td>Langsames Nachladen</td>
+<td>Bolzen vom Schmied</td>
+</tr>
+<tr>
+<td><strong>Schild</strong></td>
+<td>Blocken</td>
+<td>Gewicht</td>
+<td>Schildstoß</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Die Waffe, wie sie geschmiedet wurde, zählt:</strong> Länge, Gewicht, Balance und Härte aus dem Schmieden wirken direkt auf Tempo, Reichweite, Schaden und Haltbarkeit. Ein kopflastiges Schwert schlägt härter, aber langsamer. Ein hartes Schwert bleibt scharf, kann aber bei harten Paraden splittern.</p>
+<h2 id="schadensarten-und-ruestung">Schadensarten und Rüstung</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Schadensart</th>
+<th>Waffen</th>
+<th>Gut gegen</th>
+<th>Schlecht gegen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Schnitt</strong></td>
+<td>Schwerter, Äxte</td>
+<td>Ungepanzerte, Tiere</td>
+<td>Kettenhemd, Platte</td>
+</tr>
+<tr>
+<td><strong>Stich</strong></td>
+<td>Dolch, Speer, Pfeile, Schwertspitze</td>
+<td>Kettenhemd</td>
+<td>Platte</td>
+</tr>
+<tr>
+<td><strong>Wucht</strong></td>
+<td>Hämmer, Keulen, Schildstoß</td>
+<td>Platte, Rostwesen, Steinwesen</td>
+<td>Leichte, ausweichende Gegner</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Rüstungsarten:</strong>
+| Rüstung | Schutz | Gewicht | Besonderheit |
+|---|---|---|---|
+| Gepolstert (Gambeson) | Gering gegen alles | Leicht | Wärmt |
+| Leder | Gegen Schnitt | Leicht | Leise |
+| Kettenhemd | Stark gegen Schnitt | Mittel | Schwach gegen Stich und Wucht |
+| Platte | Stark gegen Schnitt und Stich | Schwer | Ausdauer-Kosten, laut |</p>
+<h2 id="faehigkeiten">Fähigkeiten</h2>
+<p>Jeder Charakter wählt <strong>drei Fähigkeiten</strong> für Q, E und R. Fähigkeiten kommen aus der Waffenart und den Fertigkeiten. Beispiele:</p>
+<p><strong>Langschwert:</strong>
+- <em>Halbschwert:</em> Klinge mit der zweiten Hand greifen, Stich durch Rüstungslücken.
+- <em>Mordschlag:</em> Mit dem Knauf zuschlagen (Wuchtschaden, betäubt kurz).
+- <em>Wechselhau:</em> Schnelle Folge aus zwei Richtungen.</p>
+<p><strong>Streithammer:</strong>
+- <em>Ambossschlag:</em> Schwerer Überkopfschlag, betäubt.
+- <em>Gegenstoß:</em> Nach einem Block sofort Stoß mit dem Schaft.
+- <em>Erschüttern:</em> Schlag auf den Boden, Gegner in der Nähe stolpern.</p>
+<p><strong>Allgemein:</strong>
+- <em>Zweiter Atem:</em> Ausdauer schnell auffüllen (lange Abklingzeit).
+- <em>Kampfschrei:</em> Gegner kurz verunsichern.
+- <em>Verbinden:</em> Blutung stoppen, etwas Leben zurück.</p>
+<h2 id="glutsprache-magie">Glutsprache (Magie)</h2>
+<p>Glutsprecher brauchen einen <strong>Fokus</strong> (Ring, Stab, Amulett aus der Werkstatt eines Feinschmieds).
+- <em>Glutwärme:</em> Verbündete wärmen (gegen Kälte), etwas heilen.
+- <em>Glutklinge:</em> Eine Waffe kurz erhitzen (mehr Schaden, verschleißt aber schneller).
+- <em>Funkenschleier:</em> Funkenwolke blendet Gegner.
+- <em>Glutband:</em> Gegner kurz festhalten.
+- <strong>Ausbrennen:</strong> Zu viel Glutsprache in kurzer Zeit = Erschöpfung (Wärme sinkt, Ausdauer halbiert).</p>
+<p>Glutsprache ist <strong>ergänzend</strong>, nicht stärker als Waffen. Ein Glutsprecher kämpft trotzdem mit Klinge oder Stab.</p>
+<h2 id="gegner-verhalten">Gegner-Verhalten</h2>
+<p>Gegner haben einfache, lesbare Verhaltensmuster:
+- <strong>Wahrnehmung:</strong> Sehen (Sichtkegel, Licht), Hören (laute Rüstung, Rennen).
+- <strong>Zustände:</strong> Wachen → Misstrauisch → Kampf → Flucht (bei Tieren, wenn verletzt) → Rückkehr.
+- <strong>Ankündigung:</strong> Jeder starke Angriff hat eine sichtbare Ausholbewegung, damit Spieler reagieren können.
+- <strong>Gruppen:</strong> Wölfe umkreisen und greifen von hinten an. Banditen halten Abstand mit Bögen und schicken Nahkämpfer vor. Rostwesen sind langsam, aber zahlreich.</p>
+<h2 id="spieler-gegen-spieler-pvp">Spieler gegen Spieler (PvP)</h2>
+<p>PvP ist <strong>freiwillig und geregelt</strong>:
+- <strong>Sichere Gebiete:</strong> Städte, Dörfer, Startgebiete. Kein PvP möglich.
+- <strong>Duelle:</strong> Überall möglich, wenn beide zustimmen. Kein Verlust.
+- <strong>Turniere:</strong> In Kronamboss geplant, mit Preisen und Ruhm. Ausrüstung wird nicht beschädigt.
+- <strong>Grenzland:</strong> Wenige, klar markierte Gebiete (z. B. Teile der Frostgrenze, die Verlassenen Gänge der Zeche), in denen PvP erlaubt ist. Dort gibt es bessere Rohstoffe. Wer dort stirbt, verliert einen Teil des Rucksacks (nicht die Ausrüstung).
+- <strong>Keine Belohnung für das Töten Schwächerer.</strong> Wer viel schwächere Spieler angreift, bekommt ein Kopfgeld.</p>
+<p><strong>In der Demo:</strong> Kein PvP. Nur Duelle im Mehrspieler-Prototyp, wenn die Zeit reicht.</p>
+<h2 id="gruppenkampf-pve">Gruppenkampf (PvE)</h2>
+<ul>
+<li><strong>Gruppen</strong> bis 5 Spieler.</li>
+<li><strong>Gruppen-Gewölbe</strong> (später): Instanzierte Gebiete mit Bossen, z. B. die Tiefen Ebenen der Zeche.</li>
+<li><strong>Weltereignisse:</strong> Rostfäule-Ausbruch in einem Dorf, Angriff der Kalten auf eine Esse. Jeder in der Nähe kann helfen, Belohnung je nach Beitrag.</li>
+<li><strong>Rollen ohne Klassen:</strong> Schwere Rüstung + Schild übernimmt die Front, Hämmer brechen Rüstung, Bögen und Glutsprecher unterstützen. Rollen entstehen aus Ausrüstung, nicht aus Klassenwahl.</li>
+</ul>
+<h2 id="kampf-und-handwerk-verbinden">Kampf und Handwerk verbinden</h2>
+<ul>
+<li>Jede Waffe verliert Haltbarkeit pro Treffer, jede Rüstung pro erhaltenem Treffer.</li>
+<li>Rostwesen lassen bei Treffern <strong>Rost</strong> auf der Ausrüstung zurück (schnellerer Verschleiß, wenn man nicht ölt).</li>
+<li>Starke Gegner lassen <strong>Trophäen</strong> fallen, die in der Werkstatt verwendet werden (Wolfszähne für Ketten, Trollknochen für Griffe, Rostkerne für Säure zum Ätzen).</li>
+<li>Fertigkeit „Nahkampf“ kann nur durch Kämpfen steigen, „Schmieden“ nur durch Schmieden. Wer beides will, braucht Zeit – oder Freunde.</li>
+</ul>
+<h2 id="demo-umfang">Demo-Umfang</h2>
+<ul>
+<li>Waffen: Kurzschwert, Langschwert, Streithammer, Spitzhacke (als Notwaffe).</li>
+<li>Rüstung: Gepolstert, Leder, Kettenhemd.</li>
+<li>Fähigkeiten: 6 (je 2 pro Waffe) + Verbinden.</li>
+<li>Gegner: 3 Arten + 1 Boss (siehe Bestiarium).</li>
+<li>Kein PvP, keine Glutsprache (nur angedeutet durch den Fremden).</li>
+</ul>
+<h2 id="entscheidungen">Entscheidungen</h2>
+<ul>
+<li>Ausdauer-zentrierter Nahkampf mit sichtbaren Ankündigungen.</li>
+<li>PvP nur freiwillig oder in klar markierten Grenzgebieten.</li>
+<li>Geschmiedete Eigenschaften wirken direkt auf Kampfwerte.</li>
+</ul>
+<h2 id="offene-fragen">Offene Fragen</h2>
+<ol>
+<li>Soll der Kampf aus der Ego-Sicht oder der Schulterperspektive (dritte Person) sein? Vorschlag: Schulterperspektive im Kampf, Ego-Sicht beim Schmieden.</li>
+</ol><nav class="blaettern"><a href="wirtschaft.html">← Wirtschaft und Handel</a><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt →</a></nav>
+</main>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

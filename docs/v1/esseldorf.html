@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ortsführer Esseldorf – Siphunix Design-Dokument</title>
+<meta name="description" content="Das Demo-Gebiet im Detail – Lageplan, jedes Gebäude, Wege, Blickachsen, Licht zu jeder Tageszeit und Bauregeln für das Level.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a class="aktiv" aria-current="page" href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="ortsfuehrer-esseldorf">Ortsführer Esseldorf</h1><p class="kapitel-meta">Welt und Geschichte · Kapitel 5</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#groesse-und-aufbau">Größe und Aufbau</a></li><li><a href="#die-orte-im-dorf">Die Orte im Dorf</a></li><li><a href="#um-das-dorf-herum">Um das Dorf herum</a></li><li><a href="#blickachsen-wichtig-fuer-das-erste-gefuehl">Blickachsen (wichtig für das erste Gefühl)</a></li><li><a href="#licht-zu-jeder-tageszeit">Licht zu jeder Tageszeit</a></li><li><a href="#bauregeln-fuer-das-level">Bauregeln für das Level</a></li><li><a href="#entscheidungen">Entscheidungen</a></li><li><a href="#offene-fragen">Offene Fragen</a></li></ul></details>
+<p>Esseldorf ist der erste Ort, den Spieler sehen. Es muss <strong>sofort</strong> gefallen und in 60 Minuten vertraut werden. Dieses Kapitel ist die <strong>Bauanleitung für das Level</strong> der Demo.</p>
+<figure><img src="bilder/plan-esseldorf.svg" alt="Eigener Lageplan von Esseldorf"><figcaption>Lageplan Esseldorf (eigene Zeichnung, Entwurf). Ein Kästchen ≈ 20 m.</figcaption></figure>
+
+<h2 id="groesse-und-aufbau">Größe und Aufbau</h2>
+<ul>
+<li><strong>Demo-Gebiet:</strong> etwa 1,5 × 1,5 km.</li>
+<li><strong>Dorf selbst:</strong> etwa 250 × 200 m, 24 Gebäude, davon 8 begehbar.</li>
+<li><strong>Lage:</strong> In einer Talmulde am <strong>Esselbach</strong>, der von Norden (aus dem Graukamm) nach Süden fließt. Im Westen beginnt der <strong>Dämmerforst</strong>, im Norden steigt das Gelände zur <strong>Tiefen Zeche</strong> an, im Osten führt die <strong>Kronstraße</strong> über einen Pass nach Kronamboss.</li>
+<li><strong>Gehzeiten (zu Fuß, normales Tempo):</strong></li>
+<li>Werkstatt → Gasthaus: 20 Sekunden</li>
+<li>Werkstatt → Raseneisenfeld: 60 Sekunden</li>
+<li>Werkstatt → Köhlerei: 90 Sekunden</li>
+<li>Dorf → Stollenmund der Zeche: 2,5 Minuten</li>
+<li>Dorf → Pass mit Blick auf Kronamboss: 3 Minuten</li>
+</ul>
+<p><strong>Regel:</strong> Kein Weg in der Demo länger als 3 Minuten, sonst wird Laufen zur Strafe.</p>
+<h2 id="die-orte-im-dorf">Die Orte im Dorf</h2>
+<h3 id="1-die-alte-dorfesse-werkstatt-des-spielers">1. Die Alte Dorfesse (Werkstatt des Spielers)</h3>
+<ul>
+<li><strong>Lage:</strong> Am Dorfplatz, Nordseite, mit dem Tor zum Platz. Wasser für den Löschtrog kommt aus dem Brunnen und vom nahen Bach.</li>
+<li><strong>Bau:</strong> Untergeschoss aus Bruchstein, Obergeschoss Fachwerk, großes zweiflügeliges Holztor, hoher Steinschornstein mit Rußspuren. Innen etwa 12 × 9 m, Dachbalken offen.</li>
+<li><strong>Innen:</strong> Esse an der Nordwand, Blasebalg daneben, Amboss in der Mitte (auf einem Eichenstumpf), Löschtrog rechts, Werkbank an der Ostwand, Schleifstein am Fenster, Werkzeugwand, Regale, ein Bett hinter einem Vorhang (später Ausbau).</li>
+<li><strong>Zustand am Anfang:</strong> Kalt, staubig, Spinnweben, Asche, eingefallene Esse, zerbrochenes Fenster. Wird im Prolog Schritt für Schritt hergerichtet. <strong>Jede Reparatur ist sichtbar.</strong></li>
+<li><strong>Licht:</strong></li>
+<li>Tags: Licht durch das offene Tor und zwei Fenster, Staub im Lichtstrahl.</li>
+<li>Abends: die Esse als Hauptlicht, orange, Schatten tanzen an den Wänden.</li>
+<li>Nachts: nur Esse und eine Laterne. Das Tor wirft einen warmen Lichtkeil auf den dunklen Platz.</li>
+</ul>
+<h3 id="2-der-dorfplatz-mit-brunnen">2. Der Dorfplatz mit Brunnen</h3>
+<ul>
+<li><strong>Lage:</strong> Mitte des Dorfs, gepflastert, leicht abschüssig nach Osten zum Bach.</li>
+<li><strong>Brunnen:</strong> Steinbrunnen mit Holzdach und Kurbel. Hier hängt das <strong>Auftragsbrett der Gemeinde</strong>. Hier kann man sich den Ruß abwaschen.</li>
+<li><strong>Belebung:</strong> Liesel steht hier tagsüber, Kinder spielen, Hühner laufen herum.</li>
+<li><strong>Bei Regen:</strong> Pfützen sammeln sich zuerst in der Senke neben dem Brunnen.</li>
+</ul>
+<h3 id="3-gasthaus-zum-kalten-amboss">3. Gasthaus „Zum Kalten Amboss“</h3>
+<ul>
+<li><strong>Lage:</strong> Südseite des Platzes, gegenüber der Werkstatt. <strong>Blickachse:</strong> Vom Werkstatttor sieht man direkt auf die warm leuchtenden Fenster des Gasthauses.</li>
+<li><strong>Bau:</strong> Größtes Gebäude, zwei Stockwerke Fachwerk, Schild mit einem Amboss, auf dem Eiszapfen hängen (Name!). Kleiner Biergarten mit Laternen.</li>
+<li><strong>Innen:</strong> Schankraum mit Kamin, Theke, sechs Tische, Treppe zu den Zimmern (nicht begehbar in der Demo), Küche hinten.</li>
+<li><strong>Funktion:</strong> Speichern beim Schlafen, Essen kaufen (Sättigung und Wärme), Gerüchte, Hilde, der Fremde (nachts).</li>
+<li><strong>Klang:</strong> Gemurmel, Becher, nachts Musik.</li>
+</ul>
+<h3 id="4-der-kleine-markt">4. Der Kleine Markt</h3>
+<ul>
+<li><strong>Lage:</strong> Ostseite des Platzes, an der Kronstraße.</li>
+<li><strong>Bau:</strong> Drei überdachte Holzstände (Lebensmittel, Werkzeuge, Stoffe) und Gerds kleiner Laden mit Lager dahinter.</li>
+<li><strong>Funktion:</strong> Kaufen und verkaufen bei Gerd. Wenda verkauft Stoffe.</li>
+</ul>
+<h3 id="5-branns-haus">5. Branns Haus</h3>
+<ul>
+<li><strong>Lage:</strong> Abseits am Hang hinter der Werkstatt, mit Blick über das Dorf.</li>
+<li><strong>Bau:</strong> Kleines Steinhaus, verwilderter Garten, ein alter Amboss als Gartendekoration, auf dem Moos wächst.</li>
+<li><strong>Story:</strong> Hier findet der Spieler Brann am Anfang, wenn er nicht in der Werkstatt ist. Im Haus hängt ein verblichenes Bild von zwei Lehrlingen vor einer großen Esse im Schnee (Brann und Isra).</li>
+</ul>
+<h3 id="6-die-muehle-am-esselbach">6. Die Mühle am Esselbach</h3>
+<ul>
+<li><strong>Lage:</strong> Nordrand des Dorfs, am Bach.</li>
+<li><strong>Bau:</strong> Fachwerkmühle mit großem Wasserrad. Das Rad dreht sich immer (Klang!).</li>
+<li><strong>Später:</strong> Ausbau zum Wasserhammer.</li>
+</ul>
+<h3 id="7-die-steinbruecke">7. Die Steinbrücke</h3>
+<ul>
+<li><strong>Lage:</strong> Östlich des Platzes, wo die Kronstraße den Esselbach überquert.</li>
+<li><strong>Zustand:</strong> Am Anfang knarren die Eisenklammern, ein Geländer fehlt. Nebenauftrag „Die Brücke knarrt“ repariert sie sichtbar.</li>
+</ul>
+<h3 id="8-der-glockenturm">8. Der Glockenturm</h3>
+<ul>
+<li><strong>Lage:</strong> Kleiner Holzturm neben dem Brunnen.</li>
+<li><strong>Story:</strong> Die Glocke schweigt (Klöppel gebrochen). Nach dem Nebenauftrag läutet sie mittags.</li>
+</ul>
+<h3 id="9-wohnhaeuser-16">9. Wohnhäuser (16)</h3>
+<ul>
+<li>Fachwerk, unterschiedliche Größen, Gärten, Zäune, Holzstapel, Wäscheleinen.</li>
+<li>Abends gehen nach und nach die Fenster an.</li>
+<li>3 davon begehbar (Wenda, Ulrichs Torhaus, Liesels Haus).</li>
+</ul>
+<h2 id="um-das-dorf-herum">Um das Dorf herum</h2>
+<h3 id="das-raseneisenfeld">Das Raseneisenfeld</h3>
+<ul>
+<li>Sumpfige Wiese südwestlich, mit rostbraunen Wasserflecken. Hier sticht man Raseneisenerz mit dem Spaten.</li>
+<li>Daneben: der <strong>Rennofen</strong>, ein mannshoher Lehmofen (wird im Prolog gebaut).</li>
+</ul>
+<h3 id="die-koehlerei-am-waldrand">Die Köhlerei am Waldrand</h3>
+<ul>
+<li>Westlich, am Übergang zum Dämmerforst. Zwei rauchende Meiler, Torviks Hütte, Holzstapel.</li>
+<li><strong>Bildwirkung:</strong> Der Rauch der Meiler zieht ins Tal und ist aus dem ganzen Dorf sichtbar.</li>
+</ul>
+<h3 id="der-waldrand-des-daemmerforsts">Der Waldrand des Dämmerforsts</h3>
+<ul>
+<li>Dichter Mischwald beginnt hinter der Köhlerei. In der Demo etwa 400 m tief begehbar.</li>
+<li>Wölfe nachts, Holzdiebe am Lagerplatz, der Waldhüterposten (Selwe).</li>
+</ul>
+<h3 id="der-weg-zur-zeche">Der Weg zur Zeche</h3>
+<ul>
+<li>Ein Karrenweg mit alten Schienen führt nach Norden den Hang hinauf, vorbei an verlassenen Erzhalden.</li>
+<li>Am Ende: der <strong>Stollenmund</strong> mit Holzgerüst, Förderrad, Mareths Hütte und dem Warnschild.</li>
+</ul>
+<h3 id="der-pass">Der Pass</h3>
+<ul>
+<li>Die Kronstraße steigt im Osten zu einem Pass. Oben: ein Wegstein, eine Bank und der <strong>Blick auf Kronamboss</strong> in der Ferne (eine Kulisse mit Rauch über der Stadt). Ende der Demo-Geschichte.</li>
+</ul>
+<h2 id="blickachsen-wichtig-fuer-das-erste-gefuehl">Blickachsen (wichtig für das erste Gefühl)</h2>
+<ol>
+<li><strong>Ankunft:</strong> Das Fuhrwerk kommt über den Pass. Erster Blick ins Tal: Dorf im Morgennebel, Mühlrad, Meilerrauch, Graukamm im Hintergrund. <strong>Dieser Blick ist das Titelbild der Demo.</strong></li>
+<li><strong>Werkstatttor → Gasthaus:</strong> Warm gegen warm über den Platz.</li>
+<li><strong>Dorfplatz → Zeche:</strong> Man sieht das Förderrad am Hang. Neugier.</li>
+<li><strong>Waldrand → Dorf:</strong> Aus dem dunklen Wald auf die Lichter des Dorfs. Gefühl von Heimkehr.</li>
+<li><strong>Pass → Kronamboss:</strong> Weite, Versprechen.</li>
+</ol>
+<h2 id="licht-zu-jeder-tageszeit">Licht zu jeder Tageszeit</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Zeit</th>
+<th>Esseldorf</th>
+<th>Werkstatt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6 Uhr</td>
+<td>Nebel über dem Bach, kühles Blau, erste Kamine rauchen</td>
+<td>Kalt, Licht durch das Tor</td>
+</tr>
+<tr>
+<td>9 Uhr</td>
+<td>Nebel löst sich, Sonne über dem Pass, lange Schatten nach Westen</td>
+<td>Lichtstrahl mit Staub</td>
+</tr>
+<tr>
+<td>13 Uhr</td>
+<td>Hell, warm, Kinder auf dem Platz</td>
+<td>Esse und Tageslicht gemischt</td>
+</tr>
+<tr>
+<td>18 Uhr</td>
+<td>Goldene Stunde, Fachwerk leuchtet warm</td>
+<td>Esse wird Hauptlicht</td>
+</tr>
+<tr>
+<td>20 Uhr</td>
+<td>Rosa Himmel, Fenster gehen an, Laternen am Gasthaus</td>
+<td>Tor wirft Lichtkeil</td>
+</tr>
+<tr>
+<td>23 Uhr</td>
+<td>Blau-grüner Mondschimmer, warme Fenster, Ulrich mit Laterne</td>
+<td>Glut glimmt</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="bauregeln-fuer-das-level">Bauregeln für das Level</h2>
+<ol>
+<li><strong>Jedes Gebäude hat einen Zweck</strong> (wer wohnt dort, was wird dort gemacht). Keine Kulissen ohne Geschichte.</li>
+<li><strong>Gebrauchsspuren überall:</strong> Trampelpfade im Gras, Ruß über Türen, Werkzeug an Wänden.</li>
+<li><strong>Wiederverwendbare Bausätze:</strong> Fachwerk-Wände, Dächer, Fenster, Türen als Baukasten (eigene Blender-Modelle oder freie CC0-Pakete), damit 24 Gebäude in kurzer Zeit entstehen.</li>
+<li><strong>Weniger, aber dichter:</strong> Lieber 24 glaubwürdige Häuser als 60 leere.</li>
+<li><strong>Kollision prüfen:</strong> Kein unsichtbares Hindernis, kein Hängenbleiben an Zäunen.</li>
+<li><strong>Leistung:</strong> Das ganze Dorf muss auf Mittel mit 60 FPS laufen, auch abends mit allen Laternen.</li>
+<li><strong>Laternen:</strong> Nur die nächsten Lichter werfen Schatten, ferne Laternen leuchten ohne Schatten.</li>
+</ol>
+<h2 id="entscheidungen">Entscheidungen</h2>
+<ul>
+<li>Esseldorf mit 24 Gebäuden, davon 8 begehbar.</li>
+<li>Werkstatt und Gasthaus stehen sich am Platz gegenüber (Blickachse).</li>
+<li>Ankunft über den Pass mit Blick ins Tal als erstes Bild.</li>
+</ul>
+<h2 id="offene-fragen">Offene Fragen</h2>
+<ol>
+<li>Soll der Spieler die Werkstatt außen umgestalten können (Farbe, Schild), schon in der Demo?</li>
+</ol><nav class="blaettern"><a href="regionen.html">← Welt und Regionen</a><a href="voelker-fraktionen.html">Völker und Fraktionen →</a></nav>
+</main>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handwerk und Schmieden – Siphunix Design-Dokument</title>
+<meta name="description" content="Das Herz des Spiels. Vom Erz zur Klinge, jeder Schritt als eigenes Spiel, mit echten Schmiedetechniken.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a class="aktiv" aria-current="page" href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="handwerk-und-schmieden">Handwerk und Schmieden</h1><p class="kapitel-meta">Spielsysteme · Kapitel 9</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#1-die-kette-vom-erz-zur-klinge">1. Die Kette: Vom Erz zur Klinge</a></li><li><a href="#2-die-werkstatt">2. Die Werkstatt</a></li><li><a href="#3-das-schmieden-als-spiel">3. Das Schmieden als Spiel</a></li><li><a href="#4-qualitaet">4. Qualität</a></li><li><a href="#5-materialien-und-legierungen">5. Materialien und Legierungen</a></li><li><a href="#6-was-man-schmieden-kann-rezepte">6. Was man schmieden kann (Rezepte)</a></li><li><a href="#7-verschleiss-und-reparatur">7. Verschleiß und Reparatur</a></li><li><a href="#8-entdecken-statt-nur-lernen">8. Entdecken statt nur Lernen</a></li><li><a href="#9-erzseelen-und-beseelte-waffen">9. Erzseelen und beseelte Waffen</a></li><li><a href="#10-andere-handwerke-kurz">10. Andere Handwerke kurz</a></li><li><a href="#11-barrierefreiheit-beim-schmieden">11. Barrierefreiheit beim Schmieden</a></li><li><a href="#entscheidungen">Entscheidungen</a></li><li><a href="#offene-fragen">Offene Fragen</a></li></ul></details>
+<p>Dieses Kapitel ist das wichtigste des ganzen Dokuments. Wenn das Schmieden sich nicht gut anfühlt, rettet nichts anderes das Spiel. Deshalb ist es hier am genauesten beschrieben.</p>
+<figure><img src="bilder/kette-erz-klinge.svg" alt="Eigene Grafik: Kette vom Erz zur fertigen Klinge"><figcaption>Die Herstellungskette vom Erz zur Klinge (eigene Grafik).</figcaption></figure>
+
+<h2 id="1-die-kette-vom-erz-zur-klinge">1. Die Kette: Vom Erz zur Klinge</h2>
+<p>Jede Waffe in Siphunix entsteht in einer Kette. Jeder Schritt kann von einem anderen Spieler gemacht werden. So entsteht Handel ganz natürlich.</p>
+<ol>
+<li><strong>Erz gewinnen</strong> (Bergbau): Raseneisenerz stechen oder Erz in der Zeche abbauen.</li>
+<li><strong>Brennstoff herstellen</strong> (Köhlerei): Holz schlagen, im Meiler zu Holzkohle brennen.</li>
+<li><strong>Verhütten</strong> (Verhüttung): Erz und Kohle im Rennofen zu einer <strong>Luppe</strong> schmelzen. Die Luppe ist ein schwammiger Klumpen Eisen mit Schlacke.</li>
+<li><strong>Luppe ausschmieden</strong> (Schmieden): Die Schlacke herausschlagen, das Eisen verdichten. Ergebnis: ein <strong>Barren</strong> (Stab).</li>
+<li><strong>Formen</strong> (Schmieden): Den Barren zur gewünschten Form schmieden.</li>
+<li><strong>Härten und Anlassen</strong> (Schmieden): Abschrecken für Härte, Anlassen gegen Sprödigkeit.</li>
+<li><strong>Schleifen und Polieren</strong> (Schleifen): Schneide herstellen.</li>
+<li><strong>Griff und Montage</strong> (Holz, Leder): Griff, Parierstange, Knauf, Wicklung.</li>
+<li><strong>Prüfen und Zeichnen</strong>: Qualität bestimmen, Schmiedezeichen einschlagen.</li>
+</ol>
+<p>Ein Spieler kann <strong>alles allein</strong> machen, wird aber langsamer und schlechter sein als ein Team aus Spezialisten. Für die Demo machen alle Schritte Sinn allein; die Teilung kommt mit dem Mehrspieler.</p>
+<h2 id="2-die-werkstatt">2. Die Werkstatt</h2>
+<p>Eine Werkstatt besteht aus <strong>Stationen</strong>. Jede Station hat Ausbaustufen.</p>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Station</th>
+<th>Wofür</th>
+<th>Ausbaustufen (Beispiele)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Esse</strong></td>
+<td>Metall erhitzen</td>
+<td>Lehmesse → Steinesse → Esse mit Rauchfang → Glutesse (mit Erzseele)</td>
+</tr>
+<tr>
+<td><strong>Blasebalg</strong></td>
+<td>Luft für mehr Hitze</td>
+<td>Handbalg → Tretbalg → Doppelbalg → Wasserbalg (an der Mühle)</td>
+</tr>
+<tr>
+<td><strong>Amboss</strong></td>
+<td>Schmieden</td>
+<td>Steinblock → Eisenamboss → Stahlamboss mit Horn und Loch → Meisteramboss</td>
+</tr>
+<tr>
+<td><strong>Löschtrog</strong></td>
+<td>Abschrecken</td>
+<td>Wassereimer → Holztrog → Steintrog → Öl- und Salzbäder</td>
+</tr>
+<tr>
+<td><strong>Schleifstein</strong></td>
+<td>Schärfen</td>
+<td>Handstein → Tretschleifstein → Wasserschleifrad</td>
+</tr>
+<tr>
+<td><strong>Werkbank</strong></td>
+<td>Griffe, Montage</td>
+<td>Brett → Werkbank mit Schraubstock → Feinwerkbank</td>
+</tr>
+<tr>
+<td><strong>Rennofen</strong></td>
+<td>Verhütten</td>
+<td>Lehmofen → Großer Rennofen → (später) Hochofen</td>
+</tr>
+<tr>
+<td><strong>Lager</strong></td>
+<td>Material</td>
+<td>Kisten → Regale → Gewölbe</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Werkzeuge</strong> sind eigene Gegenstände: Hämmer (leicht, mittel, schwer, Setzhammer), Zangen (flach, rund, Wolfsmaul), Durchschläge, Gesenke, Feilen. Bessere Werkzeuge machen bestimmte Schritte leichter. <strong>Werkzeuge kann man nur von Schmieden bekommen.</strong> Schmiede brauchen also andere Schmiede.</p>
+<h2 id="3-das-schmieden-als-spiel">3. Das Schmieden als Spiel</h2>
+<p>Der Spieler sieht die Arbeit aus der Ego-Sicht oder einer nahen Schulterkamera. Die Hände sind sichtbar. Hammer in der rechten, Zange in der linken Hand. Jede Phase ist ein eigenes kleines Geschicklichkeitsspiel. Alle Phasen haben <strong>eine gemeinsame Regel</strong>: <strong>Die Hitze des Metalls zählt immer.</strong></p>
+<h3 id="3-1-hitze-und-gluehfarben">3.1 Hitze und Glühfarben</h3>
+<figure><img src="bilder/farben.svg" alt="Eigene Grafik: Glühfarben und Anlauffarben mit Temperaturen"><figcaption>Glühfarben und Anlauffarben (eigene Grafik, Farben angenähert).</figcaption></figure>
+
+<p>Metall hat eine Temperatur. Man sieht sie <strong>an der Farbe</strong> (wie in echt), nicht an einer Zahl. Eine kleine Hilfsanzeige lässt sich in den Einstellungen einschalten.</p>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Farbe</th>
+<th>Temperatur (ca.)</th>
+<th>Wofür</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Keine Farbe, schwarz</td>
+<td>unter 500 °C</td>
+<td>Zu kalt zum Schmieden. Schlagen = Risse.</td>
+</tr>
+<tr>
+<td>Dunkelrot</td>
+<td>600–700 °C</td>
+<td>Nur leichtes Richten, Feinarbeit</td>
+</tr>
+<tr>
+<td>Kirschrot</td>
+<td>750–850 °C</td>
+<td><strong>Härtetemperatur</strong> (Abschrecken)</td>
+</tr>
+<tr>
+<td>Orange</td>
+<td>900–1000 °C</td>
+<td>Gutes Schmieden</td>
+</tr>
+<tr>
+<td>Gelb</td>
+<td>1050–1150 °C</td>
+<td>Bestes Schmieden, schnelle Formung</td>
+</tr>
+<tr>
+<td>Weiß, funkensprühend</td>
+<td>1200–1300 °C</td>
+<td><strong>Feuerschweißen</strong> („Schneeballhitze“). Zu lange = Metall verbrennt</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Hitze im Spiel:</strong>
+- Metall in die Esse legen. Mit dem Blasebalg Luft geben. <strong>Mehr Luft = schneller heiß, aber mehr Kohleverbrauch.</strong>
+- Die Esse hat <strong>Zonen</strong>: In der Mitte am heißesten, am Rand kühler. Wo man das Stück hinlegt, zählt.
+- Metall kühlt am Amboss ab. Jeder Schlag nimmt etwas Hitze. <strong>Ein Stück hat also immer nur einige Sekunden Arbeitszeit</strong>, dann muss es zurück ins Feuer. Das erzeugt den echten Rhythmus der Schmiedearbeit: Feuer, Amboss, Feuer, Amboss.
+- <strong>Zu heiß</strong> (Funken, weiße Farbe außerhalb des Feuerschweißens): Metall verbrennt, wird spröde, verliert Masse. Ein Fehler, den man sieht und hört.</p>
+<h3 id="3-2-schmiedetechniken">3.2 Schmiedetechniken</h3>
+<p>Echte Schmiede kennen eine Handvoll Grundtechniken. Siphunix übersetzt jede in eine Bewegung:</p>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Technik</th>
+<th>Was sie in echt ist</th>
+<th>Wie sie im Spiel geht</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ausrecken</strong></td>
+<td>Metall länger und dünner machen</td>
+<td>Schläge auf die Fläche, Stück zwischen den Schlägen drehen (90°)</td>
+</tr>
+<tr>
+<td><strong>Stauchen</strong></td>
+<td>Metall kürzer und dicker machen</td>
+<td>Schlag auf das Stirnende, Stück senkrecht halten. Schwer: kippt leicht.</td>
+</tr>
+<tr>
+<td><strong>Breiten</strong></td>
+<td>Metall breiter machen</td>
+<td>Schläge mit der Hammerfinne quer</td>
+</tr>
+<tr>
+<td><strong>Biegen</strong></td>
+<td>Über das Horn des Ambosses</td>
+<td>Stück am Horn halten, Schläge seitlich</td>
+</tr>
+<tr>
+<td><strong>Lochen</strong></td>
+<td>Loch einschlagen (z. B. für Axtstiel)</td>
+<td>Durchschlag ansetzen, mit Hammer treiben</td>
+</tr>
+<tr>
+<td><strong>Spalten</strong></td>
+<td>Mit dem Schrotmeißel trennen</td>
+<td>Meißel ansetzen, kräftiger Schlag</td>
+</tr>
+<tr>
+<td><strong>Feuerschweißen</strong></td>
+<td>Zwei Stücke bei Weißglut verbinden</td>
+<td>Beide Stücke weißglühend, Flussmittel (Sand) streuen, schnell aufeinander und schlagen. Schwer und riskant.</td>
+</tr>
+<tr>
+<td><strong>Verdrehen (Tordieren)</strong></td>
+<td>Für Zierde und Griffe</td>
+<td>Im Schraubstock festhalten, mit Zange drehen</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-3-der-schlag-rhythmus-ziel-kraft">3.3 Der Schlag: Rhythmus, Ziel, Kraft</h3>
+<p>Jeder Hammerschlag hat <strong>drei Teile</strong>:</p>
+<ol>
+<li><strong>Ziel:</strong> Wohin man schlägt. Auf dem glühenden Stück zeigt eine dezente Markierung die <strong>Sollform</strong> (eine schwache Linie, wie das fertige Stück aussehen soll). Man schlägt dort, wo das Metall noch über die Sollform hinausgeht.</li>
+<li><strong>Kraft:</strong> Wie stark. Maus gedrückt halten = ausholen. Loslassen = schlagen. Kurz = leichter Schlag, lang = schwerer Schlag. Zu schwer auf dünnem Metall = Delle, Riss.</li>
+<li><strong>Takt:</strong> Echte Schmiede arbeiten in einem gleichmäßigen Rhythmus. Ein leises Grundgeräusch (der Atem des Blasebalgs, das Knistern der Kohle) gibt einen Takt vor. <strong>Schläge im Takt sind genauer und kosten weniger Ausdauer.</strong> Eine Serie von Schlägen im Takt baut eine <strong>Glutserie</strong> auf: Funken werden größer, Klang voller, Arbeit schneller. Ein Fehlschlag bricht die Serie.</li>
+</ol>
+<p>Der Takt ist <strong>nicht</strong> ein Rhythmusspiel mit Noten von oben. Er ist ein Gefühl, wie bei echter Arbeit. Für Spieler, die Hilfe wollen, gibt es eine einblendbare Taktanzeige.</p>
+<p><strong>Zwei Hämmer, ein Takt:</strong> Im Mehrspieler kann ein zweiter Spieler als <strong>Zuschläger</strong> mit dem schweren Vorschlaghammer helfen (wie früher in echten Schmieden). Der Meister schlägt leicht an, wo der Zuschläger hinschlagen soll. Beide im Takt = sehr schnelle, gute Arbeit. Das ist eines der besten Mehrspieler-Erlebnisse des Spiels und kommt im Prototyp der Demo vor, wenn es die Zeit erlaubt.</p>
+<h3 id="3-4-haerten-abschrecken">3.4 Härten (Abschrecken)</h3>
+<ul>
+<li>Das fertig geformte Stück auf <strong>Kirschrot</strong> bringen (gleichmäßig!).</li>
+<li>In den Löschtrog tauchen. <strong>Senkrecht und zügig</strong>, Schneide voran.</li>
+<li>Das Medium entscheidet:</li>
+<li><strong>Wasser:</strong> Sehr hart, aber Rissgefahr hoch.</li>
+<li><strong>Öl:</strong> Etwas weicher, sicherer.</li>
+<li><strong>Salzwasser:</strong> Noch härter als Wasser, noch riskanter.</li>
+<li><strong>Eiskristall-Bad</strong> (Frostgrenze, später): Hart und zäh, selten.</li>
+<li>Im Spiel: Zischen, Dampf, das Metall wird schwarz. Ein Ton verrät Erfolg (dumpfes Zischen) oder einen Riss (ein helles „Ping“).</li>
+</ul>
+<h3 id="3-5-anlassen">3.5 Anlassen</h3>
+<p>Nach dem Härten ist Stahl hart, aber spröde. Beim <strong>Anlassen</strong> erwärmt man ihn noch einmal leicht. Echte Schmiede erkennen die richtige Temperatur an den <strong>Anlauffarben</strong> auf der blanken Oberfläche:</p>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Anlauffarbe</th>
+<th>Temperatur (ca.)</th>
+<th>Ergebnis</th>
+<th>Für</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hellstrohgelb</td>
+<td>200–220 °C</td>
+<td>Sehr hart, wenig zäh</td>
+<td>Feilen, Rasiermesser</td>
+</tr>
+<tr>
+<td>Dunkelstrohgelb</td>
+<td>230–240 °C</td>
+<td>Hart</td>
+<td>Messer, Meißel</td>
+</tr>
+<tr>
+<td>Braun bis Purpur</td>
+<td>250–270 °C</td>
+<td>Ausgewogen</td>
+<td>Äxte, Beile</td>
+</tr>
+<tr>
+<td>Blau</td>
+<td>280–300 °C</td>
+<td>Zäh und federnd</td>
+<td><strong>Schwerter</strong>, Federn</td>
+</tr>
+<tr>
+<td>Grau</td>
+<td>über 320 °C</td>
+<td>Weich</td>
+<td>Zu weit</td>
+</tr>
+</tbody>
+</table></div>
+<p>Im Spiel hält man das Stück über die Glut und sieht die Farben über die Klinge wandern. <strong>Im richtigen Moment herausnehmen.</strong> Für jede Waffenart gibt es eine ideale Farbe. Das ist einfach zu lernen, schwer zu meistern, und es ist echtes Wissen.</p>
+<h3 id="3-6-schleifen">3.6 Schleifen</h3>
+<p>Am Schleifstein: Klinge im richtigen <strong>Winkel</strong> halten (eine Führungslinie zeigt den Zielwinkel) und gleichmäßig über den Stein ziehen. Funkenflug zeigt Druck. Zu viel Druck = Klinge wird heiß und verliert die Härte (Anlauffarbe erscheint, schlecht!).</p>
+<h3 id="3-7-montage">3.7 Montage</h3>
+<p>Griffschalen aus Holz, Wicklung aus Leder, Parierstange und Knauf. Ein kleines Puzzle: Teile müssen zueinander passen (Größe, Gewicht). <strong>Ein schwerer Knauf gleicht eine lange Klinge aus</strong> – die Balance wird angezeigt und wirkt auf die Kampfwerte.</p>
+<h3 id="3-8-pruefen-und-zeichnen">3.8 Prüfen und Zeichnen</h3>
+<p>Am Prüfstein (oder bei einem Prüfer-NPC):
+- <strong>Härte</strong> (Feile kratzt an der Schneide),
+- <strong>Zähigkeit</strong> (Biegeprobe),
+- <strong>Schärfe</strong> (Schnitt durch ein Seil oder Fell),
+- <strong>Balance</strong>.</p>
+<p>Ergebnis: eine <strong>Qualitätsstufe</strong> und ein <strong>Gesamtwert</strong>. Ab Meisterrang schlägt man mit einem Punzen sein <strong>Schmiedezeichen</strong> ein.</p>
+<h2 id="4-qualitaet">4. Qualität</h2>
+<p>Qualität ergibt sich aus allen Schritten. Jeder Schritt gibt Punkte für Genauigkeit, Hitzeführung und Fehler.</p>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Stufe</th>
+<th>Name</th>
+<th>Anteil (ca.)</th>
+<th>Wirkung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Grob</td>
+<td>Anfänger</td>
+<td>Grundwerte, verschleißt schnell</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Brauchbar</td>
+<td>häufig</td>
+<td>Grundwerte</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Solide</td>
+<td>geübt</td>
+<td>+10 % Werte, +25 % Haltbarkeit</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Fein</td>
+<td>gut</td>
+<td>+20 % Werte, +50 % Haltbarkeit</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Meisterhaft</td>
+<td>sehr gut</td>
+<td>+30 % Werte, +100 % Haltbarkeit, Schmiedezeichen</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Legendär</td>
+<td>selten, nur mit Erzseele</td>
+<td>+35 % Werte, besondere Eigenschaft, eigener Name</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Materialqualität</strong> begrenzt das Ergebnis: Aus schlechtem Raseneisen wird höchstens „Solide“. Für „Meisterhaft“ braucht man gutes Material. So bleibt Bergbau wichtig.</p>
+<h2 id="5-materialien-und-legierungen">5. Materialien und Legierungen</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Material</th>
+<th>Herkunft</th>
+<th>Eigenschaft</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Raseneisen</strong></td>
+<td>Esseltal (Sumpfwiesen)</td>
+<td>Weich, viel Schlacke, billig</td>
+</tr>
+<tr>
+<td><strong>Bergeisen</strong></td>
+<td>Graukamm, Zeche</td>
+<td>Gutes Eisen, Grundlage für Stahl</td>
+</tr>
+<tr>
+<td><strong>Kupfer</strong></td>
+<td>Zeche</td>
+<td>Für Bronze, Beschläge, Schmuck</td>
+</tr>
+<tr>
+<td><strong>Zinn</strong></td>
+<td>Zeche</td>
+<td>Für Bronze</td>
+</tr>
+<tr>
+<td><strong>Bronze</strong> (Kupfer + Zinn)</td>
+<td>Legierung</td>
+<td>Glocken, Beschläge, Zierde, rostet nicht</td>
+</tr>
+<tr>
+<td><strong>Stahl</strong> (Eisen + Kohlenstoff)</td>
+<td>Durch Aufkohlen in der Esse</td>
+<td>Härtbar, Grundlage guter Waffen</td>
+</tr>
+<tr>
+<td><strong>Damast</strong> (Schichtstahl)</td>
+<td>Feuerschweißen von hartem und weichem Stahl, falten</td>
+<td>Schönes Muster, hart und zäh, sehr schwer zu machen</td>
+</tr>
+<tr>
+<td><strong>Silber</strong></td>
+<td>Graukamm</td>
+<td>Schmuck, Glutfokusse, wirkt gegen Rostwesen</td>
+</tr>
+<tr>
+<td><strong>Nordstahl</strong></td>
+<td>Frostgrenze</td>
+<td>Sehr zäh, bleibt in Kälte stabil</td>
+</tr>
+<tr>
+<td><strong>Feuererz</strong></td>
+<td>Aschenküste</td>
+<td>Hitzefest, für Glutwaffen</td>
+</tr>
+<tr>
+<td><strong>Sternenerz</strong></td>
+<td>Unterglut</td>
+<td>Seltenstes Metall, für Legendäres</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Damast</strong> ist das Meisterthema: Man legt Lagen aus hartem und weichem Stahl aufeinander, schweißt sie im Feuer, faltet und schweißt erneut. Jede Faltung verdoppelt die Lagen. Zu wenige Faltungen = kein Muster, zu viele = das Metall verliert durch Verbrennung Material und bekommt Fehler. <strong>Das ideale Muster entsteht bei einer mittleren Zahl.</strong> Jede Damastklinge hat ein <strong>einzigartiges Muster</strong>, das zufällig aus dem Vorgang entsteht. Kein Damast gleicht dem anderen.</p>
+<h2 id="6-was-man-schmieden-kann-rezepte">6. Was man schmieden kann (Rezepte)</h2>
+<p>Rezepte sind <strong>Formen</strong>, keine Zauberformeln. Man bekommt sie durch Lehrer, Bücher, Aufträge oder eigenes Ausprobieren (siehe Abschnitt 8).</p>
+<p><strong>Werkzeuge:</strong> Nagel, Hufeisen, Messer, Sichel, Spitzhacke, Axt, Hammer, Zange, Meißel, Feile, Schere, Pflugschar.
+<strong>Waffen:</strong> Dolch, Kurzschwert, Langschwert, Anderthalbhänder, Breitschwert, Säbel, Streitaxt, Bartaxt, Streithammer, Kriegshammer, Speer, Hellebarde, Pfeilspitzen, Armbrustbolzen.
+<strong>Rüstung:</strong> Kettenringe und Kettenhemd, Helm (Kalotte, Nasalhelm, Schaller), Platten (Brust, Arme, Beine, Handschuhe), Schildbuckel, Schildrand.
+<strong>Haus und Welt:</strong> Scharniere, Schlösser, Schlüssel, Gitter, Laternen, Kerzenhalter, Ketten, Kessel, Pfannen, Glocken (Bronze), Brückenteile.
+<strong>Glut:</strong> Fokusringe, Stäbe, Amulette (Feinschmieden + Erzseele).</p>
+<p><strong>Die Demo enthält:</strong> Nagel, Hufeisen, Messer, Spitzhacke, Axt, Kurzschwert, Langschwert, Streithammer, Kettenringe, Laterne, Scharnier, Schloss. Das sind 12 Rezepte. Davon sind <strong>drei Waffen</strong> (Kurzschwert, Langschwert, Streithammer) der Hauptfokus.</p>
+<h2 id="7-verschleiss-und-reparatur">7. Verschleiß und Reparatur</h2>
+<ul>
+<li>Jeder Gegenstand hat <strong>Haltbarkeit</strong>. Benutzen senkt sie.</li>
+<li>Bei 0 % ist er <strong>beschädigt</strong>, nicht zerstört: Er wirkt schwächer, bis er repariert ist.</li>
+<li><strong>Reparatur</strong> kann nur ein Spieler mit passender Fertigkeit machen (oder ein teurer NPC in der Stadt).</li>
+<li><strong>Jede Reparatur senkt die Höchsthaltbarkeit ein wenig.</strong> Nach vielen Reparaturen ist ein Stück „müde“ und muss ersetzt oder neu geschmiedet werden.</li>
+<li><strong>Pflege:</strong> Ölen und Schleifen nach Gebrauch verlangsamt den Verschleiß („Mor nimmt, was niemand pflegt“).</li>
+</ul>
+<p>So bleibt immer Arbeit für Schmiede, und alte Gegenstände verschwinden langsam aus der Wirtschaft.</p>
+<h2 id="8-entdecken-statt-nur-lernen">8. Entdecken statt nur Lernen</h2>
+<p>Manche Rezepte bekommt man nicht beim Lehrer, sondern durch <strong>Ausprobieren</strong>: Wer zum Beispiel beim Anlassen bei einer bestimmten Farbe herausnimmt und das Stück in Salzwasser härtet, entdeckt vielleicht eine neue Eigenschaft. Entdeckungen werden im <strong>Werkbuch</strong> des Spielers notiert. Wer etwas als Erster auf dem Server entdeckt, wird in der <strong>Zunftchronik</strong> genannt.</p>
+<h2 id="9-erzseelen-und-beseelte-waffen">9. Erzseelen und beseelte Waffen</h2>
+<ul>
+<li><strong>Erzseelen</strong> sind seltene Erzbrocken mit innerer Glut.</li>
+<li>Man verarbeitet sie in einem besonderen Schritt: Die Erzseele muss beim Feuerschweißen in die Klinge eingebracht werden, ohne zu „verlöschen“ (ein schwieriges Hitze-Minispiel).</li>
+<li>Gelingt es, bekommt die Waffe eine <strong>Seeleneigenschaft</strong> (zufällig aus einer Liste, je nach Region der Erzseele) und kann <strong>legendär</strong> werden. Der Spieler gibt ihr einen Namen.</li>
+<li>Beispiele für Eigenschaften: <em>Warm</em> (schützt vor Kälte), <em>Wachsam</em> (leuchtet schwach, wenn Feinde nahe sind), <em>Treu</em> (verliert langsamer Haltbarkeit), <em>Rostbann</em> (stärker gegen Rostwesen), <em>Funkenflug</em> (Treffer erzeugen Funken, die kurz blenden).</li>
+<li><strong>Die Waffe merkt sich ihre Geschichte:</strong> Wer sie trug, welche großen Gegner sie besiegte. Man kann diese Chronik lesen.</li>
+</ul>
+<h2 id="10-andere-handwerke-kurz">10. Andere Handwerke kurz</h2>
+<ul>
+<li><strong>Köhlerei:</strong> Holz aufschichten, mit Erde abdecken, zünden, Luftlöcher öffnen und schließen. Zu viel Luft = Asche, zu wenig = kein Brand. Dauert echte Minuten (Hintergrundprozess).</li>
+<li><strong>Verhüttung:</strong> Rennofen mit Erz und Kohle in Schichten füllen, Blasebalg betreiben, Temperatur halten, nach einer Weile Ofen aufbrechen und die Luppe herausziehen. Gemeinschaftsarbeit: Mehrere Spieler können gleichzeitig blasen und füllen.</li>
+<li><strong>Holzarbeit:</strong> Schnitzen und Sägen als einfache Zieh-Bewegungen.</li>
+<li><strong>Lederarbeit:</strong> Schneiden nach Schablone, Nähen als Takt.</li>
+<li><strong>Kräuterkunde:</strong> Mörser und Kessel, Mischverhältnisse.</li>
+</ul>
+<p>Diese Handwerke sind <strong>einfacher</strong> als das Schmieden. Sie sollen Spaß machen, aber das Schmieden bleibt der Höhepunkt.</p>
+<h2 id="11-barrierefreiheit-beim-schmieden">11. Barrierefreiheit beim Schmieden</h2>
+<ul>
+<li>Hilfsanzeigen (Temperatur als Zahl, Taktanzeige, Sollform deutlicher) einzeln zuschaltbar.</li>
+<li>Farbenblind-Modus für Glüh- und Anlauffarben (zusätzlich Muster/Zahlen).</li>
+<li>Schwierigkeit „Gemütlich“: breitere Fenster, langsameres Abkühlen. Ergebnisse sind dann höchstens „Fein“, damit der Markt fair bleibt.</li>
+</ul>
+<h2 id="entscheidungen">Entscheidungen</h2>
+<ul>
+<li>Schmieden ist ein mehrteiliges Geschicklichkeitsspiel mit Hitze, Ziel, Kraft und Takt.</li>
+<li>Glüh- und Anlauffarben wie in echt als Hauptanzeige.</li>
+<li>Verschleiß mit abnehmender Höchsthaltbarkeit hält die Wirtschaft lebendig.</li>
+<li>Demo: 12 Rezepte, drei Waffen als Fokus.</li>
+</ul>
+<h2 id="offene-fragen">Offene Fragen</h2>
+<ol>
+<li>Soll das Feuerschweißen (und damit Damast) schon in der Demo spielbar sein, oder als Ausblick?</li>
+<li>Soll der Zuschläger (zwei Spieler an einem Amboss) im Mehrspieler-Prototyp der Demo vorkommen?</li>
+</ol><nav class="blaettern"><a href="charakter.html">← Charakter und Fortschritt</a><a href="wirtschaft.html">Wirtschaft und Handel →</a></nav>
+</main>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

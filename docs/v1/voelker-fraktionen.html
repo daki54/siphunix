@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Völker und Fraktionen – Siphunix Design-Dokument</title>
+<meta name="description" content="Vier spielbare Völker, ihre Kultur und Handwerkstradition, dazu die Mächte der Haldmark.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a class="aktiv" aria-current="page" href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="voelker-und-fraktionen">Völker und Fraktionen</h1><p class="kapitel-meta">Welt und Geschichte · Kapitel 6</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#grundsatz">Grundsatz</a></li><li><a href="#die-vier-spielbaren-voelker">Die vier spielbaren Völker</a></li><li><a href="#charakter-erschaffung-ueberblick-details-im-kapitel-charakter">Charakter-Erschaffung (Überblick, Details im Kapitel Charakter)</a></li><li><a href="#die-maechte-der-haldmark-fraktionen">Die Mächte der Haldmark (Fraktionen)</a></li><li><a href="#ansehen-stufen-fuer-alle-fraktionen-gleich">Ansehen-Stufen (für alle Fraktionen gleich)</a></li><li><a href="#entscheidungen">Entscheidungen</a></li><li><a href="#offene-fragen">Offene Fragen</a></li></ul></details>
+<h2 id="grundsatz">Grundsatz</h2>
+<p>Völker in Siphunix unterscheiden sich vor allem durch <strong>Kultur, Aussehen und Handwerkstradition</strong>, nicht durch große Zahlenvorteile. Jedes Volk hat einen kleinen Bonus und eine eigene Startgeschichte. Kein Volk ist im Kampf oder Handwerk klar besser. So wählt man nach Geschmack, nicht nach Tabelle.</p>
+<h2 id="die-vier-spielbaren-voelker">Die vier spielbaren Völker</h2>
+<h3 id="1-haldmaerker-menschen">1. Haldmärker (Menschen)</h3>
+<p><strong>Herkunft:</strong> Das größte Volk. Leben in Dörfern und Städten im Esseltal, in Kronamboss und überall dazwischen.
+<strong>Aussehen:</strong> Wie Menschen aus Nordeuropa, alle Haut- und Haarfarben. Kleidung aus Wolle, Leinen und Leder.
+<strong>Kultur:</strong> Fleißig, praktisch, misstrauisch gegenüber Fremden, aber treu zu Freunden. Sie lieben Feste, Musik und Bier. Die Zünfte sind ihre Erfindung.
+<strong>Handwerkstradition:</strong> Allrounder. Sie haben die Zunftordnung entwickelt: Lehrling, Geselle, Meister.
+<strong>Kleiner Bonus:</strong> <em>Zunftgeist</em> – 5 % weniger Gebühren am Markt und in Zunfthäusern.
+<strong>Startort:</strong> Esseldorf.
+<strong>Typische Namen:</strong> Brann, Hilde, Konrad, Mareth, Gerd, Liesel, Ulrich, Wenda.</p>
+<h3 id="2-grubenvolk-die-durnsoehne-und-durntoechter">2. Grubenvolk (die Durnsöhne und Durntöchter)</h3>
+<p><strong>Herkunft:</strong> Leben seit Jahrtausenden in Hallen im Graukamm. Sie gruben als erste nach Erz.
+<strong>Aussehen:</strong> Kleiner und breiter als Menschen (etwa 1,40–1,60 m), sehr kräftige Arme, Haut mit leicht grauem Schimmer, oft Zöpfe mit Metallringen. Augen, die im Dunkeln gut sehen.
+<strong>Kultur:</strong> Ernst, gründlich, mit starkem Sinn für Ehre und Schulden. Jeder Durnsohn führt ein <strong>Schuldbuch</strong>: was er anderen verdankt und was andere ihm. Versprechen sind heilig.
+<strong>Handwerkstradition:</strong> Bergbau und Verhüttung. Sie verstehen Erz wie niemand sonst.
+<strong>Kleiner Bonus:</strong> <em>Steinsinn</em> – sehen Erzadern im Fels auf etwas größere Entfernung.
+<strong>Startort:</strong> Esseldorf (als Gast; ihre Heimat Durnhalt ist im Graukamm und kommt später).
+<strong>Typische Namen:</strong> Torvik, Brunhalt, Durna, Grimmel, Oswa, Kettil.</p>
+<h3 id="3-waldgeborene-die-lysar">3. Waldgeborene (die Lysar)</h3>
+<p><strong>Herkunft:</strong> Leben im Dämmerforst und in anderen alten Wäldern. Sie waren die Hüter der Dämmeresse.
+<strong>Aussehen:</strong> Schlank, groß, Haut in warmen Holztönen bis zu blassem Birkenweiß, spitz zulaufende Ohren, Haar oft mit eingeflochtenen Blättern oder Federn. Feine Narbenmuster auf den Armen, die wie Jahresringe aussehen.
+<strong>Kultur:</strong> Ruhig, geduldig, denken in langen Zeiträumen. Sie nehmen nur, was nachwächst. Holz ist für sie heilig; einen Baum zu fällen braucht ein kleines Ritual.
+<strong>Handwerkstradition:</strong> Holz, Köhlerei, Bogenbau, Leder, Kräuter. Sie machen die beste Holzkohle der Welt.
+<strong>Kleiner Bonus:</strong> <em>Waldkenntnis</em> – Holzkohle, die sie brennen, hat 5 % mehr Heizwert.
+<strong>Startort:</strong> Köhlerlichtung im Dämmerforst (kurzer Weg nach Esseldorf).
+<strong>Typische Namen:</strong> Ysa, Liran, Selwe, Thalion, Arwe, Maelis.</p>
+<h3 id="4-aschgeborene-das-aschenvolk">4. Aschgeborene (das Aschenvolk)</h3>
+<p><strong>Herkunft:</strong> Von der Aschenküste. Sie leben seit Generationen neben dem Vulkan.
+<strong>Aussehen:</strong> Dunkle Haut mit feinen, glimmenden Linien (wie Risse in abkühlender Lava), die bei starker Gefühlsregung heller leuchten. Haar schwarz oder aschgrau. Kleidung aus hitzefestem Leinen und Lederplatten.
+<strong>Kultur:</strong> Leidenschaftlich, direkt, laut, gastfreundlich. Sie sagen, was sie denken. Bei ihnen zählt Mut mehr als Herkunft. Viele haben die Glut im Blut und sind Glutsprecher.
+<strong>Handwerkstradition:</strong> Hitze. Legierungen, Glas, Feuerkunst. Sie können Metall heißer machen als alle anderen.
+<strong>Kleiner Bonus:</strong> <em>Glutblut</em> – das Hitzefenster beim Schmieden ist ein klein wenig breiter (leichter zu treffen).
+<strong>Startort:</strong> Esseldorf (als Reisende; ihre Heimat Glutmund kommt später).
+<strong>Typische Namen:</strong> Kael, Nyra, Odrin, Tesh, Vara, Azun.</p>
+<h3 id="warum-genau-vier">Warum genau vier?</h3>
+<p>Vier Völker sind genug für Vielfalt und wenig genug, damit jedes <strong>eigene Modelle, Kleidung, Stimmen und Geschichten</strong> bekommen kann. Für die Demo reicht es, <strong>zwei Völker</strong> spielbar zu machen (Haldmärker und eines der anderen). Die übrigen kommen bis zur Vollversion.</p>
+<h2 id="charakter-erschaffung-ueberblick-details-im-kapitel-charakter">Charakter-Erschaffung (Überblick, Details im Kapitel Charakter)</h2>
+<ul>
+<li>Volk wählen.</li>
+<li>Körper anpassen: Größe, Statur, Gesicht, Haut, Haare, Bart, Narben, Brandmale (Schmiede haben oft kleine Brandnarben an den Händen – das ist Absicht).</li>
+<li>Herkunft wählen (wirkt auf die erste Geschichte, nicht auf Werte): Bauernkind, Sohn/Tochter eines Schmieds, entlaufener Lehrling, Wanderer.</li>
+<li>Name und <strong>Schmiedezeichen</strong> entwerfen: ein einfaches Symbol aus Baukasten-Teilen, das später auf jedem Meisterstück steht.</li>
+</ul>
+<h2 id="die-maechte-der-haldmark-fraktionen">Die Mächte der Haldmark (Fraktionen)</h2>
+<p>Fraktionen sind Gruppen, bei denen der Spieler <strong>Ansehen</strong> sammelt. Ansehen schaltet Aufträge, Rezepte, Händler und Geschichten frei. Man kann bei mehreren Fraktionen gleichzeitig angesehen sein, aber manche mögen sich nicht.</p>
+<h3 id="die-hammerkrone-bewahrer">Die Hammerkrone (Bewahrer)</h3>
+<p><strong>Wer:</strong> Der König Aldric IV., sein Hof, die Kronwache, die Steuereintreiber.
+<strong>Ziel:</strong> Ordnung erhalten und die letzte Glut in Kronamboss schützen.
+<strong>Was sie bieten:</strong> Gut bezahlte Großaufträge (Waffen für die Wache, Gitter für die Burg), Zugang zu königlichen Erzlagern, Titel.
+<strong>Was sie verlangen:</strong> Steuern, Gehorsam, Meldepflicht für Erzseelen.
+<strong>Gesicht der Fraktion:</strong> <strong>Kanzlerin Edda von Rauhfels</strong>, kühl, klug, nicht böse, aber unnachgiebig.</p>
+<h3 id="der-hammerbund-die-zuenfte-erneuerer">Der Hammerbund (die Zünfte, Erneuerer)</h3>
+<p><strong>Wer:</strong> Alle Handwerkszünfte zusammen: Schmiede, Bergleute, Zimmerleute, Gerber, Glasbläser.
+<strong>Ziel:</strong> Die Großen Essen wieder entzünden und die Glut gerecht teilen.
+<strong>Was sie bieten:</strong> Ausbildung, Meisterprüfungen, Rezepte, das Zunfthaus als Treffpunkt, Gemeinschaftsprojekte.
+<strong>Was sie verlangen:</strong> Qualität. Wer Pfusch verkauft, verliert Ansehen.
+<strong>Gesicht der Fraktion:</strong> <strong>Zunftmeister Brann Eisenhand</strong>, alter Schmied mit einer Hand aus Metall, die er sich selbst geschmiedet hat.</p>
+<h3 id="der-glutorden">Der Glutorden</h3>
+<p><strong>Wer:</strong> Priester und Priesterinnen des Ommar, Hüter der Tempel und der Großen Essen.
+<strong>Ziel:</strong> Die Glut verstehen und bewahren. Der Orden ist gespalten: Ein Teil steht zur Krone, ein Teil zu den Zünften.
+<strong>Was sie bieten:</strong> Wissen über Erzseelen und beseelte Waffen, Heilung, Segnungen für Werkstätten.
+<strong>Was sie verlangen:</strong> Respekt vor der Glut. Wer Erzseelen verschwendet, verliert ihr Vertrauen.
+<strong>Gesicht der Fraktion:</strong> <strong>Hohepriesterin Ysolde Dunn</strong>, jung für ihr Amt, voller Zweifel.</p>
+<h3 id="die-freien-gruben">Die Freien Gruben</h3>
+<p><strong>Wer:</strong> Unabhängige Bergleute, Prospektoren, Lorenfahrer.
+<strong>Ziel:</strong> Freier Zugang zu den Minen, keine Steuern auf Erz.
+<strong>Was sie bieten:</strong> Zugang zu tiefen Stollen, Karten von Erzadern, billiges Roherz.
+<strong>Was sie verlangen:</strong> Schutz und Werkzeuge. Sie sind oft im Streit mit der Krone.
+<strong>Gesicht der Fraktion:</strong> <strong>Grubenmeisterin Mareth Kohlhand</strong>, Durntochter, rau und herzlich.</p>
+<h3 id="die-waldhueter">Die Waldhüter</h3>
+<p><strong>Wer:</strong> Lysar und Menschen, die die Wälder schützen.
+<strong>Ziel:</strong> Gleichgewicht zwischen Holzbedarf und Wald.
+<strong>Was sie bieten:</strong> Beste Holzkohle, seltene Hölzer, Wege durch den Forst.
+<strong>Was sie verlangen:</strong> Maß beim Holzschlag, Aufforstung.
+<strong>Gesicht der Fraktion:</strong> <strong>Selwe Moosflügel</strong>, eine alte Lysar mit einem Krähengefährten.</p>
+<h3 id="das-russvolk-schwarzmarkt">Das Rußvolk (Schwarzmarkt)</h3>
+<p><strong>Wer:</strong> Schmuggler, Diebe, Hehler im Rußviertel von Kronamboss.
+<strong>Ziel:</strong> Gewinn, und keiner fragt nach.
+<strong>Was sie bieten:</strong> Verbotene Rezepte, Erzseelen ohne Meldung, gestohlene Pläne.
+<strong>Was sie verlangen:</strong> Verschwiegenheit. Wer zu viel mit ihnen handelt, verliert Ansehen bei der Krone.
+<strong>Gesicht der Fraktion:</strong> <strong>Der Fremde mit der Rußmaske</strong> (sein Geheimnis kommt später).</p>
+<h3 id="die-kalten-gegner">Die Kalten (Gegner)</h3>
+<p><strong>Wer:</strong> Ein Bund aus dem Norden, gegründet von Überlebenden der Nordesse.
+<strong>Ziel:</strong> Alle Essen löschen, weil sie die Glut für die Quelle allen Unglücks halten.
+<strong>Wie sie auftreten:</strong> Erst als Gerücht, dann als Saboteure (gelöschte Essen, zerbrochene Werkzeuge), später als offene Gegner.
+<strong>Gesicht der Fraktion:</strong> <strong>Isra Weißhand</strong>, ehemalige Schmiedin, deren Hände vom Frost weiß sind.</p>
+<h2 id="ansehen-stufen-fuer-alle-fraktionen-gleich">Ansehen-Stufen (für alle Fraktionen gleich)</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Stufe</th>
+<th>Name</th>
+<th>Was sich ändert</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>−2</td>
+<td>Verhasst</td>
+<td>Wachen greifen an, keine Geschäfte</td>
+</tr>
+<tr>
+<td>−1</td>
+<td>Misstraut</td>
+<td>Schlechtere Preise, wenige Aufträge</td>
+</tr>
+<tr>
+<td>0</td>
+<td>Fremd</td>
+<td>Grundaufträge</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Bekannt</td>
+<td>Mehr Aufträge, kleine Rabatte</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Geschätzt</td>
+<td>Besondere Rezepte, Zugang zu Gebäuden</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Geehrt</td>
+<td>Seltene Aufträge, Titel</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Verbündet</td>
+<td>Fraktionsausrüstung, Stimme bei Entscheidungen</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="entscheidungen">Entscheidungen</h2>
+<ul>
+<li>Vier spielbare Völker mit kleinen, ausgewogenen Boni.</li>
+<li>Demo: zwei Völker spielbar (Vorschlag: Haldmärker und Grubenvolk, weil sie am besten zum Schmieden passen).</li>
+<li>Sieben Fraktionen, eine davon Gegner.</li>
+</ul>
+<h2 id="offene-fragen">Offene Fragen</h2>
+<ol>
+<li>Welche zwei Völker sollen in der Demo spielbar sein?</li>
+<li>Soll das Ansehen bei der Krone und beim Rußvolk sich gegenseitig ausschließen?</li>
+</ol><nav class="blaettern"><a href="esseldorf.html">← Ortsführer Esseldorf</a><a href="figuren.html">Figuren der Welt →</a></nav>
+</main>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

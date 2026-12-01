@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chronik der Haldmark – Siphunix Design-Dokument</title>
+<meta name="description" content="Dreitausend Jahre Geschichte als Zeitleiste – von der ersten Grube bis zum Tag, an dem der Spieler nach Esseldorf kommt.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a class="aktiv" aria-current="page" href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="chronik-der-haldmark">Chronik der Haldmark</h1><p class="kapitel-meta">Welt und Geschichte · Kapitel 2</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#das-erste-feuer-ca-1400-600-v-e-s">Das Erste Feuer (ca. 1400–600 v. E. S.)</a></li><li><a href="#das-zeitalter-der-grossen-essen-ca-600-v-e-s-1012-n-e-s">Das Zeitalter der Großen Essen (ca. 600 v. E. S. – 1012 n. E. S.)</a></li><li><a href="#der-bruch-1012-n-e-s">Der Bruch (1012 n. E. S.)</a></li><li><a href="#die-erkaltung-1012-1612-n-e-s">Die Erkaltung (1012–1612 n. E. S.)</a></li><li><a href="#nach-dem-prolog-ausblick">Nach dem Prolog (Ausblick)</a></li><li><a href="#entscheidungen">Entscheidungen</a></li><li><a href="#offene-fragen">Offene Fragen</a></li></ul></details>
+<p>Die Haldmärker zählen die Jahre <strong>nach dem Ersten Schlag (n. E. S.)</strong>, also nach der Gründung der Hammerkrone in Kronamboss. Ältere Ereignisse stehen als „vor dem Ersten Schlag“ (v. E. S.). Das Spiel beginnt im Jahr <strong>1612 n. E. S.</strong></p>
+<p>Die Chronik ist <strong>Hintergrundwissen</strong> für alle, die Texte, Aufträge und Orte gestalten. Spieler erfahren sie Stück für Stück: aus Büchern, Gesprächen, Inschriften und Ruinen.</p>
+<h2 id="das-erste-feuer-ca-1400-600-v-e-s">Das Erste Feuer (ca. 1400–600 v. E. S.)</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Zeit</th>
+<th>Ereignis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ca. 1400 v. E. S.</td>
+<td>Die ersten Menschen siedeln im Esseltal. Sie kennen Kupfer, aber kein Eisen.</td>
+</tr>
+<tr>
+<td>ca. 1300 v. E. S.</td>
+<td>Das Grubenvolk gräbt die ersten Stollen im Graukamm. Die Durnsöhne entdecken die <strong>Herzader</strong>, ein Erzfeld voller glimmender Steine.</td>
+</tr>
+<tr>
+<td>ca. 1200 v. E. S.</td>
+<td>Erste Begegnung zwischen Grubenvolk und Menschen. Tausch: Kupfer gegen Getreide. Das erste <strong>Schuldbuch</strong> wird angelegt.</td>
+</tr>
+<tr>
+<td>ca. 1100 v. E. S.</td>
+<td>Die Lysar pflanzen den <strong>Dämmerforst</strong> neu, nachdem ein großer Brand ihn zerstört hat. Sie schwören, dass nie wieder ein Feuer den Wald verzehren soll.</td>
+</tr>
+<tr>
+<td>ca. 1000 v. E. S.</td>
+<td>Aschgeborene kommen über das Meer an die Aschenküste. Sie sagen, ihr altes Land sei „im Feuer ertrunken“.</td>
+</tr>
+<tr>
+<td>ca. 800 v. E. S.</td>
+<td>Die Kunst, Eisen zu gewinnen, verbreitet sich. Der erste <strong>Rennofen</strong> im Esseltal steht dort, wo heute das Raseneisenfeld liegt.</td>
+</tr>
+<tr>
+<td>ca. 700 v. E. S.</td>
+<td>Erste Erzseele wird verarbeitet. Die Klinge <strong>„Morgenglut“</strong> entsteht – heute verschollen.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="das-zeitalter-der-grossen-essen-ca-600-v-e-s-1012-n-e-s">Das Zeitalter der Großen Essen (ca. 600 v. E. S. – 1012 n. E. S.)</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Zeit</th>
+<th>Ereignis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ca. 600 v. E. S.</td>
+<td>Grubenvolk und Aschgeborene bauen gemeinsam die <strong>Graukammesse</strong>, die erste Große Esse. Das Tal wird spürbar wärmer, die Winter kürzer.</td>
+</tr>
+<tr>
+<td>ca. 450 v. E. S.</td>
+<td>Die Lysar bauen die <strong>Dämmeresse</strong> aus Stein und lebenden Bäumen. Sie brennt mit Glut aus dem Boden, nicht mit Holz.</td>
+</tr>
+<tr>
+<td>ca. 300 v. E. S.</td>
+<td>Die <strong>Aschenesse</strong> entsteht am Vulkan, die <strong>Salzesse</strong> in den Marschen.</td>
+</tr>
+<tr>
+<td>ca. 150 v. E. S.</td>
+<td>Unter dem späteren Kronamboss wird der <strong>Uralte Amboss</strong> freigelegt. Niemand weiß, wer ihn gemacht hat. Er ist warm, auch im Winter.</td>
+</tr>
+<tr>
+<td>0 (Erster Schlag)</td>
+<td><strong>Gründung der Hammerkrone.</strong> Der Schmied <strong>Aldmar Eisenkron</strong> schlägt um Mitternacht auf den Uralten Amboss, und die Funken entzünden die Esse darum. Die Völker erklären ihn zum ersten König und Meister aller Zünfte. Die Stadt Kronamboss entsteht.</td>
+</tr>
+<tr>
+<td>12 n. E. S.</td>
+<td>Die erste <strong>Zunftordnung</strong>: Lehrling, Geselle, Meister. Die Wanderschaft wird Pflicht für Gesellen.</td>
+</tr>
+<tr>
+<td>87 n. E. S.</td>
+<td>Bau der <strong>Nordesse</strong> an der damaligen Grenze des bewohnten Landes. Sie soll den Norden für Siedler öffnen.</td>
+</tr>
+<tr>
+<td>140 n. E. S.</td>
+<td>Gründung des <strong>Glutordens</strong>, der die Großen Essen pflegt und die Erzseelen verwaltet.</td>
+</tr>
+<tr>
+<td>220–480 n. E. S.</td>
+<td><strong>Die Lange Blüte.</strong> Handel zwischen allen Regionen, Straßen, Brücken, die Fähren über den Kronsee. Die Haldmark ist reich.</td>
+</tr>
+<tr>
+<td>512 n. E. S.</td>
+<td>Erste Erwähnung der <strong>Verborgenen Esse</strong> in einem Schmiedebuch: „Unter dem, was alle sehen, brennt, was keiner sieht.“</td>
+</tr>
+<tr>
+<td>730 n. E. S.</td>
+<td><strong>Der Salzkrieg</strong>: Die Krone und die Marschenleute streiten um die Salzgärten. Die Salzesse wird beschädigt und versinkt teilweise im Moor.</td>
+</tr>
+<tr>
+<td>904 n. E. S.</td>
+<td>Esseldorf wird gegründet, als Raststation auf dem Weg zur Zeche. Die <strong>Alte Dorfesse</strong> wird gebaut.</td>
+</tr>
+<tr>
+<td>998 n. E. S.</td>
+<td>Die <strong>Tiefe Zeche</strong> erreicht die siebte Ebene und trifft auf die <strong>Glutader</strong>. Größter Fund an Erzseelen seit Jahrhunderten.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="der-bruch-1012-n-e-s">Der Bruch (1012 n. E. S.)</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Zeit</th>
+<th>Ereignis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1009 n. E. S.</td>
+<td>An der Nordesse arbeitet Großmeister <strong>Hagen Frostbart der Ältere</strong> an einem geheimen Werk: Er will aus reiner Glut ein Herz schmieden, das die Essen für immer nährt.</td>
+</tr>
+<tr>
+<td><strong>Die Nacht des Bruchs, 1012 n. E. S.</strong></td>
+<td>Das halbfertige Herz erwacht und verschlingt die Glut der Nordesse. Sie erlischt in einer Nacht. Ein Sturm aus Kälte zieht über das Land. Hagen der Ältere verschwindet, das Werk versinkt unter dem Eis.</td>
+</tr>
+<tr>
+<td>1013 n. E. S.</td>
+<td>Der erste <strong>lange Winter</strong>. Ernten fallen aus. Der Glutorden erklärt den Bruch zur „Strafe des Mor“.</td>
+</tr>
+<tr>
+<td>1020–1060 n. E. S.</td>
+<td>Die Graukammesse wird schwächer. Das Grubenvolk zieht sich in seine Hallen zurück.</td>
+</tr>
+<tr>
+<td>1088 n. E. S.</td>
+<td>Die Dämmeresse erlischt. Die Lysar beschuldigen die Menschen, zu viel Holz geschlagen zu haben.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="die-erkaltung-1012-1612-n-e-s">Die Erkaltung (1012–1612 n. E. S.)</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Zeit</th>
+<th>Ereignis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1104 n. E. S.</td>
+<td>Die Krone beschlagnahmt alle gemeldeten Erzseelen. Die Zünfte protestieren.</td>
+</tr>
+<tr>
+<td>1110–1118 n. E. S.</td>
+<td><strong>Der Zunftkrieg.</strong> Die Zünfte stellen die Arbeit ein, die Krone hungert sie aus. Am Ende: Die Krone behält die Hauptstadt und die Kronambossesse, die Zünfte bekommen Selbstverwaltung in den Dörfern. Der <strong>Hammerbund</strong> wird gegründet.</td>
+</tr>
+<tr>
+<td>1203 n. E. S.</td>
+<td>Erste Fälle von <strong>Rostfäule</strong> in verlassenen Werkstätten der Salzmarschen.</td>
+</tr>
+<tr>
+<td>1340 n. E. S.</td>
+<td>Die Frostgrenze rückt erstmals über die alte Nordstraße. Drei Dörfer werden aufgegeben.</td>
+</tr>
+<tr>
+<td>1455 n. E. S.</td>
+<td>Die Aschenesse bricht aus und zerstört halb Glutmund. Seitdem brennt sie unkontrolliert.</td>
+</tr>
+<tr>
+<td>1570 n. E. S.</td>
+<td><strong>Der Letzte Versuch an der Nordesse.</strong> <strong>Hagen Frostbart der Jüngere</strong>, Nachfahre des Großmeisters von 1012, will mit seinen Lehrlingen <strong>Brann</strong> und <strong>Isra</strong> das Werk seines Ahnen vollenden und die Nordesse neu entzünden. Das Herz unter dem Eis regt sich und verschlingt die Glut erneut. Hagen stirbt. Brann verliert die Hand, Isras Hände erfrieren. Das Wesen versinkt unter dem Eis.</td>
+</tr>
+<tr>
+<td>1572 n. E. S.</td>
+<td>Isra gründet mit Überlebenden aus dem Norden den Bund der <strong>Kalten</strong>.</td>
+</tr>
+<tr>
+<td>1575 n. E. S.</td>
+<td>Brann kommt nach Esseldorf, übernimmt die Alte Dorfesse und schmiedet sich seine Stahlhand.</td>
+</tr>
+<tr>
+<td>1580 n. E. S.</td>
+<td>Branns Tochter Hilde wird geboren. Ihre Mutter stirbt im harten Winter 1603.</td>
+</tr>
+<tr>
+<td>1605 n. E. S.</td>
+<td>Die Tiefe Zeche schließt die Ebenen 6–8 wegen Rostfäule.</td>
+</tr>
+<tr>
+<td>1609 n. E. S.</td>
+<td>König Aldric IV. erkrankt. Kanzlerin Edda von Rauhfels übernimmt die Regierungsgeschäfte.</td>
+</tr>
+<tr>
+<td>1610 n. E. S.</td>
+<td>Brann löscht die Alte Dorfesse und schmiedet nicht mehr. Niemand im Dorf weiß warum. (Grund: Er hat Gerüchte gehört, dass die Kalten wieder aktiv sind, und fürchtet, dass seine Arbeit Aufmerksamkeit erregt.)</td>
+</tr>
+<tr>
+<td>1611 n. E. S.</td>
+<td>Die erste Rostratte wird in der Kupfersohle gesehen.</td>
+</tr>
+<tr>
+<td><strong>1612 n. E. S., Glutzeit</strong></td>
+<td><strong>Spielbeginn.</strong> Ein junger Schmied kommt mit dem Fuhrwerk nach Esseldorf.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="nach-dem-prolog-ausblick">Nach dem Prolog (Ausblick)</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Zeit</th>
+<th>Ereignis (geplant)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1612, Hochfeuer</td>
+<td>Akt I: Wanderschaft, Kronamboss, der Angriff auf die Dämmeresse.</td>
+</tr>
+<tr>
+<td>1612, Aschenzeit</td>
+<td>Akt II: Die Wahrheit über 1570, die Graukammesse.</td>
+</tr>
+<tr>
+<td>1613, Kaltzeit</td>
+<td>Akt III: Die Lange Nacht, die Nordesse, die Unterglut.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="entscheidungen">Entscheidungen</h2>
+<ul>
+<li>Zeitrechnung n. E. S., Spielbeginn 1612.</li>
+<li>Der Bruch 1012 erklärt die Erkaltung; der Letzte Versuch 1570 verbindet Brann und Isra mit dem Wesen unter dem Eis.</li>
+</ul>
+<h2 id="offene-fragen">Offene Fragen</h2>
+<ol>
+<li>Passt die Verbindung über zwei Hagen Frostbarts (1012 und 1570), oder soll die Geschichte einfacher werden?</li>
+</ol><nav class="blaettern"><a href="lore.html">← Lore und Weltgeschichte</a><a href="legenden.html">Legenden, Lieder und Bücher →</a></nav>
+</main>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

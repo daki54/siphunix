@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" role="img" aria-labelledby="t">
+<title id="t">Geplanter Serveraufbau ab Stufe 3 (eigene Grafik)</title>
+<rect width="1000" height="380" rx="18" fill="#13233d"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c9a45c"/></marker></defs>
+<g font-family="Georgia, serif" fill="#e9e4d8" text-anchor="middle">
+  <g font-size="15">
+    <rect x="30" y="60" width="180" height="60" rx="10" fill="#1b3050" stroke="#a9b2c3"/><text x="120" y="96">Spieler 1 (Client)</text>
+    <rect x="30" y="160" width="180" height="60" rx="10" fill="#1b3050" stroke="#a9b2c3"/><text x="120" y="196">Spieler 2 (Client)</text>
+    <rect x="30" y="260" width="180" height="60" rx="10" fill="#1b3050" stroke="#a9b2c3"/><text x="120" y="296">Spieler N (Client)</text>
+  </g>
+  <rect x="330" y="80" width="230" height="220" rx="14" fill="#1b3050" stroke="#c9a45c" stroke-width="2.5"/>
+  <text x="445" y="120" font-size="20" fill="#c9a45c">Spielserver</text>
+  <text x="445" y="146" font-size="13" fill="#a9b2c3">Unreal Dedicated Server</text>
+  <g font-size="14"><text x="445" y="185">Bewegung, Kampf</text><text x="445" y="210">Schmiede-Ergebnis</text><text x="445" y="235">Gegner, Wetter</text><text x="445" y="270" fill="#7fb58a">„Server hat immer recht“</text></g>
+  <rect x="680" y="50" width="290" height="110" rx="14" fill="#1b3050" stroke="#c9a45c" stroke-width="2"/>
+  <text x="825" y="88" font-size="18" fill="#c9a45c">Dienste (Backend)</text>
+  <text x="825" y="114" font-size="13">Anmeldung · Markt · Gilden</text><text x="825" y="134" font-size="13">Chat · Wärmekarte · Website-Daten</text>
+  <rect x="680" y="220" width="290" height="110" rx="14" fill="#1b3050" stroke="#c9a45c" stroke-width="2"/>
+  <text x="825" y="258" font-size="18" fill="#c9a45c">Datenbank</text>
+  <text x="825" y="284" font-size="13">Konten · Charaktere · Gegenstände</text><text x="825" y="304" font-size="13">Protokolle · tägliche Sicherung</text>
+  <text x="500" y="360" font-size="13" fill="#a9b2c3">Anmeldung über Steam oder Epic Online Services – kein eigenes Passwortsystem nötig.</text>
+</g>
+<g stroke="#c9a45c" stroke-width="2.5" fill="none" marker-end="url(#pf)" marker-start="url(#pf)">
+  <path d="M214 90 L326 150"/><path d="M214 190 H326"/><path d="M214 290 L326 230"/>
+  <path d="M564 150 L676 110"/><path d="M564 230 L676 270"/><path d="M825 164 V216"/>
+</g>
+</svg>
