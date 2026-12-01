@@ -3,67 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Siphunix – Schmieden in einer lebendigen Welt</title>
-<meta name="description" content="Siphunix: ein mittelalterliches Fantasy-MMORPG mit Schmiedefokus. Demo in Arbeit.">
+<title>Siphunix – Die Letzte Esse · Design-Dokument</title>
+<meta name="description" content="Das vollständige Design-Dokument für Siphunix, ein mittelalterliches Fantasy-MMORPG über Schmiede in einer erkaltenden Welt.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-<header class="top">
-  <a class="logo" href="index.html">SIPHUNIX</a>
-  <nav>
-    <a href="welt.html">Welt</a>
-    <a href="schmieden.html">Schmieden</a>
-    <a href="gilde.html">Gilde</a>
-    <a href="roadmap.html">Roadmap</a>
-    <a href="entwicklung.html">Tagebuch</a>
-    <a href="demo.html" class="btn small">Demo</a>
-  </nav>
-</header>
+<body class="start">
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
 
 <section class="hero">
+  <img class="hero-bild" src="bilder/titel.svg" alt="">
   <div class="hero-inner">
-    <p class="kicker">Mittelalterliches Fantasy-MMORPG</p>
-    <h1>Schmiede dir deinen Ruf.</h1>
-    <p class="lead">Feuer, Eisen, Rhythmus. Aufträge aus der Gilde, Erz aus der Mine, und eine Welt, die auf deine Arbeit reagiert.</p>
+    <p class="kicker">Mittelalterliches Fantasy-MMORPG · Unreal Engine 5</p>
+    <h1>Siphunix<span class="untertitel">Die Letzte Esse</span></h1>
+    <p class="lead">In einer Welt, deren inneres Feuer erlischt, sind die Schmiede die Helden.</p>
     <div class="cta">
-      <a class="btn" href="demo.html">Demo ansehen</a>
-      <a class="btn ghost" href="schmieden.html">So funktioniert das Schmieden</a>
+      <a class="btn" href="uebersicht.html">Design-Dokument lesen</a>
+      <a class="btn ghost" href="demo-plan.html">14-Tage-Plan zur Demo</a>
     </div>
   </div>
-  <div class="hero-note">Bilder folgen nach Lizenzprüfung</div>
 </section>
-
-<section class="band">
-  <div class="cols">
-    <article>
-      <h3>Schmieden</h3>
-      <p>Feuer anzünden, Eisen erhitzen, im richtigen Rhythmus schlagen, abschrecken und prüfen. Deine Qualität entscheidet, wer bei dir kauft.</p>
-    </article>
-    <article>
-      <h3>Gilde</h3>
-      <p>Aufträge am Brett, Ruf in fünf Rängen, eine Gildenhalle als Treffpunkt. Wer gut liefert, steigt auf.</p>
-    </article>
-    <article>
-      <h3>Welt</h3>
-      <p>Das Dorf Kesselbrunn, ein dichter Wald, eine Mine. Wetter, das den Boden nass macht, und Licht, das den Tag verändert.</p>
-    </article>
+<section class="band reveal">
+  <div class="zahlen">
+    <div><b>30</b><span>Kapitel</span></div>
+    <div><b>26 000+</b><span>Wörter</span></div>
+    <div><b>8</b><span>Regionen</span></div>
+    <div><b>4</b><span>Völker</span></div>
+    <div><b>14</b><span>Tage bis zur Demo</span></div>
   </div>
 </section>
-
-<section class="status">
-  <h2>Stand der Entwicklung</h2>
-  <ul class="status-list">
-    <li><span class="tag done">Planung</span> Gesamtplan und Wochenplan stehen.</li>
-    <li><span class="tag wip">In Arbeit</span> Demo: Schmieden, Gilde, Welt, Mine.</li>
-    <li><span class="tag todo">Geplant</span> Mehrspieler-Prototyp in der Demo, danach Server.</li>
-    <li><span class="tag todo">Geplant</span> Steam- oder itch.io-Veröffentlichung.</li>
-  </ul>
-  <p class="small-note">Diese Seite zeigt nur geprüfte Stände. Was nicht funktioniert, steht im <a href="entwicklung.html">Tagebuch</a>.</p>
+<section class="band saeulen reveal">
+  <h2>Die fünf Säulen</h2>
+  <div class="cols">
+    <article><h3>Handwerk</h3><p>Schmieden als echtes Geschicklichkeitsspiel: Glühfarben, Takt, Härten und Anlassen.</p></article>
+    <article><h3>Welt</h3><p>Die Haldmark erkaltet. Jede Esse, die wieder brennt, wärmt das Land für alle.</p></article>
+    <article><h3>Gemeinschaft</h3><p>Lehrlinge und Meister, Gilden, Zuschläger am selben Amboss.</p></article>
+    <article><h3>Abenteuer</h3><p>Erz aus der Tiefen Zeche, Rostwesen, die Kalten aus dem Norden.</p></article>
+    <article><h3>Ruf</h3><p>Jedes Meisterstück trägt dein Zeichen und erzählt seine Geschichte.</p></article>
+  </div>
+</section>
+<section class="band reveal">
+  <figure class="karte"><img src="bilder/karte-haldmark.svg" alt="Eigene Übersichtskarte der Haldmark"><figcaption>Die Haldmark – eigene Entwurfskarte. Mehr im Kapitel <a href="regionen.html">Welt und Regionen</a>.</figcaption></figure>
+</section>
+<div class="wrap"><section class="gruppe reveal"><h2>Grundlagen</h2><div class="karten"><a class="karte-link" href="uebersicht.html"><span class="nr">00</span><h3>Übersicht und Vision</h3><p>Was Siphunix ist, für wen es ist und was es besonders macht.</p></a></div></section><section class="gruppe reveal"><h2>Welt und Geschichte</h2><div class="karten"><a class="karte-link" href="lore.html"><span class="nr">01</span><h3>Lore und Weltgeschichte</h3><p>Schöpfung, Götter, Zeitalter, Magie der Glut und der große Konflikt der erkaltenden Welt.</p></a><a class="karte-link" href="chronik.html"><span class="nr">02</span><h3>Chronik der Haldmark</h3><p>Dreitausend Jahre Geschichte als Zeitleiste – von der ersten Grube bis zum Tag, an dem der Spieler nach Esseldorf kommt.</p></a><a class="karte-link" href="legenden.html"><span class="nr">03</span><h3>Legenden, Lieder und Bücher</h3><p>Texte aus der Welt selbst – Mythen, ein Wanderbrief, Zunftordnung, Schuldbuch, Kinderreime und Isras Flugschrift. Alles für Bücher, Inschriften und Gespräche im Spiel.</p></a><a class="karte-link" href="regionen.html"><span class="nr">04</span><h3>Welt und Regionen</h3><p>Die Haldmark mit acht Regionen, jedem Ort, Rohstoffen, Gefahren und Stimmung.</p></a><a class="karte-link" href="esseldorf.html"><span class="nr">05</span><h3>Ortsführer Esseldorf</h3><p>Das Demo-Gebiet im Detail – Lageplan, jedes Gebäude, Wege, Blickachsen, Licht zu jeder Tageszeit und Bauregeln für das Level.</p></a><a class="karte-link" href="voelker-fraktionen.html"><span class="nr">06</span><h3>Völker und Fraktionen</h3><p>Vier spielbare Völker, ihre Kultur und Handwerkstradition, dazu die Mächte der Haldmark.</p></a><a class="karte-link" href="figuren.html"><span class="nr">07</span><h3>Figuren der Welt</h3><p>Die wichtigsten NPCs mit Rolle, Charakter, Sprechweise und Geheimnis.</p></a></div></section><section class="gruppe reveal"><h2>Spielsysteme</h2><div class="karten"><a class="karte-link" href="charakter.html"><span class="nr">08</span><h3>Charakter und Fortschritt</h3><p>Werte, Fertigkeiten statt Klassen, Zunftränge, Ausdauer, Tod und wie man stärker wird.</p></a><a class="karte-link" href="handwerk.html"><span class="nr">09</span><h3>Handwerk und Schmieden</h3><p>Das Herz des Spiels. Vom Erz zur Klinge, jeder Schritt als eigenes Spiel, mit echten Schmiedetechniken.</p></a><a class="karte-link" href="wirtschaft.html"><span class="nr">10</span><h3>Wirtschaft und Handel</h3><p>Wie Geld in die Welt kommt und wieder geht, Märkte, Aufträge, Transport, Steuern und Schutz vor Missbrauch.</p></a><a class="karte-link" href="kampf.html"><span class="nr">11</span><h3>Kampf</h3><p>Bodenständiger Nahkampf mit Gewicht, Waffenarten, Rüstung, Glutsprache, Gegner-KI und Regeln für Spielerkampf.</p></a><a class="karte-link" href="gemeinschaft.html"><span class="nr">12</span><h3>Gilden, Gemeinschaft und Werkstatt</h3><p>Gilden, Zünfte, Gruppen, Chat, Freunde, die eigene Werkstatt als Zuhause und Gemeinschaftsprojekte.</p></a><a class="karte-link" href="quests.html"><span class="nr">13</span><h3>Geschichte und Aufträge</h3><p>Hauptgeschichte in drei Akten, das Demo-Kapitel Schritt für Schritt, Nebenaufträge und Weltereignisse.</p></a><a class="karte-link" href="erste-stunde.html"><span class="nr">14</span><h3>Die erste Stunde</h3><p>Wie sich die Demo anfühlen soll – die ersten 60 Minuten aus Sicht des Spielers erzählt, Minute für Minute, mit dem Gefühl, das jede Szene auslösen soll.</p></a><a class="karte-link" href="bestiarium.html"><span class="nr">15</span><h3>Bestiarium</h3><p>Tiere, Rostwesen, Geister, Kalte und Bosse – Aussehen, Verhalten, Schwächen und Beute.</p></a><a class="karte-link" href="gegenstaende.html"><span class="nr">16</span><h3>Gegenstände und Materialien</h3><p>Alle Gegenstandsarten, Werte, Seltenheit, Rohstofflisten und die vollständige Demo-Liste.</p></a></div></section><section class="gruppe reveal"><h2>Gestaltung</h2><div class="karten"><a class="karte-link" href="kunst-licht.html"><span class="nr">17</span><h3>Kunst, Licht und Atmosphäre</h3><p>Stilregeln, Farbpaletten pro Region, Licht über den Tag, Wetter, Wald, Figuren- und Gebäudedesign.</p></a><a class="karte-link" href="klang.html"><span class="nr">18</span><h3>Klang und Musik</h3><p>Klangbild, Schmiedegeräusche als Rückmeldung, Musik nach Ort und Tageszeit, Mischung und Lizenzen.</p></a><a class="karte-link" href="oberflaeche.html"><span class="nr">19</span><h3>Oberfläche und Bedienung</h3><p>HUD, Menüs, Werkbuch, Karte, Tastenbelegung, Einstellungen und Barrierefreiheit.</p></a></div></section><section class="gruppe reveal"><h2>Technik</h2><div class="karten"><a class="karte-link" href="technik.html"><span class="nr">20</span><h3>Technik mit Unreal Engine</h3><p>Projektaufbau, Rendering, Welt, Schmiede-System, Animation, Physik, Wetter, Wald, Speicher, Leistung und Werkzeuge.</p></a><a class="karte-link" href="server.html"><span class="nr">21</span><h3>Mehrspieler und Server</h3><p>Vom Prototyp der Demo zum echten MMO-Server: Aufbau, Daten, Sicherheit, Kosten und Stufenplan.</p></a></div></section><section class="gruppe reveal"><h2>Produktion</h2><div class="karten"><a class="karte-link" href="geschaeft.html"><span class="nr">22</span><h3>Geschäftsmodell und Veröffentlichung</h3><p>Preis, Plattform (Steam oder itch.io), faires Modell ohne Bezahlen für Stärke, Kosten, Marketing und Rechtliches.</p></a><a class="karte-link" href="demo-plan.html"><span class="nr">23</span><h3>Der 14-Tage-Plan zur Demo</h3><p>Jeder Tag mit Ziel, Aufgaben, Ergebnis und Prüfung. Was in die Demo kommt, was nicht, und wie sie verkauft wird.</p></a><a class="karte-link" href="roadmap.html"><span class="nr">24</span><h3>Roadmap nach der Demo</h3><p>Der Weg von der Demo zur Vollversion in sechs Phasen, mit Zielen, Inhalten und Prüfpunkten.</p></a><a class="karte-link" href="qualitaet-risiken.html"><span class="nr">25</span><h3>Qualität, Prüfung und Risiken</h3><p>Arbeitsregeln, wie geprüft wird, die vier Prüffragen für jede Idee, und die größten Risiken mit Gegenmaßnahmen.</p></a><a class="karte-link" href="ideenspeicher.html"><span class="nr">26</span><h3>Ideenspeicher</h3><p>Über 80 Ideen, sortiert nach Bereich und bewertet als Muss, Soll oder Kann, mit Prüfnotiz.</p></a><a class="karte-link" href="offene-fragen.html"><span class="nr">27</span><h3>Offene Fragen an den Entwickler</h3><p>Alle Fragen aus allen Kapiteln an einem Ort, mit Empfehlung. Antworten mit Nummern genügen.</p></a><a class="karte-link" href="tagebuch.html"><span class="nr">28</span><h3>Entwicklungstagebuch</h3><p>Was passiert ist, was geprüft ist und was nicht – ein Eintrag pro Arbeitstag.</p></a><a class="karte-link" href="glossar-quellen.html"><span class="nr">29</span><h3>Glossar und Quellen</h3><p>Begriffe aus Spiel und Schmiedehandwerk erklärt, dazu alle Quellen und Inspirationen für dieses Dokument.</p></a></div></section></div>
+<section class="band hinweis reveal">
+  <p><b>Stand:</b> Version 1 · 02.12.2026 · Entwurf zur Prüfung. Dieses Dokument ist der Bauplan. Noch ist nichts davon programmiert. Was geprüft ist und was nicht, steht ehrlich im Kapitel <a href="qualitaet-risiken.html">Qualität und Risiken</a>.</p>
 </section>
 
-<footer class="foot">
-  <p>Siphunix · Fan-Projekt in Entwicklung · <a href="lizenzen.html">Credits und Lizenzen</a> · <a href="impressum.html">Impressum</a></p>
-</footer>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
 <script src="js/main.js"></script>
 </body>
 </html>

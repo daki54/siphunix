@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kunst, Licht und Atmosphäre – Siphunix Design-Dokument</title>
+<meta name="description" content="Stilregeln, Farbpaletten pro Region, Licht über den Tag, Wetter, Wald, Figuren- und Gebäudedesign.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a class="aktiv" aria-current="page" href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="kunst-licht-und-atmosphaere">Kunst, Licht und Atmosphäre</h1><p class="kapitel-meta">Gestaltung · Kapitel 17</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#die-stilregel-in-einem-satz">Die Stilregel in einem Satz</a></li><li><a href="#fuenf-grundsaetze">Fünf Grundsätze</a></li><li><a href="#farbpaletten-pro-region">Farbpaletten pro Region</a></li><li><a href="#licht-ueber-den-tag">Licht über den Tag</a></li><li><a href="#innenraeume">Innenräume</a></li><li><a href="#wetter">Wetter</a></li><li><a href="#der-wald">Der Wald</a></li><li><a href="#gebaeude-und-architektur">Gebäude und Architektur</a></li><li><a href="#figuren">Figuren</a></li><li><a href="#schmiede-effekte">Schmiede-Effekte</a></li><li><a href="#benutzeroberflaeche-im-stil">Benutzeroberfläche im Stil</a></li><li><a href="#referenzbeschreibungen-statt-fremder-bilder">Referenzbeschreibungen (statt fremder Bilder)</a></li><li><a href="#entscheidungen">Entscheidungen</a></li><li><a href="#offene-fragen">Offene Fragen</a></li></ul></details>
+<h2 id="die-stilregel-in-einem-satz">Die Stilregel in einem Satz</h2>
+<p><strong>Realistisch gebaut, malerisch beleuchtet.</strong> Formen, Materialien und Maßstäbe sind glaubwürdig wie in der echten Welt. Die Stimmung entsteht durch Licht, Dunst und Wetter, nicht durch grelle Farben.</p>
+<h2 id="fuenf-grundsaetze">Fünf Grundsätze</h2>
+<ol>
+<li><strong>Die Farbe kommt aus dem Licht.</strong> Grundfarben der Materialien sind eher gedeckt (Holz, Stein, Eisen, Leinen). Warmes Feuer und kühles Himmelslicht malen darauf. Kein künstlich hochgedrehter Sättigungsregler.</li>
+<li><strong>Warm gegen kalt.</strong> In jedem Bild sollte es eine warme und eine kühle Zone geben: Laterne gegen blaue Nacht, Esse gegen graues Tageslicht, Abendsonne gegen Schatten.</li>
+<li><strong>Tiefe durch Dunst.</strong> Ferne Dinge werden heller und bläulicher (Luftperspektive). Morgens liegt Nebel in Tälern. Waldtiefe verschwimmt.</li>
+<li><strong>Gebrauchsspuren.</strong> Nichts ist neu. Ruß an den Wänden über der Esse, ausgetretene Stufen, Flicken auf Kleidung, Rost an alten Nägeln. Die Welt ist bewohnt.</li>
+<li><strong>Glut ist das einzige Leuchten.</strong> Magie erscheint als warmes, inneres Glimmen (Orange bis Gold). Kein Blau-Violett-Magiegeflimmer. Ausnahme: Frost und die Kalten (kaltes, weißes Blau).</li>
+</ol>
+<h2 id="farbpaletten-pro-region">Farbpaletten pro Region</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Region</th>
+<th>Hauptfarben</th>
+<th>Lichtstimmung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Esseltal</td>
+<td>Wiesengrün, Schieferblau, Fachwerkbraun, Strohgelb</td>
+<td>Weiches Morgenlicht, goldene Abende</td>
+</tr>
+<tr>
+<td>Dämmerforst</td>
+<td>Moosgrün, Rindenbraun, Nebelgrau, Blattgold</td>
+<td>Lichtstrahlen durch Kronen, grüner Schatten</td>
+</tr>
+<tr>
+<td>Tiefe Zeche</td>
+<td>Felsgrau, Ruß, Kupferorange, Laternengelb</td>
+<td>Dunkel, Inseln aus warmem Licht</td>
+</tr>
+<tr>
+<td>Kronamboss</td>
+<td>Sandstein, Rußschwarz, Kronrot, Bronze</td>
+<td>Rauch-Dunst, Gegenlicht</td>
+</tr>
+<tr>
+<td>Graukamm</td>
+<td>Granitgrau, Schneeweiß, Himmelblau</td>
+<td>Klar, hart, weit</td>
+</tr>
+<tr>
+<td>Salzmarschen</td>
+<td>Silbergrau, Schilfbraun, Salzweiß</td>
+<td>Diffus, Nebel, kaum Schatten</td>
+</tr>
+<tr>
+<td>Aschenküste</td>
+<td>Basaltschwarz, Lavarot, Schwefelgelb</td>
+<td>Rotes Glühen von unten, Dampf</td>
+</tr>
+<tr>
+<td>Frostgrenze</td>
+<td>Eisblau, Weiß, Stahlgrau</td>
+<td>Blau, kalt, lange Schatten</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="licht-ueber-den-tag">Licht über den Tag</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Zeit</th>
+<th>Sonne</th>
+<th>Himmel und Umgebung</th>
+<th>Stimmung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Morgendämmerung</strong> (5–6 Uhr)</td>
+<td>Unter dem Horizont</td>
+<td>Blau-violett, Nebel in Tälern</td>
+<td>Still, kühl</td>
+</tr>
+<tr>
+<td><strong>Morgen</strong> (6–9 Uhr)</td>
+<td>Tief, orange-golden</td>
+<td>Nebel löst sich, lange Schatten</td>
+<td>Erwachen, frisch</td>
+</tr>
+<tr>
+<td><strong>Mittag</strong> (11–14 Uhr)</td>
+<td>Hoch, warmweiß</td>
+<td>Klarer Himmel, kurze Schatten</td>
+<td>Arbeit</td>
+</tr>
+<tr>
+<td><strong>Abend</strong> (17–19 Uhr)</td>
+<td>Tief, goldene Stunde</td>
+<td>Warme Fronten, kühle Schatten</td>
+<td>Schönste Zeit</td>
+</tr>
+<tr>
+<td><strong>Dämmerung</strong> (19–20 Uhr)</td>
+<td>Untergang</td>
+<td>Rosa-lila Himmel, erste Fenster leuchten</td>
+<td>Heimkehr</td>
+</tr>
+<tr>
+<td><strong>Nacht</strong> (21–4 Uhr)</td>
+<td>–</td>
+<td><strong>Blauer Mondschimmer mit einem Hauch Grün</strong>, Sterne</td>
+<td>Laternen und Fenster als warme Punkte</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Nachtregel:</strong> Nachts muss man Wege, Figuren und Gelände <strong>erkennen</strong> können. Dunkel ja, schwarz nein. Der Mond liefert ein schwaches blau-grünes Licht. Warme Lichtquellen (Fenster, Laternen, Fackeln, Essen) werden die Orientierungspunkte.</p>
+<h2 id="innenraeume">Innenräume</h2>
+<ul>
+<li><strong>Kein Himmelslicht drinnen.</strong> Innen kommt das Licht aus nachvollziehbaren Quellen: Esse, Kamin, Fenster, Kerzen, Laternen.</li>
+<li><strong>Die Esse ist das Herz der Werkstatt.</strong> Wenn sie brennt, ist sie die stärkste Lichtquelle, warm orange, mit flackernden Schatten. Wenn sie kalt ist, ist die Werkstatt dunkel und kühl – das soll man spüren.</li>
+<li><strong>Fensterlicht</strong> fällt tagsüber als Strahl in Staub (auf hohen Einstellungen sichtbar).</li>
+<li><strong>Rauch</strong> sammelt sich unter dem Dach.</li>
+</ul>
+<h2 id="wetter">Wetter</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Wetter</th>
+<th>Himmel</th>
+<th>Boden</th>
+<th>Licht</th>
+<th>Klang</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Klar</td>
+<td>Blau, wenige Wolken</td>
+<td>Trocken</td>
+<td>Harte Schatten</td>
+<td>Vögel</td>
+</tr>
+<tr>
+<td>Bewölkt</td>
+<td>Grau, Wolkenzüge</td>
+<td>Trocken</td>
+<td>Weiche Schatten</td>
+<td>Wind</td>
+</tr>
+<tr>
+<td>Regen</td>
+<td>Dunkelgrau</td>
+<td><strong>Nass, glänzend, Pfützen füllen sich</strong></td>
+<td>Gedämpft</td>
+<td>Regen auf Dächern</td>
+</tr>
+<tr>
+<td>Gewitter</td>
+<td>Fast schwarz</td>
+<td>Sehr nass</td>
+<td>Blitze erhellen kurz</td>
+<td>Donner</td>
+</tr>
+<tr>
+<td>Nebel</td>
+<td>Weiß-grau</td>
+<td>Feucht</td>
+<td>Diffus, keine Schatten</td>
+<td>Gedämpft</td>
+</tr>
+<tr>
+<td>Schnee (später)</td>
+<td>Weiß</td>
+<td>Schneedecke wächst</td>
+<td>Hell, kalt</td>
+<td>Stille</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Nässe:</strong> Bei Regen werden Pflaster, Wege, Holz und Dächer dunkler und glänzender. Pfützen bilden sich in Mulden, füllen sich mit der Zeit und trocknen danach langsam ab. Laternen spiegeln sich im nassen Pflaster. (Technik: siehe Kapitel Technik.)</p>
+<h2 id="der-wald">Der Wald</h2>
+<p>Ein Wald soll <strong>dicht und tief</strong> wirken, wie man ihn kennt:
+- Mehrere Schichten: Bodendecker (Moos, Laub), Unterholz (Farn, Büsche), mittlere Bäume, hohe Kronen.
+- Unter dem Kronendach ist es <strong>dunkler und grüner</strong>, mit Lichtflecken.
+- In der Tiefe wird der Wald <strong>dunstig</strong> und verschwimmt.
+- Wind bewegt Kronen und Blätter sanft.
+- Totholz, umgestürzte Bäume, Pilze, Wurzeln über Steinen.</p>
+<h2 id="gebaeude-und-architektur">Gebäude und Architektur</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Stil</th>
+<th>Wo</th>
+<th>Merkmale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Fachwerk</strong></td>
+<td>Esseltal, Kronamboss</td>
+<td>Dunkle Balken, helle Lehm- oder Putzfelder, Schieferdach, kleine Fenster mit Butzenglas</td>
+</tr>
+<tr>
+<td><strong>Bruchstein</strong></td>
+<td>Graukamm, alte Gebäude</td>
+<td>Grobe Steine, dicke Mauern, Holzschindeln</td>
+</tr>
+<tr>
+<td><strong>Pfahlbau</strong></td>
+<td>Salzmarschen</td>
+<td>Holz auf Pfählen, Schilfdächer, Stege</td>
+</tr>
+<tr>
+<td><strong>Basalt</strong></td>
+<td>Aschenküste</td>
+<td>Schwarze Steinblöcke, Flachdächer, Tücher gegen Asche</td>
+</tr>
+<tr>
+<td><strong>Felshallen</strong></td>
+<td>Grubenvolk</td>
+<td>In den Fels gehauen, Säulen, Metallbeschläge</td>
+</tr>
+<tr>
+<td><strong>Lebendholz</strong></td>
+<td>Lysar</td>
+<td>Bäume, die in Form gewachsen sind, mit Stein kombiniert</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Werkstätten erkennt man von außen:</strong> Schornstein mit Rauch, offenes Tor, Hufeisen über der Tür, Schild mit Zeichen, Holzkohlesäcke, Wassertrog.</p>
+<h2 id="figuren">Figuren</h2>
+<ul>
+<li><strong>Proportionen realistisch.</strong> Keine übergroßen Schultern, keine riesigen Waffen.</li>
+<li><strong>Kleidung praktisch:</strong> Schürzen, Lederhandschuhe, hochgekrempelte Ärmel, Ruß im Gesicht nach der Arbeit (verschwindet langsam oder beim Waschen am Brunnen).</li>
+<li><strong>Rüstung nach echten Vorbildern</strong> (Kettenhemd, Gambeson, Plattenteile aus dem Hoch- und Spätmittelalter), mit kleinen Fantasy-Verzierungen.</li>
+<li><strong>Völker klar unterscheidbar</strong> an Silhouette (Grubenvolk breit, Lysar schlank, Aschgeborene mit glimmenden Linien).</li>
+</ul>
+<h2 id="schmiede-effekte">Schmiede-Effekte</h2>
+<ul>
+<li><strong>Funken:</strong> Kleine, helle, kurz lebende Partikel, die abprallen. Mehr bei heißerem Metall und stärkerem Schlag.</li>
+<li><strong>Zunder:</strong> Bei jedem Schlag fallen dunkle Schuppen ab (echte Beobachtung: Oxidschicht).</li>
+<li><strong>Dampf beim Abschrecken:</strong> Dichter weißer Dampf, Blasen im Wasser.</li>
+<li><strong>Glühen:</strong> Das Metall leuchtet in der echten Glühfarbe und kühlt sichtbar von den Rändern her ab.</li>
+<li><strong>Anlauffarben:</strong> Wandern als Farbband über die blanke Klinge.</li>
+</ul>
+<h2 id="benutzeroberflaeche-im-stil">Benutzeroberfläche im Stil</h2>
+<p>Siehe Kapitel Oberfläche. Kurz: dunkles Blau, Gold, Pergament für Bücher, Eisen für Rahmen. Schrift mit Charakter für Überschriften, gut lesbare Schrift für Text.</p>
+<h2 id="referenzbeschreibungen-statt-fremder-bilder">Referenzbeschreibungen (statt fremder Bilder)</h2>
+<p>Der Entwickler hat Bilder als Stilvorbilder gezeigt. Sie werden hier <strong>nur beschrieben</strong>, weil ihre Rechte nicht geklärt sind:
+1. <strong>Regendorf bei Nacht:</strong> Nasses Kopfsteinpflaster spiegelt Laternen, Fachwerkhäuser mit warm leuchtenden Fenstern, Nebel und dunkle Tannen dahinter, Krähen auf Dächern.
+2. <strong>Burg im Gebirge:</strong> Weiße Steinburg auf einem Felsen, Wolkenband im Tal, Schneegipfel, Sonnenlicht von der Seite.
+3. <strong>Nebelwald mit Fackeln:</strong> Alte, moosbedeckte Bäume, Steinruinen, Fackeln entlang eines Pfades, dichter Dunst.
+4. <strong>Ruine im Sonnenwald:</strong> Gotische Bögen, überwachsen, Lichtstrahlen durch hohe Bäume, Wasser mit Seerosen.
+5. <strong>Dorf im Abendlicht:</strong> Fachwerk, Fackeln an Mauern, rosa Himmel, Berge im Dunst, ein Pavillon mit Feuerschalen.
+6. <strong>Tal unter Wolken:</strong> Fluss, Ruinen, Nebel an Felsen, dramatische Wolken, Licht auf der Ebene.
+7. <strong>Herbstwald mit Lichtstrahlen:</strong> Ritter mit Umhang, moosige Steine, warmes Gegenlicht, orange Blätter.
+8. <strong>Nachtwald blau-grün:</strong> Hohe, alte Bäume, Glühwürmchen, blau-grüner Mondschimmer, Figur auf einem Weg.
+9. <strong>Dichter Wald mit Bach:</strong> Sehr dichtes Grün, Sonnenflecken, Bach mit Steinen, Lichtstrahl durch eine Lücke.</p>
+<p>Diese Beschreibungen sind der <strong>Maßstab für Licht und Stimmung</strong>. Eigene Bilder aus dem Spiel ersetzen sie auf der Website, sobald es welche gibt.</p>
+<h2 id="entscheidungen">Entscheidungen</h2>
+<ul>
+<li>Realistisch gebaut, malerisch beleuchtet.</li>
+<li>Nacht blau-grün mit warmen Lichtinseln.</li>
+<li>Glut als einziges magisches Leuchten (außer Frost).</li>
+</ul>
+<h2 id="offene-fragen">Offene Fragen</h2>
+<ol>
+<li>Soll Ruß im Gesicht nach der Arbeit wirklich sichtbar sein (und am Brunnen abwaschbar)?</li>
+</ol><nav class="blaettern"><a href="gegenstaende.html">← Gegenstände und Materialien</a><a href="klang.html">Klang und Musik →</a></nav>
+</main>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gegenstände und Materialien – Siphunix Design-Dokument</title>
+<meta name="description" content="Alle Gegenstandsarten, Werte, Seltenheit, Rohstofflisten und die vollständige Demo-Liste.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a class="aktiv" aria-current="page" href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="gegenstaende-und-materialien">Gegenstände und Materialien</h1><p class="kapitel-meta">Spielsysteme · Kapitel 16</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#aufbau-eines-gegenstands">Aufbau eines Gegenstands</a></li><li><a href="#seltenheit-vs-qualitaet">Seltenheit vs. Qualität</a></li><li><a href="#rohstoffe">Rohstoffe</a></li><li><a href="#zwischenprodukte">Zwischenprodukte</a></li><li><a href="#gegenstandsarten">Gegenstandsarten</a></li><li><a href="#gewicht-und-tragen">Gewicht und Tragen</a></li><li><a href="#die-demo-liste-vollstaendig">Die Demo-Liste (vollständig)</a></li><li><a href="#entscheidungen">Entscheidungen</a></li><li><a href="#offene-fragen">Offene Fragen</a></li></ul></details>
+<h2 id="aufbau-eines-gegenstands">Aufbau eines Gegenstands</h2>
+<p>Jeder Gegenstand auf dem Server ist <strong>einzigartig</strong> und speichert:</p>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Feld</th>
+<th>Beispiel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Eindeutige Nummer</td>
+<td>7F3A-22C1-… (gegen Duplizieren)</td>
+</tr>
+<tr>
+<td>Art</td>
+<td>Langschwert</td>
+</tr>
+<tr>
+<td>Material</td>
+<td>Bergeisenstahl</td>
+</tr>
+<tr>
+<td>Qualität</td>
+<td>Fein (4)</td>
+</tr>
+<tr>
+<td>Werte</td>
+<td>Schaden 34, Tempo 1,1, Reichweite 1,05 m, Gewicht 1,4 kg, Balance 0,48</td>
+</tr>
+<tr>
+<td>Haltbarkeit</td>
+<td>412 / 450 (Höchstwert sinkt mit Reparaturen)</td>
+</tr>
+<tr>
+<td>Hersteller</td>
+<td>Spielername + Schmiedezeichen (ab Meister)</td>
+</tr>
+<tr>
+<td>Herstelldatum</td>
+<td>Spieltag und echtes Datum</td>
+</tr>
+<tr>
+<td>Chronik</td>
+<td>Besitzer, besiegte Bossgegner, Reparaturen</td>
+</tr>
+<tr>
+<td>Name</td>
+<td>Nur legendäre Stücke (vom Hersteller vergeben)</td>
+</tr>
+<tr>
+<td>Seeleneigenschaft</td>
+<td>Nur beseelte Stücke</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="seltenheit-vs-qualitaet">Seltenheit vs. Qualität</h2>
+<p>Siphunix trennt zwei Dinge, die andere Spiele mischen:
+- <strong>Qualität</strong> (Grob bis Legendär): Wie gut ist das Stück gemacht? Entsteht durch Können.
+- <strong>Material-Seltenheit</strong> (Häufig, Ungewöhnlich, Selten, Kostbar): Wie schwer war das Material zu bekommen?</p>
+<p>Ein grob geschmiedetes Silberschwert ist selten, aber schlecht. Ein meisterhaftes Eisenschwert ist häufig, aber hervorragend. <strong>Beides zeigt die Oberfläche getrennt an.</strong></p>
+<h2 id="rohstoffe">Rohstoffe</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Rohstoff</th>
+<th>Herkunft</th>
+<th>Seltenheit</th>
+<th>Verwendung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Raseneisenerz</td>
+<td>Esseltal, Sumpfwiesen</td>
+<td>Häufig</td>
+<td>Einfaches Eisen</td>
+</tr>
+<tr>
+<td>Bergeisenerz</td>
+<td>Zeche (ab Ebene 4), Graukamm</td>
+<td>Ungewöhnlich</td>
+<td>Gutes Eisen, Stahl</td>
+</tr>
+<tr>
+<td>Kupfererz</td>
+<td>Zeche Ebene 2</td>
+<td>Häufig</td>
+<td>Bronze, Beschläge</td>
+</tr>
+<tr>
+<td>Zinnerz</td>
+<td>Zeche Ebene 2–3</td>
+<td>Ungewöhnlich</td>
+<td>Bronze</td>
+</tr>
+<tr>
+<td>Silbererz</td>
+<td>Zeche Ebene 5, Graukamm</td>
+<td>Selten</td>
+<td>Schmuck, Fokusse</td>
+</tr>
+<tr>
+<td>Erzseele</td>
+<td>Tiefe Adern, Bosse</td>
+<td>Kostbar</td>
+<td>Beseelte Waffen</td>
+</tr>
+<tr>
+<td>Holz (Buche, Eiche, Fichte, Birke)</td>
+<td>Wälder</td>
+<td>Häufig</td>
+<td>Kohle, Griffe, Schäfte</td>
+</tr>
+<tr>
+<td>Holzkohle</td>
+<td>Köhlerei</td>
+<td>Häufig</td>
+<td>Brennstoff, Aufkohlen</td>
+</tr>
+<tr>
+<td>Lehm</td>
+<td>Bachufer</td>
+<td>Häufig</td>
+<td>Essen, Rennöfen, Gussformen</td>
+</tr>
+<tr>
+<td>Flusssand</td>
+<td>Bach</td>
+<td>Häufig</td>
+<td>Flussmittel beim Feuerschweißen</td>
+</tr>
+<tr>
+<td>Leder (Rind, Hirsch, Wolf)</td>
+<td>Jagd, Händler</td>
+<td>Häufig</td>
+<td>Wicklung, Scheiden, Rüstung</td>
+</tr>
+<tr>
+<td>Moosharz</td>
+<td>Dämmerforst</td>
+<td>Ungewöhnlich</td>
+<td>Schleifpaste, Klingenöl</td>
+</tr>
+<tr>
+<td>Salz</td>
+<td>Salzmarschen</td>
+<td>Ungewöhnlich</td>
+<td>Härtebäder</td>
+</tr>
+<tr>
+<td>Obsidian</td>
+<td>Aschenküste</td>
+<td>Selten</td>
+<td>Schleifsteine, Zierde</td>
+</tr>
+<tr>
+<td>Feuererz</td>
+<td>Aschenküste</td>
+<td>Selten</td>
+<td>Hitzefeste Legierung</td>
+</tr>
+<tr>
+<td>Nordstahl-Erz</td>
+<td>Frostgrenze</td>
+<td>Selten</td>
+<td>Zäher Stahl</td>
+</tr>
+<tr>
+<td>Eiskristall</td>
+<td>Frostgrenze</td>
+<td>Selten</td>
+<td>Härtebad</td>
+</tr>
+<tr>
+<td>Sternenerz</td>
+<td>Unterglut</td>
+<td>Kostbar</td>
+<td>Legendäres</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="zwischenprodukte">Zwischenprodukte</h2>
+<p>Luppe, Eisenbarren, Stahlbarren, Bronzebarren, Silberbarren, Damastpaket, Kettenringe, Nieten, Draht, Griffschalen, Lederriemen, Schmiedekohle (fein), Klingenöl.</p>
+<h2 id="gegenstandsarten">Gegenstandsarten</h2>
+<h3 id="werkzeuge">Werkzeuge</h3>
+<p>Hammer (leicht, mittel, schwer), Vorschlaghammer, Zange (flach, rund, Wolfsmaul), Meißel, Durchschlag, Feile, Spitzhacke, Axt, Säge, Sichel, Messer, Schere, Punze (Schmiedezeichen).</p>
+<p><strong>Werkzeugqualität wirkt beim Arbeiten:</strong> Ein guter Hammer verzeiht kleine Fehler, eine gute Spitzhacke gibt mehr Erz, eine gute Zange hält das Werkstück ruhiger (weniger Zittern beim Zielen).</p>
+<h3 id="waffen">Waffen</h3>
+<p>Siehe Kapitel Kampf. Jede Waffe hat Schaden, Schadensart, Tempo, Reichweite, Gewicht, Balance, Haltbarkeit.</p>
+<h3 id="ruestung">Rüstung</h3>
+<p>Kopf, Körper, Arme, Hände, Beine, Füße, Umhang. Jedes Teil hat Schutz je Schadensart, Gewicht, Wärme, Lautstärke, Haltbarkeit.</p>
+<h3 id="verbrauchsgueter">Verbrauchsgüter</h3>
+<p>Speisen (Eintopf, Brot, Braten – unterschiedliche Sättigung und Wärme), Getränke (Bier, Tee), Verbände, Heiltränke, Klingenöl, Fackeln, Laternenöl.</p>
+<h3 id="einrichtung-werkstatt">Einrichtung (Werkstatt)</h3>
+<p>Regale, Werkzeugwand, Tisch, Stuhl, Bett, Truhe, Kamin, Teppich, Lampen und Laternen, Trophäenhalter, Waffenständer, Schild über der Tür, Pflanzen.</p>
+<h3 id="kosmetik">Kosmetik</h3>
+<p>Kleidung ohne Werte (Farben, Schnitte), Schürzen, Mützen, Haarstile beim Friseur im Dorf. <strong>Siehe Geschäftsmodell: Kosmetik ist das Einzige, was man später gegen Geld kaufen könnte.</strong></p>
+<h2 id="gewicht-und-tragen">Gewicht und Tragen</h2>
+<ul>
+<li>Rucksack: begrenztes <strong>Gewicht</strong> (z. B. 30 kg), nicht nur Plätze.</li>
+<li>Mehr Kraft = mehr Tragelast.</li>
+<li>Schweres Material (Erz in Mengen) braucht Karren.</li>
+<li>Überladen = langsam, keine Schnellreise.</li>
+</ul>
+<h2 id="die-demo-liste-vollstaendig">Die Demo-Liste (vollständig)</h2>
+<p><strong>Rohstoffe:</strong> Raseneisenerz, Kupfererz, Zinnerz, Holzkohle, Buchenholz, Lehm, Flusssand, Rindsleder, Wolfsfell, Rostschuppen, Altmetall, Erzseele (1, Story).</p>
+<p><strong>Zwischenprodukte:</strong> Luppe, Eisenbarren, Stahlbarren, Bronzebarren, Kettenringe, Nieten, Griffschalen, Lederriemen.</p>
+<p><strong>Rezepte (12):</strong> Nagel, Hufeisen, Messer, Spitzhacke, Axt, Kurzschwert, Langschwert, Streithammer, Kettenringe (→ Kettenhemd), Laterne, Scharnier, Schloss.</p>
+<p><strong>Rüstung:</strong> Gambeson (vom Händler), Lederwams (vom Händler), Kettenhemd (selbst gemacht).</p>
+<p><strong>Verbrauch:</strong> Eintopf, Brot, Bier, Verband, Klingenöl, Fackel.</p>
+<p><strong>Einrichtung:</strong> 10 Teile (Regal, Werkzeugwand, Tisch, Stuhl, Bett, Truhe, Laterne, Waffenständer, Teppich, Werkstattschild).</p>
+<h2 id="entscheidungen">Entscheidungen</h2>
+<ul>
+<li>Jeder Gegenstand ist einzigartig mit Hersteller und Chronik.</li>
+<li>Qualität (Können) und Seltenheit (Material) sind getrennte Achsen.</li>
+<li>Tragen nach Gewicht.</li>
+</ul>
+<h2 id="offene-fragen">Offene Fragen</h2>
+<ol>
+<li>Ist ein Rucksack von 30 kg richtig für die Demo?</li>
+</ol><nav class="blaettern"><a href="bestiarium.html">← Bestiarium</a><a href="kunst-licht.html">Kunst, Licht und Atmosphäre →</a></nav>
+</main>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

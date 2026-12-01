@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bestiarium – Siphunix Design-Dokument</title>
+<meta name="description" content="Tiere, Rostwesen, Geister, Kalte und Bosse – Aussehen, Verhalten, Schwächen und Beute.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a class="aktiv" aria-current="page" href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="bestiarium">Bestiarium</h1><p class="kapitel-meta">Spielsysteme · Kapitel 15</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#grundregel">Grundregel</a></li><li><a href="#tiere">Tiere</a></li><li><a href="#rostwesen-rostfaeule">Rostwesen (Rostfäule)</a></li><li><a href="#geister-und-glutwesen">Geister und Glutwesen</a></li><li><a href="#menschen-und-gesetzlose">Menschen und Gesetzlose</a></li><li><a href="#frostwesen-nach-der-demo">Frostwesen (nach der Demo)</a></li><li><a href="#gegnerwerte-demo-entwurf">Gegnerwerte (Demo, Entwurf)</a></li><li><a href="#entscheidungen">Entscheidungen</a></li><li><a href="#offene-fragen">Offene Fragen</a></li></ul></details>
+<p>Jeder Gegner hat: <strong>Aussehen</strong>, <strong>Verhalten</strong>, <strong>Schwäche</strong>, <strong>Beute</strong> und <strong>wofür die Beute im Handwerk gut ist</strong>. Gegner mit ✦ kommen in der Demo vor.</p>
+<h2 id="grundregel">Grundregel</h2>
+<p>Gegner gibt es nicht als Füllmaterial. Jeder Gegnertyp hat einen <strong>Platz in der Welt</strong> (warum ist er hier?) und eine <strong>Verbindung zum Handwerk</strong> (was macht man aus seiner Beute?).</p>
+<h2 id="tiere">Tiere</h2>
+<h3 id="grauwolf">✦ Grauwolf</h3>
+<ul>
+<li><strong>Aussehen:</strong> Großer grauer Wolf mit zerzaustem Winterfell.</li>
+<li><strong>Verhalten:</strong> Jagt in Rudeln von 3–5. Umkreist, greift von hinten an. Flieht, wenn das Leittier fällt. Nachts aktiver.</li>
+<li><strong>Schwäche:</strong> Feuer (Fackel schreckt ab), Speer.</li>
+<li><strong>Beute:</strong> Wolfsfell (Leder, Wärme), Wolfszähne (Schmuck, Glücksbringer).</li>
+<li><strong>Ort:</strong> Waldrand, Dämmerforst.</li>
+</ul>
+<h3 id="wildschwein">Wildschwein</h3>
+<ul>
+<li><strong>Verhalten:</strong> Einzelgänger, stürmt geradeaus. Ausweichen und von der Seite schlagen.</li>
+<li><strong>Beute:</strong> Fleisch (Gasthaus), Borsten (Schleifbürsten), Hauer.</li>
+</ul>
+<h3 id="hirsch">Hirsch</h3>
+<ul>
+<li>Friedlich, flieht. Jagdbeute für Leder und Geweih (Griffe).</li>
+</ul>
+<h3 id="bergtroll-nach-der-demo">Bergtroll (nach der Demo)</h3>
+<ul>
+<li><strong>Aussehen:</strong> Drei Meter, Haut wie Granit, Moos auf dem Rücken.</li>
+<li><strong>Verhalten:</strong> Langsam, wirft Felsen, sehr starke Schläge.</li>
+<li><strong>Schwäche:</strong> Streithammer (Wucht bricht die Steinhaut), Sonnenlicht macht ihn träge.</li>
+<li><strong>Beute:</strong> Trollknochen (sehr harte Griffe), Steinherz (Zutat für Amboss-Ausbau).</li>
+</ul>
+<h2 id="rostwesen-rostfaeule">Rostwesen (Rostfäule)</h2>
+<p>Die Rostfäule entsteht an Orten, an denen Metall verlassen und vergessen wurde. Sie frisst Metall und formt daraus Wesen. <strong>Rostwesen sind die wichtigsten Gegner der Demo.</strong></p>
+<h3 id="rostratte">✦ Rostratte</h3>
+<ul>
+<li><strong>Aussehen:</strong> Ratte mit einem Panzer aus rostigen Metallschuppen, glühend orange Augen.</li>
+<li><strong>Verhalten:</strong> Kommt in Schwärmen aus Wänden. Schwach einzeln, gefährlich in Gruppen. Beißt Ausrüstung (Haltbarkeit sinkt).</li>
+<li><strong>Schwäche:</strong> Wucht (Hammer), Licht (meidet helle Laternen).</li>
+<li><strong>Beute:</strong> Rostschuppen (schmilzt man ein für etwas Eisen), Rostkern (selten, für Ätzsäure).</li>
+<li><strong>Ort:</strong> Keller, Zeche.</li>
+</ul>
+<h3 id="rostkriecher">✦ Rostkriecher</h3>
+<ul>
+<li><strong>Aussehen:</strong> Hundegroßes, krabbenartiges Wesen aus alten Werkzeugen, Nägeln und Ketten.</li>
+<li><strong>Verhalten:</strong> Langsam, harte Schale vorne. Spritzt Rostsud, der Ausrüstung schnell verschleißt.</li>
+<li><strong>Schwäche:</strong> Angriffe von hinten oder von oben, Wucht.</li>
+<li><strong>Beute:</strong> Altmetall (einschmelzbar), Kettenglieder, manchmal ein <strong>altes Werkzeug mit Schmiedezeichen</strong> (Lore-Gegenstand: wer hat es gemacht?).</li>
+<li><strong>Ort:</strong> Zeche, verlassene Werkstätten.</li>
+</ul>
+<h3 id="rostritter-nach-der-demo">Rostritter (nach der Demo)</h3>
+<ul>
+<li><strong>Aussehen:</strong> Eine leere, vom Rost zusammengehaltene Rüstung, die noch kämpft.</li>
+<li><strong>Verhalten:</strong> Kämpft wie ein Ritter, mit Schild und Schwert. Pariert.</li>
+<li><strong>Schwäche:</strong> Wucht gegen die Gelenke. Silber.</li>
+<li><strong>Beute:</strong> Alte Rüstungsteile (Vorlage für alte Rezepte), Rostkern.</li>
+</ul>
+<h3 id="die-rostmutter-boss-der-demo">✦ Die Rostmutter (Boss der Demo)</h3>
+<ul>
+<li><strong>Aussehen:</strong> Ein riesiges, käferartiges Wesen, so groß wie ein Fuhrwerk, aus Loren, Schienen, Spitzhacken und verrosteten Stützbalken der alten Zeche. In ihrem Rücken glimmt ein orangefarbenes Licht (die Erzseele, die sie angezogen hat).</li>
+<li><strong>Ort:</strong> Die überflutete Halle der Wasserkammern.</li>
+<li><strong>Kampfphasen:</strong></li>
+<li><strong>Panzer:</strong> Sie ist vorn gepanzert, ruft Rostratten. Ziel: ihre Beine treffen (Wucht), bis sie einknickt.</li>
+<li><strong>Rostflut:</strong> Sie überflutet die Halle mit Rostsud. Man muss auf erhöhte Loren springen. Pumpen, die der Spieler vorher repariert hat, senken den Sud (Handwerk hilft im Kampf!).</li>
+<li><strong>Kern frei:</strong> Ihr Rücken öffnet sich, die Erzseele leuchtet. Schwere Schläge auf den Kern.</li>
+<li><strong>Schwäche:</strong> Streithammer (doppelter Schaden am Panzer), Licht.</li>
+<li><strong>Beute:</strong> Erzseele (Story), Rostmutterpanzer (Material für eine besondere Rüstung), Titel <em>Rostbrecher</em>.</li>
+</ul>
+<h2 id="geister-und-glutwesen">Geister und Glutwesen</h2>
+<h3 id="irrlicht-daemmerforst">Irrlicht (Dämmerforst)</h3>
+<ul>
+<li>Schwebendes Licht, lockt Wanderer vom Weg in Sümpfe oder zu Banditen. Nicht direkt gefährlich. Kann mit einem Glutfokus eingefangen werden (Lichtquelle für die Werkstatt).</li>
+</ul>
+<h3 id="glutfunke-zeche-tiefe-ebenen">Glutfunke (Zeche, tiefe Ebenen)</h3>
+<ul>
+<li>Kleine Feuerwesen aus der Glutader. Explodieren bei Treffer. Beute: Glutasche (verbessert Holzkohle).</li>
+</ul>
+<h3 id="moorlicht-salzmarschen">Moorlicht (Salzmarschen)</h3>
+<ul>
+<li>Gefährlicher Verwandter des Irrlichts. Zieht Leben ab.</li>
+</ul>
+<h2 id="menschen-und-gesetzlose">Menschen und Gesetzlose</h2>
+<h3 id="holzdieb-bandit">✦ Holzdieb / Bandit</h3>
+<ul>
+<li><strong>Verhalten:</strong> Kämpfen in kleinen Gruppen, Bogenschütze hinten, Nahkämpfer vorn. Fliehen bei Unterlegenheit. Manche ergeben sich und können überredet werden.</li>
+<li><strong>Beute:</strong> Münzen, gestohlene Waren (kann man zurückgeben für Ansehen), einfache Waffen.</li>
+</ul>
+<h3 id="kalte-spaeher-nach-der-demo">Kalte Späher (nach der Demo)</h3>
+<ul>
+<li>Leicht gerüstet, schnell, löschen Essen und fliehen. Tragen Eiskristalle bei sich.</li>
+</ul>
+<h3 id="kalte-hueter-nach-der-demo">Kalte Hüter (nach der Demo)</h3>
+<ul>
+<li>Schwer gerüstet mit Nordstahl. Ihre Waffen sind kalt und verlangsamen.</li>
+</ul>
+<h2 id="frostwesen-nach-der-demo">Frostwesen (nach der Demo)</h2>
+<h3 id="frostgaenger">Frostgänger</h3>
+<ul>
+<li>Gestalten aus Eis und Schnee, die bei Schneesturm erscheinen. Schwäche: Feuer, Glutklinge.</li>
+</ul>
+<h3 id="das-wesen-unter-dem-eis-endgegner-akt-iii">Das Wesen unter dem Eis (Endgegner Akt III)</h3>
+<ul>
+<li>Aus der Glut geschmiedet und von ihr verschlungen. Seine Gestalt bleibt im Dokument bewusst offen, um später gestaltet zu werden. Arbeitsname: <strong>„Der Ungeschmiedete“</strong>.</li>
+</ul>
+<h2 id="gegnerwerte-demo-entwurf">Gegnerwerte (Demo, Entwurf)</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Gegner</th>
+<th>Leben</th>
+<th>Schaden</th>
+<th>Tempo</th>
+<th>Schwäche</th>
+<th>Beute (Hauptsache)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Grauwolf</td>
+<td>60</td>
+<td>8</td>
+<td>schnell</td>
+<td>Feuer, Stich</td>
+<td>Fell, Zähne</td>
+</tr>
+<tr>
+<td>Rostratte</td>
+<td>20</td>
+<td>4 (+ Verschleiß)</td>
+<td>schnell</td>
+<td>Wucht, Licht</td>
+<td>Rostschuppen</td>
+</tr>
+<tr>
+<td>Rostkriecher</td>
+<td>120</td>
+<td>12 (+ starker Verschleiß)</td>
+<td>langsam</td>
+<td>Wucht, Rücken</td>
+<td>Altmetall</td>
+</tr>
+<tr>
+<td>Holzdieb</td>
+<td>80</td>
+<td>10</td>
+<td>mittel</td>
+<td>–</td>
+<td>Münzen, Waren</td>
+</tr>
+<tr>
+<td>Rostmutter</td>
+<td>1500</td>
+<td>25</td>
+<td>langsam</td>
+<td>Wucht, Licht</td>
+<td>Erzseele, Panzer</td>
+</tr>
+</tbody>
+</table></div>
+<p>Werte sind Ausgangspunkte für das Balancing in der Demo-Woche 2.</p>
+<h2 id="entscheidungen">Entscheidungen</h2>
+<ul>
+<li>Rostwesen sind die zentralen Gegner der Demo und tragen die Verbindung zum Handwerk (Verschleiß, Altmetall).</li>
+<li>Der Demo-Boss nutzt Dinge, die der Spieler vorher gebaut hat (Pumpen).</li>
+</ul>
+<h2 id="offene-fragen">Offene Fragen</h2>
+<ol>
+<li>Sollen Rostwesen auch in der Oberwelt auftauchen (z. B. nachts im Dorf), oder nur in der Zeche?</li>
+</ol><nav class="blaettern"><a href="erste-stunde.html">← Die erste Stunde</a><a href="gegenstaende.html">Gegenstände und Materialien →</a></nav>
+</main>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

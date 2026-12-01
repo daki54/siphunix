@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geschichte und Aufträge – Siphunix Design-Dokument</title>
+<meta name="description" content="Hauptgeschichte in drei Akten, das Demo-Kapitel Schritt für Schritt, Nebenaufträge und Weltereignisse.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a class="aktiv" aria-current="page" href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="geschichte-und-auftraege">Geschichte und Aufträge</h1><p class="kapitel-meta">Spielsysteme · Kapitel 13</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#grundsatz">Grundsatz</a></li><li><a href="#die-hauptgeschichte-im-ueberblick">Die Hauptgeschichte im Überblick</a></li><li><a href="#das-demo-kapitel-die-kalte-esse-schritt-fuer-schritt">Das Demo-Kapitel: „Die kalte Esse“ (Schritt für Schritt)</a></li><li><a href="#nebenauftraege-beispiele-demo">Nebenaufträge (Beispiele, Demo)</a></li><li><a href="#auftragsarten-allgemein">Auftragsarten (allgemein)</a></li><li><a href="#weltereignisse-dynamisch">Weltereignisse (dynamisch)</a></li><li><a href="#entscheidungen">Entscheidungen</a></li><li><a href="#offene-fragen">Offene Fragen</a></li></ul></details>
+<h2 id="grundsatz">Grundsatz</h2>
+<ul>
+<li>Die <strong>Hauptgeschichte</strong> erzählt vom Erkalten der Welt und der Frage, ob die Glut ein Segen oder ein Fluch ist.</li>
+<li><strong>Jeder große Schritt der Geschichte ist an Handwerk gebunden.</strong> Man rettet die Welt nicht mit dem Schwert allein, sondern indem man etwas baut.</li>
+<li>Aufträge sind <strong>kurz und klar</strong>. Ziele stehen im Tagebuch, mit Ort auf der Karte (abschaltbar für Spieler, die suchen wollen).</li>
+</ul>
+<h2 id="die-hauptgeschichte-im-ueberblick">Die Hauptgeschichte im Überblick</h2>
+<h3 id="prolog-die-kalte-esse-demo">Prolog: Die kalte Esse (Demo)</h3>
+<p>Ein junger Schmied kommt nach Esseldorf. Die Dorfesse ist kalt, der alte Meister Brann trinkt zu viel, und im Bergwerk breitet sich Rost aus. Der Spieler entzündet die Esse wieder, verdient sich Branns Respekt, und besiegt die Rostmutter in der Zeche. Am Ende findet er ein Stück Erz, das im Dunkeln leuchtet – eine Erzseele – und Brann wird blass, als er es sieht.</p>
+<h3 id="akt-i-funken-nach-der-demo">Akt I: Funken (nach der Demo)</h3>
+<p>Der Spieler wird Geselle und geht auf Wanderschaft. Er erfährt von den Großen Essen, sieht Kronamboss, gerät zwischen Krone und Zünfte, und erfährt, dass jemand die Essen im Land löscht. Spuren führen in den Dämmerforst. Höhepunkt: Die Dämmeresse wird von den Kalten angegriffen. Ende des Akts: Der Spieler trifft Isra Weißhand zum ersten Mal. Sie lässt ihn leben und sagt: „Frag deinen Meister, was an der Nordesse geschah.“</p>
+<h3 id="akt-ii-glut">Akt II: Glut</h3>
+<p>Brann erzählt die Wahrheit über die Nordesse. Der Spieler reist in den Graukamm und zu den Salzmarschen, um verlorene Schmiedebücher zu finden. Er wird Meister. Die Krone will die Erzseelen beschlagnahmen. Der Spieler muss sich entscheiden (siehe unten). Höhepunkt: Die Graukammesse wird wieder entzündet – oder fällt endgültig.</p>
+<h3 id="akt-iii-der-erste-schlag">Akt III: Der Erste Schlag</h3>
+<p>Reise zur Frostgrenze und zur Nordesse. Unter dem Eis schläft das Wesen, das einst aus der Glut geschmiedet wurde. Isra will es nutzen, um alle Essen zu löschen. Das Finale führt in die Unterglut und zur Frage, ob man die Verborgene Esse entzündet. Mehrere Enden, abhängig von Entscheidungen und vom <strong>Weltzustand des Servers</strong>.</p>
+<h3 id="entscheidungen-mit-folgen">Entscheidungen mit Folgen</h3>
+<ul>
+<li><strong>Erzseelen melden oder verstecken?</strong> (Krone gegen Zünfte)</li>
+<li><strong>Isra verschonen oder richten?</strong> (verändert Akt III)</li>
+<li><strong>Die Dämmeresse mit der Kraft des Waldes entzünden</strong> (Waldhüter zufrieden, schwächere Esse) <strong>oder mit Erzseelen</strong> (stärker, aber der Wald leidet).</li>
+</ul>
+<p>Persönliche Entscheidungen verändern die Geschichte des Spielers. <strong>Weltentscheidungen</strong> (wie die Dämmeresse entzündet wird) werden vom ganzen Server getroffen: Die Mehrheit der Beiträge entscheidet.</p>
+<h2 id="das-demo-kapitel-die-kalte-esse-schritt-fuer-schritt">Das Demo-Kapitel: „Die kalte Esse“ (Schritt für Schritt)</h2>
+<p>Dauer: <strong>60 bis 90 Minuten</strong> für das Hauptkapitel, dazu Nebenaufträge und freies Spielen.</p>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Auftrag</th>
+<th>Was der Spieler tut</th>
+<th>Lernt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Ankunft</strong></td>
+<td>Kommt mit einem Fuhrwerk an, steigt aus, geht ins Gasthaus. Hilde erzählt vom kalten Dorf.</td>
+<td>Laufen, Sprechen</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Der alte Meister</strong></td>
+<td>Findet Brann in der kalten Dorfesse. Er schickt ihn weg. „Kannst du überhaupt einen Nagel schmieden?“</td>
+<td>–</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Kohle und Lehm</strong></td>
+<td>Holt Holzkohle bei Torvik, sticht Lehm am Bach. Flickt die Esse.</td>
+<td>Sammeln, Tragen</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Das erste Feuer</strong></td>
+<td>Entzündet die Esse, bedient den Blasebalg. Feuer wächst.</td>
+<td>Esse, Blasebalg, Hitze</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Ein Nagel</strong></td>
+<td>Schmiedet einen Nagel unter Branns Augen. Brann brummt.</td>
+<td>Ausrecken, Schlag, Takt</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Hufeisen für Gerd</strong></td>
+<td>Erster bezahlter Auftrag vom Brett: 4 Hufeisen.</td>
+<td>Biegen, Lochen, Auftragsbrett</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Raseneisen</strong></td>
+<td>Sticht Raseneisenerz auf der Sumpfwiese. Baut mit Brann einen Rennofen.</td>
+<td>Bergbau (einfach), Verhüttung</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Die Luppe</strong></td>
+<td>Zieht die erste Luppe aus dem Ofen, schmiedet sie zu einem Barren.</td>
+<td>Ausschmieden</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Ein Messer</strong></td>
+<td>Schmiedet, härtet und lässt ein Messer an. Brann zeigt die Anlauffarben.</td>
+<td>Härten, Anlassen, Schleifen</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Wölfe am Waldrand</strong></td>
+<td>Ulrich bittet um Hilfe. Mit dem Messer und einer Spitzhacke gegen Wölfe. Erste Verletzung.</td>
+<td>Kampf (Grundlagen), Verbinden</td>
+</tr>
+<tr>
+<td>11</td>
+<td><strong>Eine richtige Waffe</strong></td>
+<td>Brann gibt das Rezept für das Kurzschwert. Erste Waffe mit Griff und Montage.</td>
+<td>Montage, Prüfen</td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>Rost in der Zeche</strong></td>
+<td>Mareth bittet um Hilfe: Rostratten in der Kupfersohle. Mit dem Kurzschwert hinein.</td>
+<td>Zeche, Bergbau, Kampf</td>
+</tr>
+<tr>
+<td>13</td>
+<td><strong>Kupfer und Zinn</strong></td>
+<td>Erz aus der Kupfersohle, Bronze für eine Laterne für Ulrich.</td>
+<td>Legierung</td>
+</tr>
+<tr>
+<td>14</td>
+<td><strong>Das Langschwert</strong></td>
+<td>Brann erzählt beim Schmieden zum ersten Mal von der Nordesse (nur ein Satz). Langschwert oder Streithammer schmieden.</td>
+<td>Größere Werkstücke</td>
+</tr>
+<tr>
+<td>15</td>
+<td><strong>Die Wasserkammern</strong></td>
+<td>Pumpen reparieren (Scharniere und Ketten schmieden), dann in die überfluteten Gänge.</td>
+<td>Werkstatt hilft der Welt</td>
+</tr>
+<tr>
+<td>16</td>
+<td><strong>Die Rostmutter</strong></td>
+<td>Bosskampf. Ein Streithammer ist hier stark (Hinweis von Mareth).</td>
+<td>Bosskampf</td>
+</tr>
+<tr>
+<td>17</td>
+<td><strong>Das Leuchten</strong></td>
+<td>Im Nest der Rostmutter liegt eine Erzseele. Zurück zu Brann. Er wird still und sagt: „Woher hast du das?“</td>
+<td>Ende des Prologs</td>
+</tr>
+<tr>
+<td>18</td>
+<td><strong>Ausblick</strong></td>
+<td>Brann gibt dem Spieler einen Brief an den Zunftmeister in Kronamboss. Blick vom Pass auf die Hauptstadt. <strong>„Fortsetzung folgt.“</strong></td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p>Danach bleibt das Dorf <strong>frei spielbar</strong>: Aufträge vom Brett, Werkstatt ausbauen, Qualität verbessern, alle 12 Rezepte meistern.</p>
+<h2 id="nebenauftraege-beispiele-demo">Nebenaufträge (Beispiele, Demo)</h2>
+<ul>
+<li><strong>„Die Glocke schweigt“</strong> (Liesel): Der Klöppel der Dorfglocke ist gebrochen. Neuen schmieden, auf den Turm bringen. Belohnung: Die Glocke läutet ab jetzt jeden Mittag.</li>
+<li><strong>„Hildes Pfanne“</strong> (Hilde): Eine große Pfanne für das Gasthaus. Belohnung: Bessere Mahlzeiten.</li>
+<li><strong>„Torviks Zange“</strong> (Torvik): Er braucht eine lange Zange für die Meiler. Belohnung: Bessere Holzkohle zum Vorzugspreis.</li>
+<li><strong>„Die Brücke knarrt“</strong> (Liesel): Eisenklammern für die Steinbrücke.</li>
+<li><strong>„Ein Geschenk für Brann“</strong> (geheim, Hilde): Hilde erzählt, dass Brann früher eine bestimmte Klinge liebte. Wer sie nachschmiedet und ihm schenkt, sieht Brann lächeln – und bekommt ein besonderes Rezept.</li>
+<li><strong>„Ruß und Glanz“</strong> (der Fremde, nachts im Gasthaus): Der Fremde mit der Rußmaske verkauft eine seltsame Erzprobe. Mehr passiert in der Demo nicht. Ein Rätsel für später.</li>
+<li><strong>„Die Holzdiebe“</strong> (Selwe, Waldrand): Spuren verfolgen, Diebe stellen oder überreden.</li>
+</ul>
+<h2 id="auftragsarten-allgemein">Auftragsarten (allgemein)</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Art</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Kundenauftrag</strong></td>
+<td>Etwas herstellen und liefern (Kern)</td>
+</tr>
+<tr>
+<td><strong>Sammelauftrag</strong></td>
+<td>Material besorgen (immer mit Grund, nie „bring 10 Felle“ ohne Geschichte)</td>
+</tr>
+<tr>
+<td><strong>Reparaturauftrag</strong></td>
+<td>Etwas in der Welt reparieren (Brücke, Pumpe, Tor) – verändert die Welt sichtbar</td>
+</tr>
+<tr>
+<td><strong>Jagdauftrag</strong></td>
+<td>Gefahr beseitigen</td>
+</tr>
+<tr>
+<td><strong>Lieferauftrag</strong></td>
+<td>Ware von A nach B (mit Karren, später)</td>
+</tr>
+<tr>
+<td><strong>Prüfungsauftrag</strong></td>
+<td>Gesellen- und Meisterstück</td>
+</tr>
+<tr>
+<td><strong>Rätselauftrag</strong></td>
+<td>Spuren lesen, alte Schmiedebücher entziffern</td>
+</tr>
+<tr>
+<td><strong>Weltauftrag</strong></td>
+<td>Gemeinschaftsprojekte</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Regel gegen Langeweile:</strong> Kein Auftrag ohne Grund in der Welt, kein Auftrag, der nur „töte 10“ ist. Jeder Auftrag soll am Ende etwas Sichtbares verändern oder eine Figur weiterentwickeln.</p>
+<h2 id="weltereignisse-dynamisch">Weltereignisse (dynamisch)</h2>
+<ul>
+<li><strong>Rostausbruch:</strong> Ein Ort wird von Rostwesen befallen. Metall in der Gegend verfällt schneller. Spieler bekämpfen die Quelle.</li>
+<li><strong>Kälteeinbruch:</strong> Ein Schneesturm zieht durch. Wärme sinkt, Essen müssen geschützt werden.</li>
+<li><strong>Händlerkarawane:</strong> Ein seltener Händler kommt mit fremden Waren. Muss eskortiert werden.</li>
+<li><strong>Sabotage der Kalten:</strong> Eine Esse wurde in der Nacht gelöscht. Spuren führen zu einem Versteck.</li>
+<li><strong>Glutader entdeckt:</strong> In der Zeche bricht eine neue Ader auf. Wer zuerst da ist, findet Erzseelen.</li>
+</ul>
+<h2 id="entscheidungen">Entscheidungen</h2>
+<ul>
+<li>Prolog als Demo-Kapitel mit 18 Schritten, 60–90 Minuten.</li>
+<li>Jede große Wendung der Geschichte ist an Handwerk gebunden.</li>
+<li>Weltentscheidungen trifft der Server gemeinsam.</li>
+</ul>
+<h2 id="offene-fragen">Offene Fragen</h2>
+<ol>
+<li>Soll der Spieler am Ende der Demo die Erzseele behalten (und in der Vollversion weiter nutzen)?</li>
+</ol><nav class="blaettern"><a href="gemeinschaft.html">← Gilden, Gemeinschaft und Werkstatt</a><a href="erste-stunde.html">Die erste Stunde →</a></nav>
+</main>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

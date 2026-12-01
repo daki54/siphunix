@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-labelledby="t">
+<title id="t">Lageplan Esseldorf (eigene Zeichnung)</title>
+<defs>
+  <pattern id="raster" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#2a3f5f" stroke-width="1"/></pattern>
+  <pattern id="baeume" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="8" fill="#2f4a37"/></pattern>
+</defs>
+<rect width="1000" height="700" fill="#13233d"/>
+<rect width="1000" height="700" fill="url(#raster)"/>
+<!-- Wald -->
+<path d="M0 0 H190 C170 120 210 260 170 360 C140 460 200 560 160 700 H0 Z" fill="url(#baeume)"/>
+<text x="40" y="340" font-family="Georgia, serif" font-size="18" fill="#a9c79a" transform="rotate(-90 40 340)">DÄMMERFORST</text>
+<!-- Hang zur Zeche -->
+<path d="M480 0 H760 L700 80 L540 80 Z" fill="#2a3446"/>
+<!-- Bach -->
+<path d="M630 0 C610 120 670 200 650 300 C630 400 600 480 620 560 C635 620 610 660 600 700" fill="none" stroke="#3c6188" stroke-width="18" stroke-linecap="round"/>
+<!-- Wege -->
+<g fill="none" stroke="#7a5a3a" stroke-width="10" stroke-linecap="round">
+  <path d="M1000 330 C880 330 760 320 640 330 C600 335 580 340 560 340"/>
+  <path d="M560 340 C500 340 440 350 380 360"/>
+  <path d="M440 350 C420 260 470 160 600 80"/>
+  <path d="M380 360 C320 380 260 360 210 380"/>
+  <path d="M520 420 C520 500 525 580 530 640"/>
+</g>
+<!-- Dorfplatz -->
+<ellipse cx="470" cy="380" rx="90" ry="60" fill="#3a3a44" stroke="#c9a45c" stroke-width="2"/>
+<g font-family="Georgia, serif" fill="#e9e4d8" font-size="14">
+  <!-- Werkstatt -->
+  <rect x="420" y="270" width="90" height="55" fill="#c9a45c"/><text x="465" y="302" text-anchor="middle" fill="#13233d" font-weight="700">1 Werkstatt</text>
+  <!-- Brunnen -->
+  <circle cx="470" cy="385" r="12" fill="#3c6188" stroke="#e9e4d8"/><text x="452" y="390" text-anchor="end" font-size="12">2 Brunnen</text>
+  <!-- Glocke -->
+  <rect x="505" y="372" width="12" height="12" fill="#8a6a52"/><text x="530" y="383" font-size="11">8</text>
+  <!-- Gasthaus -->
+  <rect x="410" y="445" width="120" height="60" fill="#8b4a2e"/><text x="470" y="480" text-anchor="middle">3 Gasthaus</text>
+  <!-- Markt -->
+  <rect x="690" y="345" width="70" height="45" fill="#5a6a48"/><text x="725" y="372" text-anchor="middle" font-size="12">4 Markt</text>
+  <!-- Branns Haus -->
+  <rect x="350" y="200" width="45" height="35" fill="#6b6f78"/><text x="372" y="190" text-anchor="middle" font-size="12">5 Brann</text>
+  <!-- Mühle -->
+  <rect x="665" y="140" width="55" height="40" fill="#7a5a3a"/><circle cx="652" cy="160" r="16" fill="none" stroke="#e9e4d8" stroke-width="3"/><text x="693" y="130" text-anchor="middle" font-size="12">6 Mühle</text>
+  <!-- Brücke -->
+  <rect x="620" y="320" width="54" height="20" fill="#9a9a9a" stroke="#e9e4d8"/><text x="647" y="312" text-anchor="middle" font-size="12">7 Brücke</text>
+  <!-- Wohnhäuser -->
+  <g fill="#4a5568">
+    <rect x="330" y="300" width="40" height="30"/><rect x="320" y="420" width="45" height="30"/><rect x="360" y="510" width="40" height="30"/><rect x="700" y="430" width="40" height="30"/><rect x="790" y="370" width="45" height="30"/><rect x="720" y="250" width="40" height="30"/><rect x="560" y="470" width="40" height="30"/><rect x="420" y="540" width="40" height="30"/><rect x="290" y="360" width="30" height="25"/><rect x="850" y="240" width="35" height="28"/>
+  </g>
+  <text x="860" y="470" font-size="12" fill="#a9b2c3" text-anchor="middle">Wohnhäuser (grau)</text>
+  <!-- Raseneisenfeld -->
+  <ellipse cx="280" cy="560" rx="80" ry="45" fill="#6b4a2e" opacity=".7"/><text x="280" y="565" text-anchor="middle" font-size="13">Raseneisenfeld</text>
+  <path d="M350 600 l14 -30 l14 30 z" fill="#8a6a52"/><text x="380" y="625" font-size="12">Rennofen</text>
+  <!-- Köhlerei -->
+  <circle cx="230" cy="380" r="14" fill="#2a2a2a"/><circle cx="250" cy="410" r="12" fill="#2a2a2a"/><text x="230" y="445" text-anchor="middle" font-size="12">Köhlerei</text>
+  <!-- Zeche -->
+  <path d="M560 40 l16 -22 l16 22 z" fill="#e9e4d8"/><text x="470" y="40" font-size="13" text-anchor="end">Zur Tiefen Zeche (2,5 min)</text>
+  <!-- Pass -->
+  <text x="990" y="315" text-anchor="end" font-size="13">→ Pass, Blick auf Kronamboss (3 min)</text>
+  <!-- Blickachse -->
+  <path d="M465 325 L470 445" stroke="#ffd27a" stroke-width="2" stroke-dasharray="4 5"/><text x="480" y="432" font-size="11" fill="#ffd27a">Blickachse</text>
+</g>
+<g font-family="Georgia, serif">
+  <text x="980" y="40" text-anchor="end" font-size="26" fill="#c9a45c">ESSELDORF</text>
+  <text x="980" y="62" text-anchor="end" font-size="13" fill="#a9b2c3">Lageplan · Entwurf · 1 Kästchen ≈ 20 m</text>
+</g>
+<g transform="translate(940 640)" fill="#c9a45c"><path d="M0 -26 L6 0 L0 26 L-6 0 Z"/><text y="-32" text-anchor="middle" font-family="Georgia, serif" font-size="13">N</text></g>
+</svg>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charakter und Fortschritt – Siphunix Design-Dokument</title>
+<meta name="description" content="Werte, Fertigkeiten statt Klassen, Zunftränge, Ausdauer, Tod und wie man stärker wird.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a class="aktiv" aria-current="page" href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="charakter-und-fortschritt">Charakter und Fortschritt</h1><p class="kapitel-meta">Spielsysteme · Kapitel 8</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#grundidee-fertigkeiten-statt-klassen">Grundidee: Fertigkeiten statt Klassen</a></li><li><a href="#die-drei-grundwerte">Die drei Grundwerte</a></li><li><a href="#fertigkeiten-skills">Fertigkeiten (Skills)</a></li><li><a href="#zunftraenge-lehrling-geselle-meister">Zunftränge: Lehrling, Geselle, Meister</a></li><li><a href="#lehrling-und-meister-zwischen-spielern">Lehrling und Meister zwischen Spielern</a></li><li><a href="#leben-ausdauer-hitze-und-hunger">Leben, Ausdauer, Hitze und Hunger</a></li><li><a href="#tod-und-wiederkehr">Tod und Wiederkehr</a></li><li><a href="#fortschritt-ohne-stufen-zahl">Fortschritt ohne Stufen-Zahl</a></li><li><a href="#titel">Titel</a></li><li><a href="#entscheidungen">Entscheidungen</a></li><li><a href="#offene-fragen">Offene Fragen</a></li></ul></details>
+<h2 id="grundidee-fertigkeiten-statt-klassen">Grundidee: Fertigkeiten statt Klassen</h2>
+<p>Siphunix hat <strong>keine festen Klassen</strong>. Jeder Charakter kann alles lernen, wird aber durch Übung in einigen Dingen besonders gut. Das passt zum Handwerk: Ein Schmied wird Schmied, weil er schmiedet, nicht weil er beim Erstellen „Schmied“ angeklickt hat.</p>
+<p>Damit nicht jeder alles meistert, gibt es eine <strong>Obergrenze an Fertigkeitspunkten</strong>. Man kann nicht in allem Meister sein. Gute Gemeinschaften entstehen, weil man einander braucht.</p>
+<h2 id="die-drei-grundwerte">Die drei Grundwerte</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Wert</th>
+<th>Wirkt auf</th>
+<th>Steigt durch</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Kraft</strong></td>
+<td>Schlagstärke (Hammer, Waffe), Tragelast, schwere Rüstung</td>
+<td>Schmieden mit schwerem Hammer, Bergbau, Nahkampf</td>
+</tr>
+<tr>
+<td><strong>Geschick</strong></td>
+<td>Treffgenauigkeit (Rhythmus, Feinarbeit), Ausweichen, Bögen</td>
+<td>Feinschmieden, Gravur, Fernkampf</td>
+</tr>
+<tr>
+<td><strong>Ausdauer</strong></td>
+<td>Länge der Arbeit ohne Pause, Leben, Kälteschutz</td>
+<td>Lange Arbeit, Reisen, Laufen</td>
+</tr>
+</tbody>
+</table></div>
+<p>Grundwerte steigen <strong>langsam durch Tun</strong>, nicht durch Punkte-Verteilen. Das ist leicht zu verstehen und belohnt Spielen statt Rechnen.</p>
+<h2 id="fertigkeiten-skills">Fertigkeiten (Skills)</h2>
+<p>Fertigkeiten haben Stufen von <strong>0 bis 100</strong>. Sie steigen durch Anwendung. Je höher die Stufe, desto langsamer der Anstieg.</p>
+<p><strong>Obergrenze:</strong> Insgesamt <strong>700 Punkte</strong> auf alle Fertigkeiten. Beispiel: Ein Charakter kann 7 Fertigkeiten auf 100 bringen, oder viele auf mittlere Stufen. Wer umlernen will, kann Fertigkeiten bewusst „vergessen“ lassen (sinkt langsam, wenn man es einstellt).</p>
+<h3 id="handwerk">Handwerk</h3>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Fertigkeit</th>
+<th>Was sie macht</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Schmieden</strong></td>
+<td>Waffen, Rüstungen, Werkzeuge aus Eisen und Stahl</td>
+</tr>
+<tr>
+<td><strong>Feinschmieden</strong></td>
+<td>Schmuck, Fokusse für Glutsprecher, Gravuren, Edelmetalle</td>
+</tr>
+<tr>
+<td><strong>Verhüttung</strong></td>
+<td>Aus Erz Metall gewinnen: Rennofen, später Hochofen, Legierungen</td>
+</tr>
+<tr>
+<td><strong>Bergbau</strong></td>
+<td>Erz und Stein abbauen, Adern finden, Stollen sichern</td>
+</tr>
+<tr>
+<td><strong>Köhlerei</strong></td>
+<td>Holzkohle brennen (Meiler), Brennstoffqualität</td>
+</tr>
+<tr>
+<td><strong>Holzarbeit</strong></td>
+<td>Griffe, Schäfte, Bögen, Werkbänke, Karren</td>
+</tr>
+<tr>
+<td><strong>Lederarbeit</strong></td>
+<td>Griffwicklungen, Scheiden, leichte Rüstung, Taschen</td>
+</tr>
+<tr>
+<td><strong>Schneiderei</strong></td>
+<td>Kleidung, Polsterung unter Rüstungen, Wärmeschutz</td>
+</tr>
+<tr>
+<td><strong>Kräuterkunde</strong></td>
+<td>Heiltränke, Härtemittel, Ölpflege für Klingen</td>
+</tr>
+<tr>
+<td><strong>Schleifen</strong></td>
+<td>Klingen schärfen und polieren, Pflege, Reparatur</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="abenteuer">Abenteuer</h3>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Fertigkeit</th>
+<th>Was sie macht</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Nahkampf</strong></td>
+<td>Schwerter, Äxte, Hämmer, Speere</td>
+</tr>
+<tr>
+<td><strong>Fernkampf</strong></td>
+<td>Bögen, Armbrüste, Wurfwaffen</td>
+</tr>
+<tr>
+<td><strong>Schildkunde</strong></td>
+<td>Blocken, Schildstoß</td>
+</tr>
+<tr>
+<td><strong>Glutsprache</strong></td>
+<td>Magie über einen Fokus (selten, braucht Ausbildung)</td>
+</tr>
+<tr>
+<td><strong>Überleben</strong></td>
+<td>Lagerfeuer, Kälte, Spurenlesen, Jagen</td>
+</tr>
+<tr>
+<td><strong>Reiten</strong></td>
+<td>Pferde, Karren lenken</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="gesellschaft">Gesellschaft</h3>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Fertigkeit</th>
+<th>Was sie macht</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Handel</strong></td>
+<td>Bessere Preise, mehr Marktstände, Verträge</td>
+</tr>
+<tr>
+<td><strong>Führung</strong></td>
+<td>Größere Gruppen, Gildenboni</td>
+</tr>
+<tr>
+<td><strong>Lehre</strong></td>
+<td>Anderen Spielern schneller Fertigkeiten beibringen (Lehrling-Meister-System)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="zunftraenge-lehrling-geselle-meister">Zunftränge: Lehrling, Geselle, Meister</h2>
+<p>Neben den Fertigkeitsstufen gibt es <strong>Zunftränge</strong> pro Handwerk. Sie sind nicht nur Zahlen, sondern <strong>Prüfungen</strong>:</p>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Rang</th>
+<th>Voraussetzung</th>
+<th>Was er freischaltet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Lehrling</strong></td>
+<td>Start</td>
+<td>Grundrezepte, Zunft-Lehrmeister</td>
+</tr>
+<tr>
+<td><strong>Geselle</strong></td>
+<td>Fertigkeit 30 + <strong>Gesellenstück</strong> (eine bestimmte Arbeit in Mindestqualität vor dem Zunftmeister)</td>
+<td>Wanderschaft (Aufträge in anderen Regionen), eigene Werkstatt</td>
+</tr>
+<tr>
+<td><strong>Meister</strong></td>
+<td>Fertigkeit 70 + <strong>Meisterstück</strong> (eine Arbeit, die drei andere Meister prüfen; im Spiel NPC-Meister, später auch Spielermeister)</td>
+<td>Eigenes Schmiedezeichen auf Waffen, Lehrlinge annehmen, Zunftstimme</td>
+</tr>
+<tr>
+<td><strong>Großmeister</strong></td>
+<td>Fertigkeit 100 + besondere Aufgabe (z. B. eine beseelte Waffe schaffen)</td>
+<td>Titel, Zugang zur Unterglut-Schmiede, Name auf der Meistertafel in Kronamboss</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Die Wanderschaft</strong> ist ein schöner historischer Brauch: Gesellen zogen früher von Ort zu Ort, um zu lernen. Im Spiel bekommen Gesellen Aufträge in fremden Regionen, die nur sie annehmen können. So zieht das Handwerk die Spieler in die Welt.</p>
+<h2 id="lehrling-und-meister-zwischen-spielern">Lehrling und Meister zwischen Spielern</h2>
+<p>Ein Spieler mit Meisterrang kann <strong>bis zu drei Spieler-Lehrlinge</strong> annehmen:
+- Lehrlinge lernen in der Nähe ihres Meisters <strong>25 % schneller</strong>.
+- Der Meister bekommt <strong>Lehr-Punkte</strong> für die Fortschritte seiner Lehrlinge (Lehre-Fertigkeit, Ansehen beim Hammerbund).
+- Lehrling und Meister teilen sich eine Werkstatt, wenn der Meister das erlaubt.</p>
+<p>Das ist ein <strong>Kernsystem für die Gemeinschaft</strong>: Erfahrene Spieler haben einen Grund, Neulingen zu helfen.</p>
+<h2 id="leben-ausdauer-hitze-und-hunger">Leben, Ausdauer, Hitze und Hunger</h2>
+<div class="tabelle"><table>
+<thead>
+<tr>
+<th>Anzeige</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Leben</strong></td>
+<td>Sinkt durch Schaden, Kälte, Verbrennung. Steigt durch Ruhe, Essen, Heilung.</td>
+</tr>
+<tr>
+<td><strong>Ausdauer</strong></td>
+<td>Wird bei Arbeit und Kampf verbraucht. Jeder Hammerschlag kostet etwas. Steigt in Ruhe. Leer = langsam und ungenau.</td>
+</tr>
+<tr>
+<td><strong>Wärme</strong></td>
+<td>Sinkt in Kälte, steigt am Feuer, mit Kleidung und warmem Essen. Zu niedrig = Ausdauer sinkt schneller.</td>
+</tr>
+<tr>
+<td><strong>Sättigung</strong></td>
+<td>Langsam sinkend. Gut gegessen = Ausdauer erholt sich schneller. Hungrig = Malus, aber nie Tod durch Hunger.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Wichtig:</strong> Hunger und Wärme sind <strong>sanfte Systeme</strong>. Sie geben Boni, wenn man sich kümmert, und kleine Nachteile, wenn nicht. Sie sollen Stimmung erzeugen (warmes Essen im Gasthaus nach einem Tag in der Mine), nicht nerven.</p>
+<h2 id="tod-und-wiederkehr">Tod und Wiederkehr</h2>
+<ul>
+<li>Wer stirbt, erwacht am <strong>letzten besuchten Herd</strong> (Gasthaus, eigene Werkstatt, Lager).</li>
+<li>Ausgerüstete Gegenstände verlieren <strong>Haltbarkeit</strong> (10 %).</li>
+<li>Der <strong>Rucksack-Inhalt</strong> bleibt in einem <strong>Grab</strong> am Todesort für 30 Minuten. Man kann zurückkehren und ihn holen. Freunde können ihn für einen bergen.</li>
+<li>In PvP-Gebieten (später) gelten andere Regeln, siehe Kapitel Kampf.</li>
+</ul>
+<p>So bleibt Tod spürbar, ohne dass man stundenlange Arbeit verliert.</p>
+<h2 id="fortschritt-ohne-stufen-zahl">Fortschritt ohne Stufen-Zahl</h2>
+<p>Es gibt <strong>keine Charakterstufe</strong> (kein „Level 50“). Stärke entsteht aus:
+1. Fertigkeitsstufen
+2. Ausrüstung (vor allem von Spielern gemacht)
+3. Zunftrang und Ansehen
+4. Wissen (Rezepte, Wege, Erzfundstellen)</p>
+<p><strong>Warum?</strong> Ohne Stufenzahl gibt es keine harte Trennung zwischen alten und neuen Spielern. Ein neuer Spieler mit guter Ausrüstung von einem Freund kann schon früh mithelfen. Die Gebietsstufen in der Weltkarte sind nur Empfehlungen.</p>
+<h2 id="titel">Titel</h2>
+<p>Titel werden durch Leistungen verdient und stehen unter dem Namen:
+- <em>der Funkenschläger</em> (1000 perfekte Hammerschläge)
+- <em>die Erzseelenfinderin</em> (erste Erzseele gefunden)
+- <em>Meister von Esseldorf</em> (Alte Dorfesse vollständig wiederhergestellt)
+- <em>Rostbrecher</em> (Rostmutter besiegt)
+- <em>der Unermüdliche</em> (24 Stunden Spielzeit an einer Esse)</p>
+<h2 id="entscheidungen">Entscheidungen</h2>
+<ul>
+<li>Keine Klassen, keine Charakterstufe. Fertigkeiten 0–100 mit Obergrenze 700.</li>
+<li>Zunftränge mit echten Prüfungsstücken.</li>
+<li>Lehrling-Meister-System zwischen Spielern.</li>
+<li>Tod: Rückkehr am Herd, Grab mit Rucksack für 30 Minuten.</li>
+</ul>
+<h2 id="offene-fragen">Offene Fragen</h2>
+<ol>
+<li>Ist die Obergrenze 700 richtig, oder lieber kleiner (500, dann mehr Spezialisierung)?</li>
+<li>Sollen Hunger und Wärme in der Demo schon aktiv sein?</li>
+</ol><nav class="blaettern"><a href="figuren.html">← Figuren der Welt</a><a href="handwerk.html">Handwerk und Schmieden →</a></nav>
+</main>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

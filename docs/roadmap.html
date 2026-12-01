@@ -3,47 +3,92 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Roadmap – Siphunix</title>
-<meta name="description" content="Roadmap von Siphunix: Demo, Mehrspieler, Beta und Veröffentlichung.">
+<title>Roadmap nach der Demo – Siphunix Design-Dokument</title>
+<meta name="description" content="Der Weg von der Demo zur Vollversion in sechs Phasen, mit Zielen, Inhalten und Prüfpunkten.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header class="top">
-  <a class="logo" href="index.html">SIPHUNIX</a>
-  <nav>
-    <a href="welt.html">Welt</a>
-    <a href="schmieden.html">Schmieden</a>
-    <a href="gilde.html">Gilde</a>
-    <a href="roadmap.html">Roadmap</a>
-    <a href="entwicklung.html">Tagebuch</a>
-    <a href="demo.html" class="btn small">Demo</a>
-  </nav>
-</header>
-
-<div class="page-head">
-  <p class="kicker">Wohin es geht</p>
-  <h1>Roadmap</h1>
-  <p>Die Demo kommt zuerst. Danach folgt der Weg zum MMORPG, Schritt für Schritt. Termine sind Ziele, keine Versprechen.</p>
-</div>
-
-<main class="wrap">
-  <table class="reveal">
-    <thead><tr><th>Phase</th><th>Ziel</th><th>Stand</th></tr></thead>
-    <tbody>
-      <tr><td>Demo (14 Tage)</td><td>Schmieden, Gilde, Dorf, Wald, Mine, Wetter. Mehrspieler als Prototyp.</td><td><span class="tag wip">In Arbeit</span></td></tr>
-      <tr><td>Monat 2</td><td>Hauptstadt, Berge, mehr Waffen, Gildenregeln</td><td><span class="tag todo">Geplant</span></td></tr>
-      <tr><td>Monat 3</td><td>Echter Mehrspieler-Server: Konten, Position, Chat, Gruppen. Zuerst für Freunde.</td><td><span class="tag todo">Geplant</span></td></tr>
-      <tr><td>Monat 4</td><td>Kampf mit Fähigkeiten, Handel zwischen Spielern</td><td><span class="tag todo">Geplant</span></td></tr>
-      <tr><td>Monat 5</td><td>Balance, Fehler, Leistung, Deutsch und Englisch</td><td><span class="tag todo">Geplant</span></td></tr>
-      <tr><td>Monat 6</td><td>Veröffentlichung auf einer Plattform</td><td><span class="tag todo">Geplant</span></td></tr>
-    </tbody>
-  </table>
-  <p class="small-note">Die Plattform (Steam oder itch.io) entscheide ich mit dem Entwickler. Die Gebühr für Steam fällt erst bei der Veröffentlichung an.</p>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<div class="layout">
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe">Technik</p><ul><li><a href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a class="aktiv" aria-current="page" href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<main class="doc">
+<h1 id="roadmap-nach-der-demo">Roadmap nach der Demo</h1><p class="kapitel-meta">Produktion · Kapitel 24</p><details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#phase-1-demo-wochen-1-2">Phase 1 – Demo (Wochen 1–2)</a></li><li><a href="#phase-2-demo-monat-1">Phase 2 – Demo+ (Monat 1)</a></li><li><a href="#phase-3-kleine-welt-monat-2-3">Phase 3 – Kleine Welt (Monat 2–3)</a></li><li><a href="#phase-4-early-access-monat-4-5">Phase 4 – Early Access (Monat 4–5)</a></li><li><a href="#phase-5-ausbau-monat-6-9">Phase 5 – Ausbau (Monat 6–9)</a></li><li><a href="#phase-6-vollversion-ab-monat-10">Phase 6 – Vollversion (ab Monat 10)</a></li><li><a href="#danach">Danach</a></li><li><a href="#pruefpunkte-an-denen-man-den-plan-aendert">Prüfpunkte, an denen man den Plan ändert</a></li><li><a href="#entscheidungen">Entscheidungen</a></li></ul></details>
+<p><strong>Wichtig:</strong> Termine sind <strong>Ziele</strong>, keine Versprechen. Jede Phase endet mit einer Prüfung durch den Entwickler und, ab Phase 2, durch Tester.</p>
+<h2 id="phase-1-demo-wochen-1-2">Phase 1 – Demo (Wochen 1–2)</h2>
+<p>Siehe Kapitel „Der 14-Tage-Plan“.</p>
+<h2 id="phase-2-demo-monat-1">Phase 2 – Demo+ (Monat 1)</h2>
+<p><strong>Ziel:</strong> Rückmeldungen aus der Demo einarbeiten und das Fundament für Mehrspieler legen.
+- Fehler aus Spielerrückmeldungen beheben
+- Feuerschweißen und Damast
+- Pferde (Hufeisen werden wichtig)
+- Englisch vollständig
+- Zweites Volk (falls in der Demo gekürzt)
+- Dämmerforst vollständig (Köhlerlichtung, Waldhüterposten, Hängende Steine)
+- <strong>Prüfung:</strong> Bewertungen und Rückmeldungen der Demo-Spieler auswerten</p>
+<h2 id="phase-3-kleine-welt-monat-2-3">Phase 3 – Kleine Welt (Monat 2–3)</h2>
+<p><strong>Ziel:</strong> Erster echter Mehrspieler auf einem eigenen Server (Stufe 2).
+- Dedicated Server, Spielstände auf dem Server
+- Spielermarkt (Stände), direkter Handel
+- Werkstatt-Besuche und Ladentheke
+- Gilden (Gründung, Ränge, Kasse, Lager)
+- Lehrling-Meister-System
+- Zuschläger (zwei Spieler an einem Amboss)
+- Kronamboss, erster Teil (Hammergasse, Großer Markt, Zunfthaus)
+- Akt I der Geschichte, Teil 1
+- <strong>Prüfung:</strong> Geschlossener Test mit 20–50 Spielern (Freunde, Discord)</p>
+<h2 id="phase-4-early-access-monat-4-5">Phase 4 – Early Access (Monat 4–5)</h2>
+<p><strong>Ziel:</strong> Verkauf im Early Access (Steam, nach Zustimmung zur Gebühr).
+- Graukamm mit Durnhalt
+- Zeche Ebenen 4–6
+- Gildenaufträge und Gildenhallen
+- Erstes Gemeinschaftsprojekt: Die Dämmeresse
+- Wärmekarte
+- Akt I vollständig
+- Weltereignisse (Rostausbruch, Kälteeinbruch)
+- Duelle und Turniere
+- Kosmetik-Laden (nur Kleidung, Einrichtung, Wappen)
+- <strong>Prüfung:</strong> Leistungstest mit vollem Server, Wirtschaftsmessung (Geldmenge, Preise)</p>
+<h2 id="phase-5-ausbau-monat-6-9">Phase 5 – Ausbau (Monat 6–9)</h2>
+<ul>
+<li>Salzmarschen, Aschenküste</li>
+<li>Akt II</li>
+<li>Glutsprache</li>
+<li>Erzseelen und beseelte Waffen vollständig</li>
+<li>Grenzland-PvP-Gebiete</li>
+<li>Gruppen-Gewölbe (Zeche Ebenen 7–8)</li>
+<li><strong>Prüfung:</strong> Rückmeldungen der Early-Access-Spieler</li>
+</ul>
+<h2 id="phase-6-vollversion-ab-monat-10">Phase 6 – Vollversion (ab Monat 10)</h2>
+<ul>
+<li>Frostgrenze, Unterglut</li>
+<li>Akt III mit mehreren Enden</li>
+<li>Großmeister-Rang</li>
+<li>Alle vier Völker vollständig</li>
+<li>Controller-Unterstützung</li>
+<li><strong>Veröffentlichung 1.0</strong></li>
+</ul>
+<h2 id="danach">Danach</h2>
+<ul>
+<li>Neue Regionen als Erweiterungen</li>
+<li>Jahreszeiten-Ereignisse</li>
+<li>Spielergemachte Inhalte (eigene Wappen, eigene Muster)</li>
+<li>Weitere Server bei Bedarf</li>
+</ul>
+<h2 id="pruefpunkte-an-denen-man-den-plan-aendert">Prüfpunkte, an denen man den Plan ändert</h2>
+<p>Nach jeder Phase wird ehrlich gefragt:
+1. <strong>Spielen Leute die Demo/das Spiel länger als eine Stunde?</strong> Wenn nein: Kern verbessern, nicht neue Inhalte bauen.
+2. <strong>Schmieden Spieler gern?</strong> Wenn nein: Das Schmieden überarbeiten, bevor irgendetwas anderes kommt.
+3. <strong>Gibt es genug Interesse für Mehrspieler?</strong> Wenn nein: Siphunix als Einzelspieler- oder Koop-Spiel weiterführen statt als MMO. <strong>Das ist keine Niederlage, sondern eine kluge Entscheidung.</strong>
+4. <strong>Reichen die Einnahmen für Server?</strong> Wenn nein: kleinere Server, weniger Spieler pro Welt, oder Koop statt MMO.</p>
+<h2 id="entscheidungen">Entscheidungen</h2>
+<ul>
+<li>Sechs Phasen, jede mit Prüfung.</li>
+<li>Der Weg zum MMO hängt von echten Zahlen ab, nicht von Hoffnung.</li>
+</ul><nav class="blaettern"><a href="demo-plan.html">← Der 14-Tage-Plan zur Demo</a><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken →</a></nav>
 </main>
-
-<footer class="foot">
-  <p>Siphunix · <a href="lizenzen.html">Credits und Lizenzen</a> · <a href="impressum.html">Impressum</a></p>
-</footer>
+</div>
+<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · Version 1 · 02.12.2026 · Entwurf zur Prüfung · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · <a href="impressum.html">Impressum</a></p></footer>
 <script src="js/main.js"></script>
 </body>
 </html>

@@ -1,0 +1,212 @@
+#!/usr/bin/env python3
+"""Baut die Website aus inhalt/*.md nach docs/*.html.
+
+Aufruf: python3 build.py
+Jede Markdown-Datei hat einen Kopf mit titel, kurz, gruppe.
+"""
+import html
+import pathlib
+import re
+
+import markdown
+
+ROOT = pathlib.Path(__file__).parent
+SRC = ROOT / "inhalt"
+OUT = ROOT / "docs"
+
+GRUPPEN = ["Grundlagen", "Welt und Geschichte", "Spielsysteme", "Gestaltung", "Technik", "Produktion"]
+STAND = "Version 1 · 02.12.2026 · Entwurf zur Prüfung"
+
+
+def lies(pfad):
+    text = pfad.read_text(encoding="utf-8")
+    kopf, rumpf = {}, text
+    m = re.match(r"^---\n(.*?)\n---\n", text, re.S)
+    if m:
+        for zeile in m.group(1).splitlines():
+            k, _, v = zeile.partition(":")
+            kopf[k.strip()] = v.strip()
+        rumpf = text[m.end():]
+    slug = re.sub(r"^\d+-", "", pfad.stem)
+    return {"slug": slug, "titel": kopf.get("titel", slug), "kurz": kopf.get("kurz", ""),
+            "gruppe": kopf.get("gruppe", "Grundlagen"), "md": rumpf, "nr": pfad.stem.split("-")[0]}
+
+
+def woerter(md):
+    return len(re.findall(r"\w+", re.sub(r"<[^>]+>", " ", md)))
+
+
+def seitenleiste(kapitel, aktiv):
+    teile = ['<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a>']
+    for g in GRUPPEN:
+        eintraege = [k for k in kapitel if k["gruppe"] == g]
+        if not eintraege:
+            continue
+        teile.append(f'<p class="sl-gruppe">{html.escape(g)}</p><ul>')
+        for k in eintraege:
+            cls = ' class="aktiv" aria-current="page"' if k["slug"] == aktiv else ""
+            teile.append(f'<li><a{cls} href="{k["slug"]}.html">{html.escape(k["titel"])}</a></li>')
+        teile.append("</ul>")
+    teile.append("</nav>")
+    return "".join(teile)
+
+
+def kopfzeile():
+    return ('<header class="top"><a class="logo" href="index.html">SIPHUNIX</a>'
+            '<nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a>'
+            '<a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a>'
+            '<a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav>'
+            '<button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle(\'menue-offen\')">☰</button>'
+            '</header>')
+
+
+def fuss():
+    return ('<footer class="foot"><p>Siphunix – Die Letzte Esse · Design-Dokument · ' + STAND +
+            ' · Alle Grafiken eigene Zeichnungen · <a href="glossar-quellen.html">Quellen</a> · '
+            '<a href="impressum.html">Impressum</a></p></footer>')
+
+
+def inhaltsverzeichnis(html_rumpf):
+    eintraege = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', html_rumpf)
+    if len(eintraege) < 3:
+        return ""
+    li = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in eintraege)
+    return f'<details class="toc" open><summary>Auf dieser Seite</summary><ul>{li}</ul></details>'
+
+
+def seite(titel, beschreibung, rumpf, kapitel, aktiv):
+    return f"""<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(titel)} – Siphunix Design-Dokument</title>
+<meta name="description" content="{html.escape(beschreibung)}">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+{kopfzeile()}
+<div class="layout">
+{seitenleiste(kapitel, aktiv)}
+<main class="doc">
+{rumpf}
+</main>
+</div>
+{fuss()}
+<script src="js/main.js"></script>
+</body>
+</html>
+"""
+
+
+def baue():
+    kapitel = [lies(p) for p in sorted(SRC.glob("[0-9]*.md"))]
+    extra = [lies(p) for p in sorted(SRC.glob("_*.md"))]
+    md = markdown.Markdown(extensions=["tables", "toc", "attr_list", "md_in_html", "fenced_code"],
+                           extension_configs={"toc": {"permalink": False, "slugify": slug_de}})
+    gesamt = 0
+    for i, k in enumerate(kapitel):
+        md.reset()
+        rumpf = md.convert(k["md"])
+        gesamt += woerter(k["md"])
+        rumpf = rumpf.replace("<table>", '<div class="tabelle"><table>').replace("</table>", "</table></div>")
+        toc = inhaltsverzeichnis(rumpf)
+        # Inhaltsverzeichnis nach der ersten Überschrift einsetzen
+        rumpf = re.sub(r"(</h1>)", r"\1" + f'<p class="kapitel-meta">{html.escape(k["gruppe"])} · Kapitel {int(k["nr"])}</p>' + toc.replace("\\", "\\\\"), rumpf, count=1)
+        vor = kapitel[i - 1] if i > 0 else None
+        nach = kapitel[i + 1] if i + 1 < len(kapitel) else None
+        blaettern = '<nav class="blaettern">'
+        blaettern += f'<a href="{vor["slug"]}.html">← {html.escape(vor["titel"])}</a>' if vor else "<span></span>"
+        blaettern += f'<a href="{nach["slug"]}.html">{html.escape(nach["titel"])} →</a>' if nach else "<span></span>"
+        blaettern += "</nav>"
+        (OUT / f'{k["slug"]}.html').write_text(seite(k["titel"], k["kurz"], rumpf + blaettern, kapitel, k["slug"]), encoding="utf-8")
+    for k in extra:
+        md.reset()
+        slug = k["slug"].lstrip("_")
+        (OUT / f"{slug}.html").write_text(seite(k["titel"], k["kurz"], md.convert(k["md"]), kapitel, slug), encoding="utf-8")
+    (OUT / "index.html").write_text(startseite(kapitel, gesamt), encoding="utf-8")
+    print(f"{len(kapitel)} Kapitel, {gesamt} Wörter")
+
+
+def slug_de(wert, trenner):
+    wert = wert.lower()
+    for a, b in (("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss")):
+        wert = wert.replace(a, b)
+    wert = re.sub(r"[^a-z0-9]+", trenner, wert).strip(trenner)
+    return wert
+
+
+def startseite(kapitel, gesamt):
+    karten = []
+    for g in GRUPPEN:
+        eintraege = [k for k in kapitel if k["gruppe"] == g]
+        if not eintraege:
+            continue
+        karten.append(f'<section class="gruppe reveal"><h2>{html.escape(g)}</h2><div class="karten">')
+        for k in eintraege:
+            karten.append(f'<a class="karte-link" href="{k["slug"]}.html"><span class="nr">{int(k["nr"]):02d}</span>'
+                          f'<h3>{html.escape(k["titel"])}</h3><p>{html.escape(k["kurz"])}</p></a>')
+        karten.append("</div></section>")
+    rumpf = f"""
+<section class="hero">
+  <img class="hero-bild" src="bilder/titel.svg" alt="">
+  <div class="hero-inner">
+    <p class="kicker">Mittelalterliches Fantasy-MMORPG · Unreal Engine 5</p>
+    <h1>Siphunix<span class="untertitel">Die Letzte Esse</span></h1>
+    <p class="lead">In einer Welt, deren inneres Feuer erlischt, sind die Schmiede die Helden.</p>
+    <div class="cta">
+      <a class="btn" href="uebersicht.html">Design-Dokument lesen</a>
+      <a class="btn ghost" href="demo-plan.html">14-Tage-Plan zur Demo</a>
+    </div>
+  </div>
+</section>
+<section class="band reveal">
+  <div class="zahlen">
+    <div><b>{len(kapitel)}</b><span>Kapitel</span></div>
+    <div><b>{gesamt // 1000} 000+</b><span>Wörter</span></div>
+    <div><b>8</b><span>Regionen</span></div>
+    <div><b>4</b><span>Völker</span></div>
+    <div><b>14</b><span>Tage bis zur Demo</span></div>
+  </div>
+</section>
+<section class="band saeulen reveal">
+  <h2>Die fünf Säulen</h2>
+  <div class="cols">
+    <article><h3>Handwerk</h3><p>Schmieden als echtes Geschicklichkeitsspiel: Glühfarben, Takt, Härten und Anlassen.</p></article>
+    <article><h3>Welt</h3><p>Die Haldmark erkaltet. Jede Esse, die wieder brennt, wärmt das Land für alle.</p></article>
+    <article><h3>Gemeinschaft</h3><p>Lehrlinge und Meister, Gilden, Zuschläger am selben Amboss.</p></article>
+    <article><h3>Abenteuer</h3><p>Erz aus der Tiefen Zeche, Rostwesen, die Kalten aus dem Norden.</p></article>
+    <article><h3>Ruf</h3><p>Jedes Meisterstück trägt dein Zeichen und erzählt seine Geschichte.</p></article>
+  </div>
+</section>
+<section class="band reveal">
+  <figure class="karte"><img src="bilder/karte-haldmark.svg" alt="Eigene Übersichtskarte der Haldmark"><figcaption>Die Haldmark – eigene Entwurfskarte. Mehr im Kapitel <a href="regionen.html">Welt und Regionen</a>.</figcaption></figure>
+</section>
+<div class="wrap">{''.join(karten)}</div>
+<section class="band hinweis reveal">
+  <p><b>Stand:</b> {STAND}. Dieses Dokument ist der Bauplan. Noch ist nichts davon programmiert. Was geprüft ist und was nicht, steht ehrlich im Kapitel <a href="qualitaet-risiken.html">Qualität und Risiken</a>.</p>
+</section>
+"""
+    return f"""<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siphunix – Die Letzte Esse · Design-Dokument</title>
+<meta name="description" content="Das vollständige Design-Dokument für Siphunix, ein mittelalterliches Fantasy-MMORPG über Schmiede in einer erkaltenden Welt.">
+<link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="start">
+{kopfzeile()}
+{rumpf}
+{fuss()}
+<script src="js/main.js"></script>
+</body>
+</html>
+"""
+
+
+if __name__ == "__main__":
+    baue()

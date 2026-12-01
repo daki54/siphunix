@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="t">
+<title id="t">Herstellungskette vom Erz zur Klinge (eigene Grafik)</title>
+<rect width="1200" height="400" rx="18" fill="#13233d"/>
+<defs>
+  <marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c9a45c"/></marker>
+</defs>
+<g font-family="Georgia, serif" text-anchor="middle">
+  <g id="s">
+  </g>
+</g>
+<g font-family="Georgia, serif" text-anchor="middle" fill="#e9e4d8">
+  <!-- Reihe 1 -->
+  <g transform="translate(110 110)"><circle r="52" fill="#1b3050" stroke="#c9a45c" stroke-width="2"/><path d="M-18 10 l10 -22 l14 6 l10 18 z" fill="#8a6a52"/><text y="80" font-size="18">1 Erz</text><text y="100" font-size="13" fill="#a9b2c3">Bergbau</text></g>
+  <g transform="translate(330 110)"><circle r="52" fill="#1b3050" stroke="#c9a45c" stroke-width="2"/><rect x="-20" y="-8" width="40" height="22" rx="4" fill="#2a2a2a"/><path d="M-12 -8 q4 -14 12 -16 q8 2 12 16" fill="#d2542f"/><text y="80" font-size="18">2 Holzkohle</text><text y="100" font-size="13" fill="#a9b2c3">Köhlerei</text></g>
+  <g transform="translate(550 110)"><circle r="52" fill="#1b3050" stroke="#c9a45c" stroke-width="2"/><path d="M-18 22 L-12 -20 L12 -20 L18 22 Z" fill="#7a5a40"/><circle cy="10" r="7" fill="#e0782f"/><text y="80" font-size="18">3 Rennofen</text><text y="100" font-size="13" fill="#a9b2c3">Verhüttung → Luppe</text></g>
+  <g transform="translate(770 110)"><circle r="52" fill="#1b3050" stroke="#c9a45c" stroke-width="2"/><rect x="-26" y="-6" width="52" height="12" rx="3" fill="#6f7680"/><text y="80" font-size="18">4 Barren</text><text y="100" font-size="13" fill="#a9b2c3">Luppe ausschmieden</text></g>
+  <g transform="translate(990 110)"><circle r="52" fill="#1b3050" stroke="#c9a45c" stroke-width="2"/><rect x="-30" y="-4" width="60" height="8" rx="3" fill="#f0a030"/><g stroke="#ffd27a" stroke-width="2"><path d="M-6 -10 l-6 -10"/><path d="M4 -10 l4 -12"/><path d="M12 -8 l10 -8"/></g><text y="80" font-size="18">5 Formen</text><text y="100" font-size="13" fill="#a9b2c3">Ausrecken, Stauchen, Biegen</text></g>
+  <!-- Reihe 2 -->
+  <g transform="translate(990 305)"><circle r="44" fill="#1b3050" stroke="#c9a45c" stroke-width="2"/><path d="M-20 4 h40 v14 h-40z" fill="#3c6188"/><path d="M-6 -14 q-6 -10 2 -18 M6 -14 q6 -10 -2 -18" stroke="#e9e4d8" stroke-width="2" fill="none"/><text y="66" font-size="16">6 Härten + Anlassen</text></g>
+  <g transform="translate(770 305)"><circle r="44" fill="#1b3050" stroke="#c9a45c" stroke-width="2"/><circle r="18" fill="none" stroke="#a9b2c3" stroke-width="5"/><text y="66" font-size="16">7 Schleifen</text></g>
+  <g transform="translate(550 305)"><circle r="44" fill="#1b3050" stroke="#c9a45c" stroke-width="2"/><rect x="-24" y="-3" width="34" height="6" fill="#c8ccd2"/><rect x="10" y="-10" width="4" height="20" fill="#c9a45c"/><rect x="14" y="-4" width="14" height="8" fill="#6b3f26"/><text y="66" font-size="16">8 Griff + Montage</text></g>
+  <g transform="translate(330 305)"><circle r="44" fill="#1b3050" stroke="#c9a45c" stroke-width="2"/><path d="M-14 -6 l8 8 l18 -18" stroke="#7fb58a" stroke-width="5" fill="none"/><text y="66" font-size="16">9 Prüfen + Zeichen</text></g>
+  <g transform="translate(110 305)"><circle r="48" fill="#c9a45c"/><path d="M-30 6 L18 -6 L30 0 L18 6 Z" fill="#13233d"/><text y="70" font-size="18" fill="#c9a45c" font-weight="700">Fertige Klinge</text></g>
+</g>
+<g stroke="#c9a45c" stroke-width="3" fill="none" marker-end="url(#pf)">
+  <path d="M165 110 H272"/><path d="M385 110 H492"/><path d="M605 110 H712"/><path d="M825 110 H932"/>
+  <path d="M1080 110 C1130 110 1130 305 1040 305"/>
+  <path d="M942 305 H818"/><path d="M722 305 H598"/><path d="M502 305 H378"/><path d="M282 305 H162"/>
+</g>
+</svg>
