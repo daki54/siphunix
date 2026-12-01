@@ -7,11 +7,9 @@ kurz: Angaben zum Anbieter dieser Seite.
 
 **Angaben gemäß § 5 DDG**
 
-Dean Colin Wallner
-*Anschrift folgt*
-E-Mail: *folgt*
+*Name, Anschrift und E-Mail werden ergänzt, sobald der Entwickler sie freigibt.*
 
-Diese Seite ist ein privates Entwicklungsprojekt. Das Impressum wird vervollständigt, bevor die Seite öffentlich beworben wird.
+Diese Seite ist ein privates, nicht kommerzielles Entwicklungsprojekt. Das Impressum wird vervollständigt, bevor die Seite beworben oder etwas verkauft wird.
 
 ## Inhalte und Bilder
 
