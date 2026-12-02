@@ -40,25 +40,25 @@ Dauer: **60 bis 90 Minuten** für das Hauptkapitel, dazu Nebenaufträge und frei
 | # | Auftrag | Was der Spieler tut | Lernt |
 |---|---|---|---|
 | 1 | **Ankunft** | Kommt mit einem Fuhrwerk an, steigt aus, geht ins Gasthaus. Hilde erzählt vom kalten Dorf. | Laufen, Sprechen |
-| 2 | **Der alte Meister** | Findet Brann in der kalten Dorfesse. Er schickt ihn weg. „Kannst du überhaupt einen Nagel schmieden?“ | – |
-| 3 | **Kohle und Lehm** | Holt Holzkohle bei Torvik, sticht Lehm am Bach. Flickt die Esse. | Sammeln, Tragen |
-| 4 | **Das erste Feuer** | Entzündet die Esse, bedient den Blasebalg. Feuer wächst. | Esse, Blasebalg, Hitze |
-| 5 | **Ein Nagel** | Schmiedet einen Nagel unter Branns Augen. Brann brummt. | Ausrecken, Schlag, Takt |
-| 6 | **Hufeisen für Gerd** | Erster bezahlter Auftrag vom Brett: 4 Hufeisen. | Biegen, Lochen, Auftragsbrett |
+| 2 | **Der alte Meister** | Findet Brann neben der kalten, verstaubten Glutesse. Er schickt ihn weg. „Die Esse hört nicht auf jeden.“ | – |
+| 3 | **Kohle und Lehm** | Holt Holzkohle bei Torvik, sticht Lehm am Bach. Flickt die Risse der Glutesse. | Sammeln, Tragen |
+| 4 | **Das erste Feuer** | Entzündet die Glutesse. Die Runen leuchten auf, der Raum wird orange. | Glutesse starten |
+| 5 | **Der erste Brand** | Legt Raseneisen und Kohle hinein. Die Tür springt auf – egal was herauskommt, Brann brummt: „Ommar hat dich nicht ausgelacht.“ | Materialien einlegen, Enthüllung |
+| 6 | **Hufeisen für Gerd** | Erster bezahlter Auftrag vom Brett: 4 Hufeisen. Der Auftrag nimmt jede Qualität an, gute bringen mehr Geld. | Auftragsbrett, Glückstabelle |
 | 7 | **Raseneisen** | Sticht Raseneisenerz auf der Sumpfwiese. Baut mit Brann einen Rennofen. | Bergbau (einfach), Verhüttung |
-| 8 | **Die Luppe** | Zieht die erste Luppe aus dem Ofen, schmiedet sie zu einem Barren. | Ausschmieden |
-| 9 | **Ein Messer** | Schmiedet, härtet und lässt ein Messer an. Brann zeigt die Anlauffarben. | Härten, Anlassen, Schleifen |
+| 8 | **Die Luppe** | Zieht die erste Luppe aus dem Rennofen und bekommt Eisenbarren (bessere Grundwerte als Roherz). | Verhüttung |
+| 9 | **Glück und Asche** | Mehrere Brände mit Eisenbarren. Ein schlechtes Stück wird eingeschmolzen. Brann erklärt die Glückstabelle an der Ofenwand. | Einschmelzen, Werkbuch |
 | 10 | **Wölfe am Waldrand** | Ulrich bittet um Hilfe. Mit dem Messer und einer Spitzhacke gegen Wölfe. Erste Verletzung. | Kampf (Grundlagen), Verbinden |
-| 11 | **Eine richtige Waffe** | Brann gibt das Rezept für das Kurzschwert. Erste Waffe mit Griff und Montage. | Montage, Prüfen |
+| 11 | **Eine richtige Waffe** | Mit einem Wolfszahn als Zusatz entsteht vielleicht eine Waffe mit Jäger-Eigenschaft. | Zusätze |
 | 12 | **Rost in der Zeche** | Mareth bittet um Hilfe: Rostratten in der Kupfersohle. Mit dem Kurzschwert hinein. | Zeche, Bergbau, Kampf |
-| 13 | **Kupfer und Zinn** | Erz aus der Kupfersohle, Bronze für eine Laterne für Ulrich. | Legierung |
-| 14 | **Das Langschwert** | Brann erzählt beim Schmieden zum ersten Mal von der Nordesse (nur ein Satz). Langschwert oder Streithammer schmieden. | Größere Werkstücke |
-| 15 | **Die Wasserkammern** | Pumpen reparieren (Scharniere und Ketten schmieden), dann in die überfluteten Gänge. | Werkstatt hilft der Welt |
+| 13 | **Kupfer und Zinn** | Erz aus der Kupfersohle, Bronze in die Glutesse – Ulrich bekommt eine Laterne (oder was das Glück will). | Neues Metall, neuer Vorrat |
+| 14 | **Ofen ausbauen** | Brann hilft, die Glutesse auf Stufe 2 zu flicken, und erzählt dabei zum ersten Mal von der Nordesse (nur ein Satz). | Ausbau |
+| 15 | **Die Wasserkammern** | Pumpen reparieren (Metall in der Glutesse zu Ersatzteilen – Reparaturen gelingen immer), dann in die überfluteten Gänge. | Werkstatt hilft der Welt |
 | 16 | **Die Rostmutter** | Bosskampf. Ein Streithammer ist hier stark (Hinweis von Mareth). | Bosskampf |
 | 17 | **Das Leuchten** | Im Nest der Rostmutter liegt eine Erzseele. Zurück zu Brann. Er wird still und sagt: „Woher hast du das?“ | Ende des Prologs |
 | 18 | **Ausblick** | Brann gibt dem Spieler einen Brief an den Zunftmeister in Kronamboss. Blick vom Pass auf die Hauptstadt. **„Fortsetzung folgt.“** | – |
 
-Danach bleibt das Dorf **frei spielbar**: Aufträge vom Brett, Werkstatt ausbauen, Qualität verbessern, alle 12 Rezepte meistern.
+Danach bleibt das Dorf **frei spielbar**: Aufträge vom Brett, Werkstatt ausbauen, Glück versuchen, das Werkbuch vervollständigen.
 
 ## Nebenaufträge (Beispiele, Demo)
 
@@ -66,7 +66,7 @@ Danach bleibt das Dorf **frei spielbar**: Aufträge vom Brett, Werkstatt ausbaue
 - **„Hildes Pfanne“** (Hilde): Eine große Pfanne für das Gasthaus. Belohnung: Bessere Mahlzeiten.
 - **„Torviks Zange“** (Torvik): Er braucht eine lange Zange für die Meiler. Belohnung: Bessere Holzkohle zum Vorzugspreis.
 - **„Die Brücke knarrt“** (Liesel): Eisenklammern für die Steinbrücke.
-- **„Ein Geschenk für Brann“** (geheim, Hilde): Hilde erzählt, dass Brann früher eine bestimmte Klinge liebte. Wer sie nachschmiedet und ihm schenkt, sieht Brann lächeln – und bekommt ein besonderes Rezept.
+- **„Ein Geschenk für Brann“** (geheim, Hilde): Hilde erzählt, dass Brann früher eine bestimmte Klinge liebte. Wer sie mit Glück aus der Glutesse zieht und ihm schenkt, sieht Brann lächeln – und bekommt einen besonderen Zusatz für die Glutesse.
 - **„Ruß und Glanz“** (der Fremde, nachts im Gasthaus): Der Fremde mit der Rußmaske verkauft eine seltsame Erzprobe. Mehr passiert in der Demo nicht. Ein Rätsel für später.
 - **„Die Holzdiebe“** (Selwe, Waldrand): Spuren verfolgen, Diebe stellen oder überreden.
 

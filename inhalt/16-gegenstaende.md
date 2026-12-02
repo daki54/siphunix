@@ -27,10 +27,10 @@ Jeder Gegenstand auf dem Server ist **einzigartig** und speichert:
 ## Seltenheit vs. Qualität
 
 Siphunix trennt zwei Dinge, die andere Spiele mischen:
-- **Qualität** (Grob bis Legendär): Wie gut ist das Stück gemacht? Entsteht durch Können.
+- **Qualität** (Grob bis Legendär): Wie gut ist das Stück geworden? Entsteht durch reines Glück in der Glutesse.
 - **Material-Seltenheit** (Häufig, Ungewöhnlich, Selten, Kostbar): Wie schwer war das Material zu bekommen?
 
-Ein grob geschmiedetes Silberschwert ist selten, aber schlecht. Ein meisterhaftes Eisenschwert ist häufig, aber hervorragend. **Beides zeigt die Oberfläche getrennt an.**
+Ein grobes Silberschwert ist selten, aber schlecht. Ein meisterhaftes Eisenschwert ist häufig, aber hervorragend. **Beides zeigt die Oberfläche getrennt an.**
 
 ## Rohstoffe
 
@@ -64,7 +64,7 @@ Luppe, Eisenbarren, Stahlbarren, Bronzebarren, Silberbarren, Damastpaket, Ketten
 ### Werkzeuge
 Hammer (leicht, mittel, schwer), Vorschlaghammer, Zange (flach, rund, Wolfsmaul), Meißel, Durchschlag, Feile, Spitzhacke, Axt, Säge, Sichel, Messer, Schere, Punze (Schmiedezeichen).
 
-**Werkzeugqualität wirkt beim Arbeiten:** Ein guter Hammer verzeiht kleine Fehler, eine gute Spitzhacke gibt mehr Erz, eine gute Zange hält das Werkstück ruhiger (weniger Zittern beim Zielen).
+**Werkzeugqualität wirkt beim Sammeln:** Eine gute Spitzhacke gibt mehr Erz, eine gute Axt mehr Holz. Werkzeuge verändern nie das Glück der Glutesse.
 
 ### Waffen
 Siehe Kapitel Kampf. Jede Waffe hat Schaden, Schadensart, Tempo, Reichweite, Gewicht, Balance, Haltbarkeit.
@@ -94,7 +94,7 @@ Kleidung ohne Werte (Farben, Schnitte), Schürzen, Mützen, Haarstile beim Frise
 
 **Zwischenprodukte:** Luppe, Eisenbarren, Stahlbarren, Bronzebarren, Kettenringe, Nieten, Griffschalen, Lederriemen.
 
-**Rezepte (12):** Nagel, Hufeisen, Messer, Spitzhacke, Axt, Kurzschwert, Langschwert, Streithammer, Kettenringe (→ Kettenhemd), Laterne, Scharnier, Schloss.
+**Vorrat der Glutesse (10):** Messer, Kurzschwert, Langschwert, Streithammer, Axt, Spitzhacke, Helm, Kettenhemd, Laterne, Hufeisen.
 
 **Rüstung:** Gambeson (vom Händler), Lederwams (vom Händler), Kettenhemd (selbst gemacht).
 
@@ -105,7 +105,7 @@ Kleidung ohne Werte (Farben, Schnitte), Schürzen, Mützen, Haarstile beim Frise
 ## Entscheidungen
 
 - Jeder Gegenstand ist einzigartig mit Hersteller und Chronik.
-- Qualität (Können) und Seltenheit (Material) sind getrennte Achsen.
+- Qualität (Glück) und Seltenheit (Material) sind getrennte Achsen.
 - Tragen nach Gewicht.
 
 ## Offene Fragen

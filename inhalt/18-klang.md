@@ -8,24 +8,23 @@ gruppe: Gestaltung
 
 ## Grundsatz
 
-**Klang ist beim Schmieden Information.** Ein echter Schmied hört, ob das Eisen heiß genug ist und ob ein Schlag gut saß. Siphunix nutzt das: Jeder Schlag klingt anders, je nach Hitze, Kraft und Treffer.
+**Die Glutesse ist das Herz des Klangs.** Der Moment der Enthüllung muss man hören können, noch bevor man ihn sieht.
 
-## Schmiedeklänge (Kern)
+## Klänge der Glutesse (Kern)
 
 | Ereignis | Klang | Was er verrät |
 |---|---|---|
-| Schlag auf heißes Metall | Dumpfes, sattes „Tock“ | Gut, Metall formt sich |
-| Schlag auf kaltes Metall | Helles, hartes „Ping“ | Zu kalt! |
-| Schlag auf den Amboss (Leerschlag) | Klares, langes Klingen | Daneben, oder zum Takthalten (echte Schmiede tun das) |
-| Perfekter Treffer in Serie | Klang wird voller, Funkenknistern | Glutserie läuft |
-| Riss | Kurzes Knacken | Fehler |
-| Blasebalg | Atmen, Fauchen der Glut | Mehr Luft = lauter, heller |
-| Esse | Knistern, Brummen | Hitze der Kohle |
-| Abschrecken | Zischen, Blubbern | Dumpf = gut, helles Ping = Riss |
-| Schleifstein | Kratzen, Singen | Höher = mehr Druck |
-| Anlassen | Leises Knistern | – |
+| Material einlegen | Metall klirrt auf Stein, Kohle raschelt | – |
+| Glut entfachen | Blasebalg-Fauchen, tiefes Brummen, Runen summen | Der Brand beginnt |
+| Warten | Brummen steigt, Knistern, ein Herzschlag-artiger Puls | Spannung |
+| Enthüllung Grob / Brauchbar | Kurzes Zischen, dumpfer Schlag | Normal |
+| Enthüllung Solide / Fein | Heller Ton, Funkenknistern | Gut |
+| Enthüllung Meisterhaft | Glockenklang, Funkenregen | Sehr gut! |
+| Enthüllung Legendär | Tiefer Gong, der Ofen bebt, Chor-Hauch, Dorfglocke antwortet | Großes Glück |
+| Einschmelzen | Zischen, Blubbern, Metall fließt | Material kommt zurück |
+| Reparatur | Drei klare Hammerschläge | Erledigt |
 
-**Aufnahmen:** Echte Schmiedeaufnahmen mit freier Lizenz (CC0) als Grundlage, mehrere Varianten pro Klang, leichte Tonhöhen- und Lautstärke-Zufallswerte, damit nichts wie eine Maschine klingt.
+**Aufnahmen:** Echte Aufnahmen (Feuer, Amboss, Glocken) mit freier Lizenz (CC0) als Grundlage, dazu bearbeitete magische Schichten. Mehrere Varianten pro Klang, leichte Zufallswerte, damit nichts wie eine Maschine klingt.
 
 ## Umgebung
 
@@ -41,14 +40,14 @@ gruppe: Gestaltung
 
 ## Musik
 
-**Stil:** Akustisch und ruhig. Instrumente, die zur Zeit passen: Laute, Drehleier, Fidel, Flöte, Harfe, Trommel, Glocken. Für Spannung: tiefe Streicher, Chor (sparsam). **Der Amboss als Instrument**: In wichtigen Stücken klingt ein Amboss im Takt mit.
+**Stil:** Akustisch und ruhig. Instrumente, die zur Zeit passen: Laute, Drehleier, Fidel, Flöte, Harfe, Trommel, Glocken. Für Spannung: tiefe Streicher, Chor (sparsam). **Der Amboss als Instrument**: In wichtigen Stücken klingt ein Amboss mit, und das Glockenmotiv der Meisterhaft-Enthüllung kehrt als Melodie wieder.
 
 **Musik nach Ort und Lage:**
 | Lage | Musik |
 |---|---|
 | Esseldorf, Tag | Leichte, warme Melodie, Laute und Flöte |
 | Esseldorf, Nacht | Langsam, ruhig, Harfe |
-| Werkstatt | **Keine Musik oder nur sehr leise.** Die Arbeit ist die Musik. |
+| Werkstatt | **Keine Musik oder nur sehr leise.** Die Glutesse ist die Musik. |
 | Dämmerforst | Geheimnisvoll, Flöte, tiefe Töne |
 | Zeche | Kaum Melodie, dunkle Klangflächen |
 | Kampf | Trommeln, Streicher, aufbauend |
@@ -81,14 +80,14 @@ Jede Gruppe hat einen eigenen Regler. Im Kampf und bei Dialogen wird die Musik a
 
 ## Demo-Umfang
 
-- Alle Schmiedeklänge (Kern) – höchste Priorität.
+- Alle Klänge der Glutesse (Kern) – höchste Priorität.
 - Umgebung für Dorf, Waldrand, Zeche, Regen.
 - 5 Musikstücke: Dorf Tag, Dorf Nacht, Zeche, Kampf, Boss.
 - Lautstärkeregler.
 
 ## Entscheidungen
 
-- Schmiedeklänge als spielerische Rückmeldung.
+- Klänge der Glutesse kündigen die Qualität an.
 - In der Werkstatt keine oder kaum Musik.
 - Nur frei lizenzierte oder eigene Klänge.
 

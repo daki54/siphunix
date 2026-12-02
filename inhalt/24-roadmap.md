@@ -14,7 +14,7 @@ Siehe Kapitel „Der 14-Tage-Plan“.
 ## Phase 2 – Demo+ (Monat 1)
 **Ziel:** Rückmeldungen aus der Demo einarbeiten und das Fundament für Mehrspieler legen.
 - Fehler aus Spielerrückmeldungen beheben
-- Feuerschweißen und Damast
+- Neue Metalle und Zusätze für die Glutesse (Silber, Stahl, Edelsteine)
 - Pferde (Hufeisen werden wichtig)
 - Englisch vollständig
 - Zweites Volk (falls in der Demo gekürzt)
@@ -28,7 +28,7 @@ Siehe Kapitel „Der 14-Tage-Plan“.
 - Werkstatt-Besuche und Ladentheke
 - Gilden (Gründung, Ränge, Kasse, Lager)
 - Lehrling-Meister-System
-- Zuschläger (zwei Spieler an einem Amboss)
+- Gemeinsames Zuschauen bei Enthüllungen, Glücks-Rangliste des Servers
 - Kronamboss, erster Teil (Hammergasse, Großer Markt, Zunfthaus)
 - Akt I der Geschichte, Teil 1
 - **Prüfung:** Geschlossener Test mit 20–50 Spielern (Freunde, Discord)
@@ -73,7 +73,7 @@ Siehe Kapitel „Der 14-Tage-Plan“.
 
 Nach jeder Phase wird ehrlich gefragt:
 1. **Spielen Leute die Demo/das Spiel länger als eine Stunde?** Wenn nein: Kern verbessern, nicht neue Inhalte bauen.
-2. **Schmieden Spieler gern?** Wenn nein: Das Schmieden überarbeiten, bevor irgendetwas anderes kommt.
+2. **Macht die Glutesse Spaß, auch nach 100 Bränden?** Wenn nein: Enthüllung, Vorrat und Zusätze überarbeiten, bevor irgendetwas anderes kommt.
 3. **Gibt es genug Interesse für Mehrspieler?** Wenn nein: Siphunix als Einzelspieler- oder Koop-Spiel weiterführen statt als MMO. **Das ist keine Niederlage, sondern eine kluge Entscheidung.**
 4. **Reichen die Einnahmen für Server?** Wenn nein: kleinere Server, weniger Spieler pro Welt, oder Koop statt MMO.
 

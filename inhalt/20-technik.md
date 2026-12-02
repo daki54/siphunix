@@ -1,6 +1,6 @@
 ---
 titel: Technik mit Unreal Engine
-kurz: Projektaufbau, Rendering, Welt, Schmiede-System, Animation, Physik, Wetter, Wald, Speicher, Leistung und Werkzeuge.
+kurz: Projektaufbau, Rendering, Welt, Glutesse, Animation, Physik, Wetter, Wald, Speicher, Leistung und Werkzeuge.
 gruppe: Technik
 ---
 
@@ -18,7 +18,7 @@ gruppe: Technik
 ```
 Siphunix/
   Source/Siphunix/          C++: Kernsysteme
-    Forge/                  Schmieden (Hitze, Schlag, Qualität)
+    Glutesse/               Magischer Ofen (Glückstabelle, Vorrat, Enthüllung)
     Items/                  Gegenstände, Rucksack, Ausrüstung
     Economy/                Geld, Händler, Aufträge
     World/                  Tageszeit, Wetter, Wärmekarte
@@ -26,18 +26,18 @@ Siphunix/
     Net/                    Mehrspieler (Prototyp)
   Content/
     Core/                   Spielmodus, Spieler, Kamera
-    Forge/                  Werkstatt-Blueprints, Materialien, Effekte
+    Glutesse/               Ofen-Blueprints, Enthüllungs-Effekte, Lichtfarben
     Characters/             Spieler, NPCs, Gegner
     World/Esseltal/         Karte, Gelände, Gebäude
     World/Zeche/            Bergwerk
     Items/                  Datentabellen der Gegenstände
     UI/                     Oberfläche
     Audio/                  Klänge, Musik
-    Data/                   Rezepte, Aufträge, Dialoge (Datentabellen)
+    Data/                   Vorrat, Glückstabelle, Aufträge, Dialoge (Datentabellen)
   Docs/                     Dieses Dokument, Lizenzliste
 ```
 
-**Daten statt Code:** Rezepte, Gegenstände, Aufträge, Dialoge und Gegnerwerte liegen in **Datentabellen** (CSV/JSON importiert). So lassen sie sich ändern, ohne Code anzufassen.
+**Daten statt Code:** Glückstabelle, Vorrat je Metall, Gegenstände, Aufträge, Dialoge und Gegnerwerte liegen in **Datentabellen** (CSV/JSON importiert). So lassen sie sich ändern, ohne Code anzufassen.
 
 ## Rendering
 
@@ -65,28 +65,25 @@ Siphunix/
 - **Prozedurale Platzierung (PCG):** Bäume, Büsche, Steine und Gras werden nach Regeln verteilt (Dichte nach Waldkarte, Abstand zu Wegen, keine Bäume auf Steilhängen). Handarbeit nur an wichtigen Stellen.
 - **Bergwerk:** Eigenes Level, das beim Betreten des Stollens geladen wird (kurzer Übergang mit Aufzug als Ladezeit).
 
-## Das Schmiede-System (Kern, in C++)
+## Die Glutesse (Kern, in C++)
 
-**Werkstück (Klasse `UForgeWorkpiece`):**
-- Material, Masse, Temperatur
-- **Formzustand** als vereinfachtes Volumenmodell: Das Werkstück wird intern als Reihe von Abschnitten entlang seiner Länge gespeichert (Breite, Dicke, Länge je Abschnitt). Jeder Schlag verändert die Abschnitte nach einfachen Regeln (Ausrecken: Dicke runter, Länge rauf; Stauchen: umgekehrt).
-- **Sollform** aus dem Rezept: dieselbe Abschnitt-Darstellung. Der Unterschied zwischen Ist und Soll ergibt die **Formgenauigkeit**.
-- **Spannungen und Fehler:** Kalte Schläge erzeugen Risse, Überhitzung erzeugt Verbrennung.
-- **Härte und Zähigkeit** nach Abschrecken und Anlassen.
+**Brand (Funktion `UGlutesse::Brennen`):**
+- Eingabe: Metall (Art, Menge), Brennstoff, optionaler Zusatz.
+- Schritt 1: **Art** zufällig aus dem Vorrat des Metalls (Datentabelle `Vorrat`, gleich gewichtet oder mit Gewichten).
+- Schritt 2: **Qualität** zufällig nach der Glückstabelle (Datentabelle `Glueck`). Ohne Erzseele wird „Legendär“ zu „Meisterhaft“.
+- Schritt 3: **Zusatzeigenschaft** zufällig, nur bei Fein und besser, aus der Liste des Zusatzes.
+- Schritt 4: Grundwerte aus Material × Art, dann Qualitätsaufschlag.
+- Zufall über einen **guten Zufallsgenerator**; im Mehrspieler ausschließlich auf dem Server.
 
-**Darstellung:** Das sichtbare Modell folgt den Abschnitten (Verformung über ein Mesh mit Knochen entlang der Länge oder über Morph-Ziele). Die Glühfarbe kommt aus der Temperatur pro Abschnitt im Material (Farbverlauf nach Temperatur, wie Schwarzkörperstrahlung).
+**Enthüllung (Blueprint):** Zeitleiste mit Lichtfarbe durch die Ofenritzen, Partikeln, Klang und Kamerafahrt; die Farbe steht erst am Ende fest (vorher flackert sie durch die Stufen).
 
-**Abkühlung:** Einfaches physikalisches Modell (Wärmeabgabe nach Oberfläche, Wärmeleitung zwischen Abschnitten, schneller in Wasser). Genug für Glaubwürdigkeit, ohne echte Simulation.
-
-**Qualität** = gewichtete Summe aus Formgenauigkeit, Hitzeführung, Fehlern, Härte/Zähigkeit, Montage, Materialqualität.
-
-**Tests:** Automatische Tests für jede Regel (ein Schlag bei Gelbglut auf die Fläche verlängert das Werkstück um X; ein Schlag bei Schwarz erzeugt einen Riss mit Wahrscheinlichkeit Y).
+**Tests:** 100 000 Brände im automatischen Test: Die Verteilung muss die Tabelle treffen (±0,3 %). Einschmelzen gibt genau 30 % zurück. Reparatur gelingt immer.
 
 ## Figuren und Animation
 
 - **Figuren:** Modulare Figur (Kopf, Körper, Hände, Kleidung, Rüstung als austauschbare Teile). Grundlage aus frei nutzbaren Quellen (z. B. MetaHuman mit seinen Lizenzbedingungen oder freie Modelle) – **Lizenz vor Verwendung prüfen**.
 - **Bewegung:** Motion Matching (Unreal wählt aus vielen Bewegungsclips den passenden und blendet weich). Freie Animationspakete von Epic als Grundlage, wenn die Lizenz die Nutzung im eigenen Spiel erlaubt.
-- **Hände beim Schmieden:** Control Rig mit inverser Kinematik: Die Hände greifen Hammer und Zange an den richtigen Stellen, egal wie das Werkstück liegt.
+- **Hände an der Glutesse:** Control Rig: Die Hände greifen Ofentür und Blasebalg an den richtigen Stellen.
 - **Physikalische Reaktion:** Bei Treffern reagiert der Körper leicht (Physical Animation), ohne die Steuerung zu verlieren. Bei Tod: Ragdoll mit Dämpfung.
 - **Werkzeuge und Gegenstände:** Fallen lassen, umstoßen, Stapel – über die Chaos-Physik.
 

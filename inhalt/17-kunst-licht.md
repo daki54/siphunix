@@ -93,13 +93,14 @@ Ein Wald soll **dicht und tief** wirken, wie man ihn kennt:
 - **Rüstung nach echten Vorbildern** (Kettenhemd, Gambeson, Plattenteile aus dem Hoch- und Spätmittelalter), mit kleinen Fantasy-Verzierungen.
 - **Völker klar unterscheidbar** an Silhouette (Grubenvolk breit, Lysar schlank, Aschgeborene mit glimmenden Linien).
 
-## Schmiede-Effekte
+## Effekte der Glutesse
 
-- **Funken:** Kleine, helle, kurz lebende Partikel, die abprallen. Mehr bei heißerem Metall und stärkerem Schlag.
-- **Zunder:** Bei jedem Schlag fallen dunkle Schuppen ab (echte Beobachtung: Oxidschicht).
-- **Dampf beim Abschrecken:** Dichter weißer Dampf, Blasen im Wasser.
-- **Glühen:** Das Metall leuchtet in der echten Glühfarbe und kühlt sichtbar von den Rändern her ab.
-- **Anlauffarben:** Wandern als Farbband über die blanke Klinge.
+- **Runen:** Kupferrunen am Ofen glimmen nacheinander auf, wenn die Glut entfacht wird.
+- **Licht durch die Ritzen:** Während des Wartens flackert farbiges Licht durch Türspalt und Schornstein – grau, weiß, grün, blau, gold, glutorange – und bleibt am Ende auf der Farbe der Qualität stehen.
+- **Funken:** Aus dem Schornstein steigen Funken; bei Meisterhaft regnet es Funken im ganzen Raum.
+- **Legendär:** Der Raum wird kurz dunkel, dann füllt glutoranges Licht alles, der Boden bebt, Staub rieselt von den Balken.
+- **Das Ergebnis** schwebt kurz im Lichtkegel vor der Tür und sinkt dann auf den Amboss.
+- **Einschmelzen:** Das Stück wird rotglühend und zerfließt in einen Tiegel.
 
 ## Benutzeroberfläche im Stil
 

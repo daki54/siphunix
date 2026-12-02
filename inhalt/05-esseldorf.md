@@ -29,12 +29,12 @@ Esseldorf ist der erste Ort, den Spieler sehen. Es muss **sofort** gefallen und 
 ### 1. Die Alte Dorfesse (Werkstatt des Spielers)
 - **Lage:** Am Dorfplatz, Nordseite, mit dem Tor zum Platz. Wasser für den Löschtrog kommt aus dem Brunnen und vom nahen Bach.
 - **Bau:** Untergeschoss aus Bruchstein, Obergeschoss Fachwerk, großes zweiflügeliges Holztor, hoher Steinschornstein mit Rußspuren. Innen etwa 12 × 9 m, Dachbalken offen.
-- **Innen:** Esse an der Nordwand, Blasebalg daneben, Amboss in der Mitte (auf einem Eichenstumpf), Löschtrog rechts, Werkbank an der Ostwand, Schleifstein am Fenster, Werkzeugwand, Regale, ein Bett hinter einem Vorhang (später Ausbau).
-- **Zustand am Anfang:** Kalt, staubig, Spinnweben, Asche, eingefallene Esse, zerbrochenes Fenster. Wird im Prolog Schritt für Schritt hergerichtet. **Jede Reparatur ist sichtbar.**
+- **Innen:** Die **Glutesse** an der Nordwand (schwarzer Stein, Kupferrunen, Tür wie ein offener Mund), davor ein alter Amboss, auf dem die Ergebnisse landen. Werkbank an der Ostwand, Werkzeugwand, Regale, Truhe, ein Bett hinter einem Vorhang (später Ausbau).
+- **Zustand am Anfang:** Kalt, staubig, Spinnweben, Asche, gerissene, kalte Glutesse, zerbrochenes Fenster. Wird im Prolog Schritt für Schritt hergerichtet. **Jede Reparatur ist sichtbar.**
 - **Licht:**
   - Tags: Licht durch das offene Tor und zwei Fenster, Staub im Lichtstrahl.
-  - Abends: die Esse als Hauptlicht, orange, Schatten tanzen an den Wänden.
-  - Nachts: nur Esse und eine Laterne. Das Tor wirft einen warmen Lichtkeil auf den dunklen Platz.
+  - Abends: die Glutesse als Hauptlicht, orange, Runen glimmen, Schatten tanzen an den Wänden.
+  - Nachts: nur die Glut der Glutesse und eine Laterne. Das Tor wirft einen warmen Lichtkeil auf den dunklen Platz.
 
 ### 2. Der Dorfplatz mit Brunnen
 - **Lage:** Mitte des Dorfs, gepflastert, leicht abschüssig nach Osten zum Bach.

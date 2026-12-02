@@ -15,7 +15,7 @@ Antworten genügen mit Nummer und kurzem Wort, zum Beispiel: „1 ja, 2 b, 5 nei
 | 1 | Ist **„Siphunix – Die Letzte Esse“** als Name richtig? | Ja |
 | 2 | Wann ist Tag 1? | Der Tag, an dem Unreal installiert ist |
 | 3 | Welche **zwei Völker** in der Demo? | Haldmärker und Grubenvolk |
-| 4 | Kampfkamera: Schulter (dritte Person), Schmieden in Ego-Sicht? | Ja |
+| 4 | Kamera: Schulter (dritte Person) überall, Nahansicht an der Glutesse? | Ja |
 | 5 | Darf Claude den Unreal-Editor über die Bildschirmsteuerung bedienen, wenn nötig? | Ja |
 | 6 | Demo **kostenlos**, **„Zahl, was du willst“** oder **fester Preis**? | „Zahl, was du willst“ auf itch.io |
 
@@ -37,8 +37,8 @@ Antworten genügen mit Nummer und kurzem Wort, zum Beispiel: „1 ja, 2 b, 5 nei
 |---|---|---|
 | 14 | Fertigkeits-Obergrenze 700? | Ja |
 | 15 | Hunger und Wärme in der Demo aktiv? | Ja, aber sanft |
-| 16 | Feuerschweißen/Damast in der Demo? | Nein, als Ausblick |
-| 17 | Zuschläger im Mehrspieler-Prototyp? | Ja, wenn Zeit bleibt |
+| 16 | Glückstabelle 2 % Legendär / 6 % Meisterhaft richtig? | Ja |
+| 17 | Art des Gegenstands auch Glück (statt Waffe/Rüstung/Werkzeug wählen)? | Ja (wie gewünscht) |
 | 18 | Marktstände mit Tagesmiete? | Ja |
 | 19 | Rucksack 30 kg? | Ja |
 | 20 | Ansehen bei Krone und Rußvolk gegenseitig ausschließend? | Ja |

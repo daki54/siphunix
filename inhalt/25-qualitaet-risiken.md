@@ -30,7 +30,7 @@ gruppe: Produktion
 
 | Art | Wer | Wann |
 |---|---|---|
-| **Automatische Tests** | Claude | Bei jeder Änderung an Kernsystemen (Schmieden, Gegenstände, Speichern) |
+| **Automatische Tests** | Claude | Bei jeder Änderung an Kernsystemen (Glutesse, Gegenstände, Speichern) |
 | **Im Editor gespielt** | Claude | Täglich |
 | **Fertiger Build auf dem Entwickler-PC** | Claude (mit Zugriff) und Entwickler | Am Ende jeder Woche |
 | **Gefühlsprüfung** | **Nur der Entwickler** | Nach Tag 4 (Schlag), Tag 7, Tag 14 |
@@ -41,27 +41,27 @@ gruppe: Produktion
 Claude hat dieses Dokument mit den vier Prüffragen durchgesehen. Ergebnis:
 
 **Ergibt es Sinn?**
-- Ja: Die Säulen tragen sich gegenseitig. Schmieden braucht Erz (Abenteuer), Abenteurer brauchen Waffen (Handwerk), beide brauchen einander (Gemeinschaft), und das wirkt auf die Welt (Wärme, Ruf).
+- Ja: Die Säulen tragen sich gegenseitig. Die Glutesse braucht Material (Abenteuer), Abenteurer brauchen, was die Glutesse schenkt (Glück), beide brauchen einander (Gemeinschaft), und das wirkt auf die Welt (Wärme, Ruf).
 - Risiko: Die Lore ist groß. Für die Demo wird nur ein kleiner Teil gebraucht (Prolog). Das ist so gewollt.
 
 **Kommt es gut an?**
-- Schmieden mit echten Techniken (Glüh- und Anlauffarben) ist selten in Spielen und sieht in Videos gut aus. Das ist ein starkes Verkaufsargument.
-- Unsicher: Ob Spieler 60 Minuten Schmieden am Stück mögen. Deshalb hat der Prolog Kampf und Erkundung eingestreut.
+- Glücksmomente (Enthüllungen) sind beliebt und funktionieren gut in Videos.
+- **Risiko durch reines Glück:** Manche Spieler ärgern sich, wenn sie lange kein gutes Ergebnis bekommen, und Können zählt beim Herstellen nicht mehr. Gegenmittel ohne das Glück zu verändern: sichtbare Tabelle, Einschmelzen, Handel mit anderen Spielern, Sammelbuch. Ob das reicht, zeigen die Tests der Demo.
 
 **Ist es zu viel?**
 - **Für die Demo ja, wenn man alles auf einmal will.** Deshalb gibt es die Kürzungsliste.
-- 14 Tage für die Demo sind **sehr knapp**, auch mit klarer Planung. Ehrliche Schätzung: Das Schmieden in hoher Qualität braucht allein 5–6 Tage. Wenn Tag 4 länger dauert, verschiebt sich alles.
+- 14 Tage für die Demo sind **sehr knapp**, auch mit klarer Planung. Durch die Glutesse statt des Schmiede-Minispiels ist der Plan **deutlich realistischer** geworden: Die Glutesse braucht etwa 3–4 Tage statt 5–6.
 - Das ganze Spiel (Vollversion) ist ein Projekt von **mindestens 10–12 Monaten**, eher länger.
 
 **Ist es zu wenig?**
 - Bisher wenig über **Langzeitmotivation nach der Demo** (was machen Spieler nach 50 Stunden?). Antwort im Plan: Meisterränge, Damast, beseelte Waffen, Gemeinschaftsprojekte, Werkstatt-Ausbau, Wettbewerbe, Ruhm. Das sollte nach der Demo genauer ausgearbeitet werden.
-- Wenig über **Einstieg für Spieler, die nicht schmieden wollen.** Antwort: Sie können Bergleute, Händler, Fuhrleute oder Kämpfer sein, brauchen aber Schmiede. Das muss in Phase 3 getestet werden.
+- Wenig über **Spieler, die Glück nicht mögen.** Antwort: Sie können gute Stücke von anderen Spielern kaufen oder sich auf Sammeln, Handel und Kampf konzentrieren.
 
 ## Risiken
 
 | Risiko | Wahrscheinlichkeit | Folge | Gegenmaßnahme |
 |---|---|---|---|
-| **Schmieden fühlt sich nicht gut an** | Mittel | Hoch – das Spiel steht und fällt damit | Tag 4 als Prüfpunkt; lieber 2 Tage länger am Schmieden als ein schlechtes Spiel |
+| **Die Enthüllung ist nicht spannend genug** | Mittel | Hoch – das Spiel steht und fällt damit | Tag 4 als Prüfpunkt; lieber einen Tag mehr an Licht, Klang und Kamera |
 | **14 Tage reichen nicht** | Hoch | Mittel | Kürzungsliste; Demo-Termin ehrlich verschieben statt halbfertig veröffentlichen |
 | **Laptop schafft 60 FPS auf Mittel nicht** | Mittel | Mittel | Tag 1 messen; Lumen auf Mittel aus; Hochskalierung |
 | **Claude kann den Unreal-Editor nur langsam bedienen** | Hoch | Mittel | Möglichst viel in C++ und Datentabellen; Editor-Arbeit bündeln; Entwickler hilft bei Klickarbeit |
@@ -76,4 +76,5 @@ Claude hat dieses Dokument mit den vier Prüffragen durchgesehen. Ergebnis:
 
 | Datum | Version | Änderung |
 |---|---|---|
+| 02.12.2026 | 2 | **Schmiede-Minispiel gestrichen, ersetzt durch die Glutesse mit reinem Glück** (Wunsch des Entwicklers). Alle Kapitel angepasst. |
 | 02.12.2026 | 1 | Erste vollständige Fassung des Design-Dokuments (Neustart in Unreal). Wartet auf Prüfung durch den Entwickler. |

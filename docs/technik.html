@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Technik mit Unreal Engine – Siphunix Design-Dokument</title>
-<meta name="description" content="Projektaufbau, Rendering, Welt, Schmiede-System, Animation, Physik, Wetter, Wald, Speicher, Leistung und Werkzeuge.">
+<meta name="description" content="Projektaufbau, Rendering, Welt, Glutesse, Animation, Physik, Wetter, Wald, Speicher, Leistung und Werkzeuge.">
 <link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="galerie.html">Galerie</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
-<header class="banner" style="--bild:url(&quot;https://commons.wikimedia.org/wiki/Special:FilePath/Castle_Mountain_in_Clouds.jpg?width=2000&quot;)"><div class="banner-text"><p class="kapitel-meta">Technik · Kapitel 20</p><h1>Technik mit Unreal Engine</h1><p class="banner-kurz">Projektaufbau, Rendering, Welt, Schmiede-System, Animation, Physik, Wetter, Wald, Speicher, Leistung und Werkzeuge.</p></div><a class="banner-credit" href="https://commons.wikimedia.org/wiki/File:Castle_Mountain_in_Clouds.jpg" target="_blank" rel="noopener">Bild: ThartmannWiki · Wikimedia Commons</a></header>
+<header class="top"><a class="logo" href="index.html">SIPHUNIX</a><nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a><a href="handwerk.html">Glutesse</a><a href="demo-plan.html">Demo-Plan</a><a href="galerie.html">Galerie</a><a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav><button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle('menue-offen')">☰</button></header>
+<header class="banner" style="--bild:url(&quot;https://commons.wikimedia.org/wiki/Special:FilePath/Castle_Mountain_in_Clouds.jpg?width=2000&quot;)"><div class="banner-text"><p class="kapitel-meta">Technik · Kapitel 20</p><h1>Technik mit Unreal Engine</h1><p class="banner-kurz">Projektaufbau, Rendering, Welt, Glutesse, Animation, Physik, Wetter, Wald, Speicher, Leistung und Werkzeuge.</p></div><a class="banner-credit" href="https://commons.wikimedia.org/wiki/File:Castle_Mountain_in_Clouds.jpg" target="_blank" rel="noopener">Bild: ThartmannWiki · Wikimedia Commons</a></header>
 <div class="layout">
-<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe" data-g="0">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe" data-g="1">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe" data-g="2">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Handwerk und Schmieden</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe" data-g="3">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe" data-g="4">Technik</p><ul><li><a class="aktiv" aria-current="page" href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe" data-g="5">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
+<nav class="seitenleiste" aria-label="Kapitel"><a class="sl-start" href="index.html">Startseite</a><p class="sl-gruppe" data-g="0">Grundlagen</p><ul><li><a href="uebersicht.html">Übersicht und Vision</a></li></ul><p class="sl-gruppe" data-g="1">Welt und Geschichte</p><ul><li><a href="lore.html">Lore und Weltgeschichte</a></li><li><a href="chronik.html">Chronik der Haldmark</a></li><li><a href="legenden.html">Legenden, Lieder und Bücher</a></li><li><a href="regionen.html">Welt und Regionen</a></li><li><a href="esseldorf.html">Ortsführer Esseldorf</a></li><li><a href="voelker-fraktionen.html">Völker und Fraktionen</a></li><li><a href="figuren.html">Figuren der Welt</a></li></ul><p class="sl-gruppe" data-g="2">Spielsysteme</p><ul><li><a href="charakter.html">Charakter und Fortschritt</a></li><li><a href="handwerk.html">Die Glutesse – Schmieden mit Glück</a></li><li><a href="wirtschaft.html">Wirtschaft und Handel</a></li><li><a href="kampf.html">Kampf</a></li><li><a href="gemeinschaft.html">Gilden, Gemeinschaft und Werkstatt</a></li><li><a href="quests.html">Geschichte und Aufträge</a></li><li><a href="erste-stunde.html">Die erste Stunde</a></li><li><a href="bestiarium.html">Bestiarium</a></li><li><a href="gegenstaende.html">Gegenstände und Materialien</a></li></ul><p class="sl-gruppe" data-g="3">Gestaltung</p><ul><li><a href="kunst-licht.html">Kunst, Licht und Atmosphäre</a></li><li><a href="klang.html">Klang und Musik</a></li><li><a href="oberflaeche.html">Oberfläche und Bedienung</a></li></ul><p class="sl-gruppe" data-g="4">Technik</p><ul><li><a class="aktiv" aria-current="page" href="technik.html">Technik mit Unreal Engine</a></li><li><a href="server.html">Mehrspieler und Server</a></li></ul><p class="sl-gruppe" data-g="5">Produktion</p><ul><li><a href="geschaeft.html">Geschäftsmodell und Veröffentlichung</a></li><li><a href="demo-plan.html">Der 14-Tage-Plan zur Demo</a></li><li><a href="roadmap.html">Roadmap nach der Demo</a></li><li><a href="qualitaet-risiken.html">Qualität, Prüfung und Risiken</a></li><li><a href="ideenspeicher.html">Ideenspeicher</a></li><li><a href="offene-fragen.html">Offene Fragen an den Entwickler</a></li><li><a href="tagebuch.html">Entwicklungstagebuch</a></li><li><a href="glossar-quellen.html">Glossar und Quellen</a></li></ul></nav>
 <main class="doc">
-<details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#grundlagen">Grundlagen</a></li><li><a href="#projektstruktur">Projektstruktur</a></li><li><a href="#rendering">Rendering</a></li><li><a href="#welt">Welt</a></li><li><a href="#das-schmiede-system-kern-in-c">Das Schmiede-System (Kern, in C++)</a></li><li><a href="#figuren-und-animation">Figuren und Animation</a></li><li><a href="#wetter">Wetter</a></li><li><a href="#wald">Wald</a></li><li><a href="#speichern">Speichern</a></li><li><a href="#leistung-und-messung">Leistung und Messung</a></li><li><a href="#werkzeuge-fuer-die-entwicklung">Werkzeuge für die Entwicklung</a></li><li><a href="#was-claude-selbst-tun-kann-und-was-nicht">Was Claude selbst tun kann und was nicht</a></li><li><a href="#entscheidungen">Entscheidungen</a></li><li><a href="#offene-fragen">Offene Fragen</a></li></ul></details>
+<details class="toc" open><summary>Auf dieser Seite</summary><ul><li><a href="#grundlagen">Grundlagen</a></li><li><a href="#projektstruktur">Projektstruktur</a></li><li><a href="#rendering">Rendering</a></li><li><a href="#welt">Welt</a></li><li><a href="#die-glutesse-kern-in-c">Die Glutesse (Kern, in C++)</a></li><li><a href="#figuren-und-animation">Figuren und Animation</a></li><li><a href="#wetter">Wetter</a></li><li><a href="#wald">Wald</a></li><li><a href="#speichern">Speichern</a></li><li><a href="#leistung-und-messung">Leistung und Messung</a></li><li><a href="#werkzeuge-fuer-die-entwicklung">Werkzeuge für die Entwicklung</a></li><li><a href="#was-claude-selbst-tun-kann-und-was-nicht">Was Claude selbst tun kann und was nicht</a></li><li><a href="#entscheidungen">Entscheidungen</a></li><li><a href="#offene-fragen">Offene Fragen</a></li></ul></details>
 <h2 id="grundlagen">Grundlagen</h2>
 <ul>
 <li><strong>Engine:</strong> Unreal Engine 5, neueste stabile Version am ersten Arbeitstag. Die Version wird festgehalten und während der Demo <strong>nicht</strong> gewechselt.</li>
@@ -25,7 +25,7 @@
 <h2 id="projektstruktur">Projektstruktur</h2>
 <pre><code>Siphunix/
   Source/Siphunix/          C++: Kernsysteme
-    Forge/                  Schmieden (Hitze, Schlag, Qualität)
+    Glutesse/               Magischer Ofen (Glückstabelle, Vorrat, Enthüllung)
     Items/                  Gegenstände, Rucksack, Ausrüstung
     Economy/                Geld, Händler, Aufträge
     World/                  Tageszeit, Wetter, Wärmekarte
@@ -33,17 +33,17 @@
     Net/                    Mehrspieler (Prototyp)
   Content/
     Core/                   Spielmodus, Spieler, Kamera
-    Forge/                  Werkstatt-Blueprints, Materialien, Effekte
+    Glutesse/               Ofen-Blueprints, Enthüllungs-Effekte, Lichtfarben
     Characters/             Spieler, NPCs, Gegner
     World/Esseltal/         Karte, Gelände, Gebäude
     World/Zeche/            Bergwerk
     Items/                  Datentabellen der Gegenstände
     UI/                     Oberfläche
     Audio/                  Klänge, Musik
-    Data/                   Rezepte, Aufträge, Dialoge (Datentabellen)
+    Data/                   Vorrat, Glückstabelle, Aufträge, Dialoge (Datentabellen)
   Docs/                     Dieses Dokument, Lizenzliste
 </code></pre>
-<p><strong>Daten statt Code:</strong> Rezepte, Gegenstände, Aufträge, Dialoge und Gegnerwerte liegen in <strong>Datentabellen</strong> (CSV/JSON importiert). So lassen sie sich ändern, ohne Code anzufassen.</p>
+<p><strong>Daten statt Code:</strong> Glückstabelle, Vorrat je Metall, Gegenstände, Aufträge, Dialoge und Gegnerwerte liegen in <strong>Datentabellen</strong> (CSV/JSON importiert). So lassen sie sich ändern, ohne Code anzufassen.</p>
 <h2 id="rendering">Rendering</h2>
 <div class="tabelle"><table>
 <thead>
@@ -100,22 +100,21 @@
 <li><strong>Prozedurale Platzierung (PCG):</strong> Bäume, Büsche, Steine und Gras werden nach Regeln verteilt (Dichte nach Waldkarte, Abstand zu Wegen, keine Bäume auf Steilhängen). Handarbeit nur an wichtigen Stellen.</li>
 <li><strong>Bergwerk:</strong> Eigenes Level, das beim Betreten des Stollens geladen wird (kurzer Übergang mit Aufzug als Ladezeit).</li>
 </ul>
-<h2 id="das-schmiede-system-kern-in-c">Das Schmiede-System (Kern, in C++)</h2>
-<p><strong>Werkstück (Klasse <code>UForgeWorkpiece</code>):</strong>
-- Material, Masse, Temperatur
-- <strong>Formzustand</strong> als vereinfachtes Volumenmodell: Das Werkstück wird intern als Reihe von Abschnitten entlang seiner Länge gespeichert (Breite, Dicke, Länge je Abschnitt). Jeder Schlag verändert die Abschnitte nach einfachen Regeln (Ausrecken: Dicke runter, Länge rauf; Stauchen: umgekehrt).
-- <strong>Sollform</strong> aus dem Rezept: dieselbe Abschnitt-Darstellung. Der Unterschied zwischen Ist und Soll ergibt die <strong>Formgenauigkeit</strong>.
-- <strong>Spannungen und Fehler:</strong> Kalte Schläge erzeugen Risse, Überhitzung erzeugt Verbrennung.
-- <strong>Härte und Zähigkeit</strong> nach Abschrecken und Anlassen.</p>
-<p><strong>Darstellung:</strong> Das sichtbare Modell folgt den Abschnitten (Verformung über ein Mesh mit Knochen entlang der Länge oder über Morph-Ziele). Die Glühfarbe kommt aus der Temperatur pro Abschnitt im Material (Farbverlauf nach Temperatur, wie Schwarzkörperstrahlung).</p>
-<p><strong>Abkühlung:</strong> Einfaches physikalisches Modell (Wärmeabgabe nach Oberfläche, Wärmeleitung zwischen Abschnitten, schneller in Wasser). Genug für Glaubwürdigkeit, ohne echte Simulation.</p>
-<p><strong>Qualität</strong> = gewichtete Summe aus Formgenauigkeit, Hitzeführung, Fehlern, Härte/Zähigkeit, Montage, Materialqualität.</p>
-<p><strong>Tests:</strong> Automatische Tests für jede Regel (ein Schlag bei Gelbglut auf die Fläche verlängert das Werkstück um X; ein Schlag bei Schwarz erzeugt einen Riss mit Wahrscheinlichkeit Y).</p>
+<h2 id="die-glutesse-kern-in-c">Die Glutesse (Kern, in C++)</h2>
+<p><strong>Brand (Funktion <code>UGlutesse::Brennen</code>):</strong>
+- Eingabe: Metall (Art, Menge), Brennstoff, optionaler Zusatz.
+- Schritt 1: <strong>Art</strong> zufällig aus dem Vorrat des Metalls (Datentabelle <code>Vorrat</code>, gleich gewichtet oder mit Gewichten).
+- Schritt 2: <strong>Qualität</strong> zufällig nach der Glückstabelle (Datentabelle <code>Glueck</code>). Ohne Erzseele wird „Legendär“ zu „Meisterhaft“.
+- Schritt 3: <strong>Zusatzeigenschaft</strong> zufällig, nur bei Fein und besser, aus der Liste des Zusatzes.
+- Schritt 4: Grundwerte aus Material × Art, dann Qualitätsaufschlag.
+- Zufall über einen <strong>guten Zufallsgenerator</strong>; im Mehrspieler ausschließlich auf dem Server.</p>
+<p><strong>Enthüllung (Blueprint):</strong> Zeitleiste mit Lichtfarbe durch die Ofenritzen, Partikeln, Klang und Kamerafahrt; die Farbe steht erst am Ende fest (vorher flackert sie durch die Stufen).</p>
+<p><strong>Tests:</strong> 100 000 Brände im automatischen Test: Die Verteilung muss die Tabelle treffen (±0,3 %). Einschmelzen gibt genau 30 % zurück. Reparatur gelingt immer.</p>
 <h2 id="figuren-und-animation">Figuren und Animation</h2>
 <ul>
 <li><strong>Figuren:</strong> Modulare Figur (Kopf, Körper, Hände, Kleidung, Rüstung als austauschbare Teile). Grundlage aus frei nutzbaren Quellen (z. B. MetaHuman mit seinen Lizenzbedingungen oder freie Modelle) – <strong>Lizenz vor Verwendung prüfen</strong>.</li>
 <li><strong>Bewegung:</strong> Motion Matching (Unreal wählt aus vielen Bewegungsclips den passenden und blendet weich). Freie Animationspakete von Epic als Grundlage, wenn die Lizenz die Nutzung im eigenen Spiel erlaubt.</li>
-<li><strong>Hände beim Schmieden:</strong> Control Rig mit inverser Kinematik: Die Hände greifen Hammer und Zange an den richtigen Stellen, egal wie das Werkstück liegt.</li>
+<li><strong>Hände an der Glutesse:</strong> Control Rig: Die Hände greifen Ofentür und Blasebalg an den richtigen Stellen.</li>
 <li><strong>Physikalische Reaktion:</strong> Bei Treffern reagiert der Körper leicht (Physical Animation), ohne die Steuerung zu verlieren. Bei Tod: Ragdoll mit Dämpfung.</li>
 <li><strong>Werkzeuge und Gegenstände:</strong> Fallen lassen, umstoßen, Stapel – über die Chaos-Physik.</li>
 </ul>

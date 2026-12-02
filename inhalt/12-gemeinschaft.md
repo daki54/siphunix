@@ -8,7 +8,7 @@ gruppe: Spielsysteme
 
 ## Grundsatz
 
-Ein MMORPG lebt von Menschen. Siphunix gibt Spielern **Gründe, einander zu brauchen** (Spezialisierung, Lehrlinge, Zuschläger, Transport) und **Orte, an denen sie sich treffen** (Gasthaus, Zunfthaus, Markt, Werkstätten).
+Ein MMORPG lebt von Menschen. Siphunix gibt Spielern **Gründe, einander zu brauchen** (Spezialisierung beim Sammeln, Lehrlinge, Handel mit Glücksfunden, Transport) und **Orte, an denen sie sich treffen** (Gasthaus, Zunfthaus, Markt, Werkstätten).
 
 ## Gilden
 
@@ -51,7 +51,7 @@ Zünfte sind keine Spielergilden, sondern die **NPC-Struktur des Handwerks** (Te
 - Bis zu **5 Spieler** pro Gruppe.
 - Gemeinsame Gegnerbeute wird fair verteilt (Reihum oder Würfeln, einstellbar).
 - Gruppenmitglieder sehen sich auf der Karte.
-- **Arbeitsgruppen:** Eine Gruppe kann gemeinsam an einer Werkstatt arbeiten (Rennofen bedienen, Zuschläger-Schmieden).
+- **Arbeitsgruppen:** Eine Gruppe kann gemeinsam Material sammeln, den Rennofen bedienen und bei den Enthüllungen der anderen zuschauen.
 
 ## Chat und Kommunikation
 
@@ -121,7 +121,7 @@ Der Fortschritt ist **für alle sichtbar** (im Spiel am Projektort und auf der W
 
 - Eigene Werkstatt in Esseldorf (Alte Dorfesse) mit Ausbau von 4 Stationen.
 - Gilde als **Vorschau**: Gildenhalle im Dorf, NPC-Gilde „Der Esselbund“ mit Aufträgen (keine Spielergilde in der Demo).
-- Mehrspieler-Prototyp: 2–4 Spieler im selben Dorf, Sprechen-Chat, gemeinsam in der Werkstatt, Zuschläger wenn möglich.
+- Mehrspieler-Prototyp: 2–4 Spieler im selben Dorf, Sprechen-Chat, gemeinsam in der Werkstatt, Enthüllungen mitsehen, Gegenstände tauschen.
 
 ## Entscheidungen
 

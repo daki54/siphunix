@@ -4,13 +4,13 @@ import urllib.parse
 
 B = {
  "Blacksmith_working.jpg": ("Jeff Kubina", "Schmied bei der Arbeit am glühenden Eisen"),
- "Blacksmith's_fire_(30148481152).jpg": ("David Whelan", "Kohlefeuer in der Esse, bereit zum Schmieden"),
+ "Blacksmith's_fire_(30148481152).jpg": ("David Whelan", "Glut im Ofen – Stimmung für die Glutesse"),
  "Blacksmith_hammering_iron_(29901113240).jpg": ("David Whelan", "Hammerschlag auf heißes Eisen"),
  "Blacksmith_at_work02.jpg": ("Fir0002", "Glühender Ring auf dem Amboss"),
  "Red_hot_iron_is_forged_with_hammer_and_anvil.jpg": ("Hi-Res Images of Chemical Elements", "Rotglühendes Eisen unter dem Hammer"),
- "Blacksmith_J1.jpg": ("Jamain", "Blasebalg am Feuer, Mittelalterfest in Vaulx (Belgien)"),
- "Tempering_colors_in_steel.jpg": ("Zaereth", "Anlauffarben auf Stahl – Vorbild für das Anlassen"),
- "DamaszenerKlinge.JPG": ("Ralf Pfeifer", "Damaszener Klinge – Vorbild für Damast"),
+ "Blacksmith_J1.jpg": ("Jamain", "Blasebalg am Feuer – so wird die Glutesse entfacht"),
+ "Tempering_colors_in_steel.jpg": ("Zaereth", "Farbspiel auf Stahl – Vorbild für die Lichtfarben der Enthüllung"),
+ "DamaszenerKlinge.JPG": ("Ralf Pfeifer", "Damaszener Klinge – so könnte eine Legende aussehen"),
  "Iron_bloom.jpg": ("Morgan Riley", "Frische Luppe aus dem Rennofen"),
  "Meiler_10.JPG": ("EPei", "Kohlenmeiler mit Tonschicht – Vorbild für die Köhlerei"),
  "Bas_fourneau.png": ("Georgius Agricola, De re metallica (1556), gemeinfrei", "Eisenverhüttung im Mittelalter"),

@@ -39,7 +39,7 @@ Jeder Angriff, jeder Block und jeder Ausweichschritt kostet Ausdauer. Leere Ausd
 | **Armbrust** | Durchschlag | Langsames Nachladen | Bolzen vom Schmied |
 | **Schild** | Blocken | Gewicht | Schildstoß |
 
-**Die Waffe, wie sie geschmiedet wurde, zählt:** Länge, Gewicht, Balance und Härte aus dem Schmieden wirken direkt auf Tempo, Reichweite, Schaden und Haltbarkeit. Ein kopflastiges Schwert schlägt härter, aber langsamer. Ein hartes Schwert bleibt scharf, kann aber bei harten Paraden splittern.
+**Was die Glutesse geschenkt hat, zählt:** Material, Qualität und Zusatzeigenschaften wirken direkt auf Schaden, Tempo und Haltbarkeit. Eine meisterhafte Bronzeaxt kann besser sein als ein grobes Stahlschwert.
 
 ## Schadensarten und Rüstung
 

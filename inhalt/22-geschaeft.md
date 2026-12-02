@@ -74,7 +74,7 @@ Spätere mögliche Kosten (nur mit Zustimmung): Steam-Gebühr (100 USD), Server 
 ## Marketing (kostenlos)
 
 1. **Website** (GitHub Pages, dieses Dokument) mit Entwicklungstagebuch.
-2. **Kurze Videos** (15–30 Sekunden) vom Schmieden: Funken, Glühfarben, Abschrecken. Schmieden sieht auf Video gut aus. Für TikTok, YouTube Shorts, Instagram, Reddit.
+2. **Kurze Videos** (15–30 Sekunden) von Enthüllungen an der Glutesse: Wer zieht eine Legende? Glücksmomente funktionieren auf Video sehr gut. Für TikTok, YouTube Shorts, Instagram, Reddit.
 3. **Wöchentliches Entwicklungsupdate** auf der Website und in sozialen Netzen.
 4. **Reddit:** Unterforen für Indie-Spiele und Unreal (Regeln jedes Forums beachten, kein Spam).
 5. **Discord-Server** für Tester und Fans (kostenlos).

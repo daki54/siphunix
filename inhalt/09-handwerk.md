@@ -1,234 +1,124 @@
 ---
-titel: Handwerk und Schmieden
-kurz: Das Herz des Spiels. Vom Erz zur Klinge, jeder Schritt als eigenes Spiel, mit echten Schmiedetechniken.
+titel: Die Glutesse – Schmieden mit Glück
+kurz: Kein Schmiede-Minispiel mehr. Man geht nach Hause, legt Materialien in den magischen Schmiedeofen, und reines Glück entscheidet, was herauskommt.
 gruppe: Spielsysteme
 ---
 
-# Handwerk und Schmieden
+# Die Glutesse – Schmieden mit Glück
 
-Dieses Kapitel ist das wichtigste des ganzen Dokuments. Wenn das Schmieden sich nicht gut anfühlt, rettet nichts anderes das Spiel. Deshalb ist es hier am genauesten beschrieben.
+> **Änderung vom 02.12.2026 (Wunsch des Entwicklers):** Das spielbare Schmieden mit Hammer, Takt, Glühfarben und Anlassen ist **gestrichen**. Stattdessen gibt es die **Glutesse**: einen magischen Schmiedeofen im eigenen Zuhause. Man legt Materialien hinein, und **reines Glück** entscheidet, wie gut das Ergebnis wird. Alle anderen Kapitel sind an diese Änderung angepasst.
 
-<figure><img src="bilder/kette-erz-klinge.svg" alt="Eigene Grafik: Kette vom Erz zur fertigen Klinge"><figcaption>Die Herstellungskette vom Erz zur Klinge (eigene Grafik).</figcaption></figure>
+## Die Idee in einem Satz
 
-## 1. Die Kette: Vom Erz zur Klinge
+**Sammeln draußen, Glück zu Hause.** Der Spieler zieht in die Welt, holt Erz, Kohle, Trophäen und seltene Funde, kommt heim, legt alles in die Glutesse – und erlebt jedes Mal den spannenden Moment, in dem die Ofentür aufgeht.
 
-Jede Waffe in Siphunix entsteht in einer Kette. Jeder Schritt kann von einem anderen Spieler gemacht werden. So entsteht Handel ganz natürlich.
+## Warum das gut passt
 
-1. **Erz gewinnen** (Bergbau): Raseneisenerz stechen oder Erz in der Zeche abbauen.
-2. **Brennstoff herstellen** (Köhlerei): Holz schlagen, im Meiler zu Holzkohle brennen.
-3. **Verhütten** (Verhüttung): Erz und Kohle im Rennofen zu einer **Luppe** schmelzen. Die Luppe ist ein schwammiger Klumpen Eisen mit Schlacke.
-4. **Luppe ausschmieden** (Schmieden): Die Schlacke herausschlagen, das Eisen verdichten. Ergebnis: ein **Barren** (Stab).
-5. **Formen** (Schmieden): Den Barren zur gewünschten Form schmieden.
-6. **Härten und Anlassen** (Schmieden): Abschrecken für Härte, Anlassen gegen Sprödigkeit.
-7. **Schleifen und Polieren** (Schleifen): Schneide herstellen.
-8. **Griff und Montage** (Holz, Leder): Griff, Parierstange, Knauf, Wicklung.
-9. **Prüfen und Zeichnen**: Qualität bestimmen, Schmiedezeichen einschlagen.
+- **Es passt zur Lore.** Die Glut ist das Schöpfungsfeuer des Ersten Schmieds. Eine Glutesse ist ein Stück dieser Kraft im eigenen Haus. Ommar schmiedet mit – und Ommar ist launisch.
+- **Es ist schnell zu lernen.** Niemand muss erst eine Technik üben. Jeder kann ab der ersten Minute herstellen.
+- **Der Moment der Enthüllung macht Spaß.** Wie beim Öffnen einer Schatztruhe: Licht, Funken, Klang – und dann steht da vielleicht ein Meisterstück.
+- **Es spart viel Entwicklungszeit.** Das Schmiede-Minispiel war der teuerste und riskanteste Teil der Demo. Die Glutesse ist in wenigen Tagen gebaut. So bleibt mehr Zeit für Welt, Geschichte und Kampf.
 
-Ein Spieler kann **alles allein** machen, wird aber langsamer und schlechter sein als ein Team aus Spezialisten. Für die Demo machen alle Schritte Sinn allein; die Teilung kommt mit dem Mehrspieler.
+## Ablauf
 
-## 2. Die Werkstatt
+1. **Nach Hause gehen.** Die Glutesse steht in der eigenen Werkstatt (siehe Kapitel Gemeinschaft). Unterwegs kann man nicht herstellen.
+2. **Materialien einlegen.** Die Glutesse hat **Fächer**:
+   - **Metall** (Pflicht): Raseneisen, Eisenbarren, Bergeisen, Kupfer, Bronze, Silber, Nordstahl, Feuererz, Sternenerz.
+   - **Brennstoff** (Pflicht): Holzkohle, Torf oder Glutasche.
+   - **Zusatz** (freiwillig): Trophäen (Wolfszahn, Trollknochen, Rostkern), Edelsteine, Leder, Holz – oder eine **Erzseele**.
+3. **Tür schließen, Glut entfachen.** Ein Griff am Blasebalg, der Ofen beginnt zu brummen. Die Runen am Ofen leuchten auf.
+4. **Warten.** 5–8 Sekunden Spannung: Das Licht durch die Ritzen wechselt die Farbe, Funken steigen aus dem Schornstein. **Die Farbe verrät, wie gut es wird** – erst ganz am Ende.
+5. **Die Tür springt auf.** Das Ergebnis schwebt kurz im Licht und landet auf dem Amboss davor.
 
-Eine Werkstatt besteht aus **Stationen**. Jede Station hat Ausbaustufen.
+## Was bestimmt das Ergebnis?
 
-| Station | Wofür | Ausbaustufen (Beispiele) |
+| Was | Wer entscheidet | Erklärung |
 |---|---|---|
-| **Esse** | Metall erhitzen | Lehmesse → Steinesse → Esse mit Rauchfang → Glutesse (mit Erzseele) |
-| **Blasebalg** | Luft für mehr Hitze | Handbalg → Tretbalg → Doppelbalg → Wasserbalg (an der Mühle) |
-| **Amboss** | Schmieden | Steinblock → Eisenamboss → Stahlamboss mit Horn und Loch → Meisteramboss |
-| **Löschtrog** | Abschrecken | Wassereimer → Holztrog → Steintrog → Öl- und Salzbäder |
-| **Schleifstein** | Schärfen | Handstein → Tretschleifstein → Wasserschleifrad |
-| **Werkbank** | Griffe, Montage | Brett → Werkbank mit Schraubstock → Feinwerkbank |
-| **Rennofen** | Verhütten | Lehmofen → Großer Rennofen → (später) Hochofen |
-| **Lager** | Material | Kisten → Regale → Gewölbe |
+| **Art des Gegenstands** (Schwert, Axt, Helm, Werkzeug …) | **Glück**, aus dem Vorrat des Metalls | Jedes Metall hat einen Vorrat möglicher Gegenstände. Eisen kann Schwert, Axt, Hammer, Speer, Helm, Kettenhemd oder Werkzeug werden. |
+| **Material und Grundwerte** | **Die Materialien** | Aus Bergeisen wird ein Bergeisen-Schwert, aus Silber ein Silber-Schwert. Besseres Metall = bessere Grundwerte. |
+| **Qualität** (Grob bis Legendär) | **Reines Glück** | Feste Wahrscheinlichkeiten, für alle gleich. Kein Können, kein Rang, keine Fertigkeit verändert sie. |
+| **Zusatzeigenschaften** | **Glück**, aus dem Zusatz | Ein Wolfszahn kann eine „Jäger“-Eigenschaft geben, ein Rostkern „Rostbann“. Ob sie kommt, ist Glück. |
+| **Name** | Nur bei Legendär: der Spieler | Legendäre Stücke darf man benennen. |
 
-**Werkzeuge** sind eigene Gegenstände: Hämmer (leicht, mittel, schwer, Setzhammer), Zangen (flach, rund, Wolfsmaul), Durchschläge, Gesenke, Feilen. Bessere Werkzeuge machen bestimmte Schritte leichter. **Werkzeuge kann man nur von Schmieden bekommen.** Schmiede brauchen also andere Schmiede.
+**Wichtig:** Weil das Metall die Grundwerte bestimmt, bleibt **Sammeln und Erkunden** sinnvoll. Wer Silber aus der Tiefe holt, bekommt bessere Grundwerte – aber ob es ein Meisterstück wird, entscheidet allein das Glück.
 
-## 3. Das Schmieden als Spiel
+## Die Glückstabelle (Entwurf)
 
-Der Spieler sieht die Arbeit aus der Ego-Sicht oder einer nahen Schulterkamera. Die Hände sind sichtbar. Hammer in der rechten, Zange in der linken Hand. Jede Phase ist ein eigenes kleines Geschicklichkeitsspiel. Alle Phasen haben **eine gemeinsame Regel**: **Die Hitze des Metalls zählt immer.**
-
-### 3.1 Hitze und Glühfarben
-
-<figure><img src="bilder/farben.svg" alt="Eigene Grafik: Glühfarben und Anlauffarben mit Temperaturen"><figcaption>Glühfarben und Anlauffarben (eigene Grafik, Farben angenähert).</figcaption></figure>
-
-Metall hat eine Temperatur. Man sieht sie **an der Farbe** (wie in echt), nicht an einer Zahl. Eine kleine Hilfsanzeige lässt sich in den Einstellungen einschalten.
-
-| Farbe | Temperatur (ca.) | Wofür |
-|---|---|---|
-| Keine Farbe, schwarz | unter 500 °C | Zu kalt zum Schmieden. Schlagen = Risse. |
-| Dunkelrot | 600–700 °C | Nur leichtes Richten, Feinarbeit |
-| Kirschrot | 750–850 °C | **Härtetemperatur** (Abschrecken) |
-| Orange | 900–1000 °C | Gutes Schmieden |
-| Gelb | 1050–1150 °C | Bestes Schmieden, schnelle Formung |
-| Weiß, funkensprühend | 1200–1300 °C | **Feuerschweißen** („Schneeballhitze“). Zu lange = Metall verbrennt |
-
-**Hitze im Spiel:**
-- Metall in die Esse legen. Mit dem Blasebalg Luft geben. **Mehr Luft = schneller heiß, aber mehr Kohleverbrauch.**
-- Die Esse hat **Zonen**: In der Mitte am heißesten, am Rand kühler. Wo man das Stück hinlegt, zählt.
-- Metall kühlt am Amboss ab. Jeder Schlag nimmt etwas Hitze. **Ein Stück hat also immer nur einige Sekunden Arbeitszeit**, dann muss es zurück ins Feuer. Das erzeugt den echten Rhythmus der Schmiedearbeit: Feuer, Amboss, Feuer, Amboss.
-- **Zu heiß** (Funken, weiße Farbe außerhalb des Feuerschweißens): Metall verbrennt, wird spröde, verliert Masse. Ein Fehler, den man sieht und hört.
-
-### 3.2 Schmiedetechniken
-
-Echte Schmiede kennen eine Handvoll Grundtechniken. Siphunix übersetzt jede in eine Bewegung:
-
-| Technik | Was sie in echt ist | Wie sie im Spiel geht |
-|---|---|---|
-| **Ausrecken** | Metall länger und dünner machen | Schläge auf die Fläche, Stück zwischen den Schlägen drehen (90°) |
-| **Stauchen** | Metall kürzer und dicker machen | Schlag auf das Stirnende, Stück senkrecht halten. Schwer: kippt leicht. |
-| **Breiten** | Metall breiter machen | Schläge mit der Hammerfinne quer |
-| **Biegen** | Über das Horn des Ambosses | Stück am Horn halten, Schläge seitlich |
-| **Lochen** | Loch einschlagen (z. B. für Axtstiel) | Durchschlag ansetzen, mit Hammer treiben |
-| **Spalten** | Mit dem Schrotmeißel trennen | Meißel ansetzen, kräftiger Schlag |
-| **Feuerschweißen** | Zwei Stücke bei Weißglut verbinden | Beide Stücke weißglühend, Flussmittel (Sand) streuen, schnell aufeinander und schlagen. Schwer und riskant. |
-| **Verdrehen (Tordieren)** | Für Zierde und Griffe | Im Schraubstock festhalten, mit Zange drehen |
-
-### 3.3 Der Schlag: Rhythmus, Ziel, Kraft
-
-Jeder Hammerschlag hat **drei Teile**:
-
-1. **Ziel:** Wohin man schlägt. Auf dem glühenden Stück zeigt eine dezente Markierung die **Sollform** (eine schwache Linie, wie das fertige Stück aussehen soll). Man schlägt dort, wo das Metall noch über die Sollform hinausgeht.
-2. **Kraft:** Wie stark. Maus gedrückt halten = ausholen. Loslassen = schlagen. Kurz = leichter Schlag, lang = schwerer Schlag. Zu schwer auf dünnem Metall = Delle, Riss.
-3. **Takt:** Echte Schmiede arbeiten in einem gleichmäßigen Rhythmus. Ein leises Grundgeräusch (der Atem des Blasebalgs, das Knistern der Kohle) gibt einen Takt vor. **Schläge im Takt sind genauer und kosten weniger Ausdauer.** Eine Serie von Schlägen im Takt baut eine **Glutserie** auf: Funken werden größer, Klang voller, Arbeit schneller. Ein Fehlschlag bricht die Serie.
-
-Der Takt ist **nicht** ein Rhythmusspiel mit Noten von oben. Er ist ein Gefühl, wie bei echter Arbeit. Für Spieler, die Hilfe wollen, gibt es eine einblendbare Taktanzeige.
-
-**Zwei Hämmer, ein Takt:** Im Mehrspieler kann ein zweiter Spieler als **Zuschläger** mit dem schweren Vorschlaghammer helfen (wie früher in echten Schmieden). Der Meister schlägt leicht an, wo der Zuschläger hinschlagen soll. Beide im Takt = sehr schnelle, gute Arbeit. Das ist eines der besten Mehrspieler-Erlebnisse des Spiels und kommt im Prototyp der Demo vor, wenn es die Zeit erlaubt.
-
-### 3.4 Härten (Abschrecken)
-
-- Das fertig geformte Stück auf **Kirschrot** bringen (gleichmäßig!).
-- In den Löschtrog tauchen. **Senkrecht und zügig**, Schneide voran.
-- Das Medium entscheidet:
-  - **Wasser:** Sehr hart, aber Rissgefahr hoch.
-  - **Öl:** Etwas weicher, sicherer.
-  - **Salzwasser:** Noch härter als Wasser, noch riskanter.
-  - **Eiskristall-Bad** (Frostgrenze, später): Hart und zäh, selten.
-- Im Spiel: Zischen, Dampf, das Metall wird schwarz. Ein Ton verrät Erfolg (dumpfes Zischen) oder einen Riss (ein helles „Ping“).
-
-### 3.5 Anlassen
-
-Nach dem Härten ist Stahl hart, aber spröde. Beim **Anlassen** erwärmt man ihn noch einmal leicht. Echte Schmiede erkennen die richtige Temperatur an den **Anlauffarben** auf der blanken Oberfläche:
-
-| Anlauffarbe | Temperatur (ca.) | Ergebnis | Für |
+| Qualität | Wahrscheinlichkeit | Ofenlicht bei der Enthüllung | Wirkung |
 |---|---|---|---|
-| Hellstrohgelb | 200–220 °C | Sehr hart, wenig zäh | Feilen, Rasiermesser |
-| Dunkelstrohgelb | 230–240 °C | Hart | Messer, Meißel |
-| Braun bis Purpur | 250–270 °C | Ausgewogen | Äxte, Beile |
-| Blau | 280–300 °C | Zäh und federnd | **Schwerter**, Federn |
-| Grau | über 320 °C | Weich | Zu weit |
+| **Grob** | 30 % | Grau, rauchig | Grundwerte, verschleißt schnell |
+| **Brauchbar** | 30 % | Weiß | Grundwerte |
+| **Solide** | 20 % | Grün | +10 % Werte, +25 % Haltbarkeit |
+| **Fein** | 12 % | Blau | +20 % Werte, +50 % Haltbarkeit, 1 Zusatzeigenschaft möglich |
+| **Meisterhaft** | 6 % | Gold, Funkenregen | +30 % Werte, +100 % Haltbarkeit, Zeichen des Besitzers |
+| **Legendär** | 2 % | Glutorange, der Ofen bebt, Glocke | +35 % Werte, besondere Eigenschaft, eigener Name |
 
-Im Spiel hält man das Stück über die Glut und sieht die Farben über die Klinge wandern. **Im richtigen Moment herausnehmen.** Für jede Waffenart gibt es eine ideale Farbe. Das ist einfach zu lernen, schwer zu meistern, und es ist echtes Wissen.
+- **Legendär nur mit Erzseele:** Ohne Erzseele im Ofen fallen die 2 % für Legendär auf Meisterhaft (dann 8 %). Mit Erzseele bleibt die Tabelle wie oben, und die Erzseele wird verbraucht.
+- **Die Tabelle ist im Spiel sichtbar** (an der Glutesse und im Werkbuch). Keine versteckten Wahrscheinlichkeiten.
+- **Kein Totalausfall:** Das schlechteste Ergebnis ist „Grob“. Man verliert nie Material ohne Gegenstand.
 
-### 3.6 Schleifen
+## Was macht man mit schlechten Ergebnissen?
 
-Am Schleifstein: Klinge im richtigen **Winkel** halten (eine Führungslinie zeigt den Zielwinkel) und gleichmäßig über den Stein ziehen. Funkenflug zeigt Druck. Zu viel Druck = Klinge wird heiß und verliert die Härte (Anlauffarbe erscheint, schlecht!).
+- **Benutzen** – auch ein grobes Schwert schneidet.
+- **Verkaufen** an Händler oder andere Spieler.
+- **Einschmelzen** in der Glutesse: Man bekommt **30 % des Metalls** zurück. Das ist eine gewollte **Geldsenke** für die Wirtschaft: Glück kostet Material.
 
-### 3.7 Montage
+## Ausbau der Glutesse
 
-Griffschalen aus Holz, Wicklung aus Leder, Parierstange und Knauf. Ein kleines Puzzle: Teile müssen zueinander passen (Größe, Gewicht). **Ein schwerer Knauf gleicht eine lange Klinge aus** – die Balance wird angezeigt und wirkt auf die Kampfwerte.
+Die Glutesse lässt sich verbessern – **aber nie die Glückstabelle**. Ausbau macht es bequemer und schöner, nicht wahrscheinlicher.
 
-### 3.8 Prüfen und Zeichnen
+| Stufe | Was sich ändert |
+|---|---|
+| 1 – Alte Glutesse | 1 Durchgang, 8 Sekunden |
+| 2 – Geflickte Glutesse | 1 Durchgang, 5 Sekunden, Einschmelzen freigeschaltet |
+| 3 – Runenesse | Bis zu 3 Durchgänge hintereinander („Serienbrand“) |
+| 4 – Meisteresse | Bis zu 5 Durchgänge, eigene Lichtfarben und Funken (Kosmetik) |
+| 5 – Ommars Esse | Besondere Enthüllungs-Animation, Titel „Hüter der Glut“ (nur Kosmetik und Ruhm) |
 
-Am Prüfstein (oder bei einem Prüfer-NPC):
-- **Härte** (Feile kratzt an der Schneide),
-- **Zähigkeit** (Biegeprobe),
-- **Schärfe** (Schnitt durch ein Seil oder Fell),
-- **Balance**.
+## Was es nicht mehr gibt
 
-Ergebnis: eine **Qualitätsstufe** und ein **Gesamtwert**. Ab Meisterrang schlägt man mit einem Punzen sein **Schmiedezeichen** ein.
+- Kein Hammer-Minispiel, kein Takt, keine Glutserie.
+- Keine Glüh- und Anlauffarben als Spielmechanik (sie bleiben als Weltwissen in Büchern und Gesprächen erhalten).
+- Kein Härten, Anlassen, Schleifen und keine Montage als eigene Schritte.
+- Keine Fertigkeiten „Schmieden“ und „Feinschmieden“, die das Ergebnis verbessern.
+- Kein Zuschläger (zwei Spieler am Amboss).
 
-## 4. Qualität
+## Was bleibt
 
-Qualität ergibt sich aus allen Schritten. Jeder Schritt gibt Punkte für Genauigkeit, Hitzeführung und Fehler.
+- **Sammeln:** Bergbau (Zeche), Köhlerei (einfach: Holz in den Meiler, warten), Jagd, Erkunden. Diese Tätigkeiten bleiben einfach und ohne Minispiel.
+- **Verhüttung:** Erz und Kohle in den Rennofen (ebenfalls ohne Minispiel) → Barren. Barren geben bessere Grundwerte als rohes Erz.
+- **Verschleiß und Reparatur:** Gegenstände nutzen sich ab. Reparieren geht an der Glutesse mit etwas Metall (kein Glück dabei – Reparatur gelingt immer).
+- **Erzseelen und legendäre Waffen** mit Namen und Chronik.
+- **Handel:** Weil jedes Ergebnis Glück ist, sind gute Stücke selten und wertvoll. Spieler handeln mit ihren Glücksfunden.
 
-| Stufe | Name | Anteil (ca.) | Wirkung |
-|---|---|---|---|
-| 1 | Grob | Anfänger | Grundwerte, verschleißt schnell |
-| 2 | Brauchbar | häufig | Grundwerte |
-| 3 | Solide | geübt | +10 % Werte, +25 % Haltbarkeit |
-| 4 | Fein | gut | +20 % Werte, +50 % Haltbarkeit |
-| 5 | Meisterhaft | sehr gut | +30 % Werte, +100 % Haltbarkeit, Schmiedezeichen |
-| 6 | Legendär | selten, nur mit Erzseele | +35 % Werte, besondere Eigenschaft, eigener Name |
+## Rezepte?
 
-**Materialqualität** begrenzt das Ergebnis: Aus schlechtem Raseneisen wird höchstens „Solide“. Für „Meisterhaft“ braucht man gutes Material. So bleibt Bergbau wichtig.
+Es gibt **keine Rezepte** mehr, die man lernen muss. Stattdessen sieht man im **Werkbuch**, welche Gegenstände ein Metall hervorbringen kann („Vorrat“). Wer ein neues Stück zum ersten Mal erhält, bekommt einen Eintrag mit Bild. Ziel für Sammler: **das Werkbuch vervollständigen.**
 
-## 5. Materialien und Legierungen
+## Schutz: Glück nur mit Spielmaterial
 
-| Material | Herkunft | Eigenschaft |
-|---|---|---|
-| **Raseneisen** | Esseltal (Sumpfwiesen) | Weich, viel Schlacke, billig |
-| **Bergeisen** | Graukamm, Zeche | Gutes Eisen, Grundlage für Stahl |
-| **Kupfer** | Zeche | Für Bronze, Beschläge, Schmuck |
-| **Zinn** | Zeche | Für Bronze |
-| **Bronze** (Kupfer + Zinn) | Legierung | Glocken, Beschläge, Zierde, rostet nicht |
-| **Stahl** (Eisen + Kohlenstoff) | Durch Aufkohlen in der Esse | Härtbar, Grundlage guter Waffen |
-| **Damast** (Schichtstahl) | Feuerschweißen von hartem und weichem Stahl, falten | Schönes Muster, hart und zäh, sehr schwer zu machen |
-| **Silber** | Graukamm | Schmuck, Glutfokusse, wirkt gegen Rostwesen |
-| **Nordstahl** | Frostgrenze | Sehr zäh, bleibt in Kälte stabil |
-| **Feuererz** | Aschenküste | Hitzefest, für Glutwaffen |
-| **Sternenerz** | Unterglut | Seltenstes Metall, für Legendäres |
+Das Glücksprinzip ist nur fair, wenn es **nie mit echtem Geld** verbunden ist:
+- Materialien, Erzseelen und Durchgänge kann man **nicht für Echtgeld kaufen**.
+- Es gibt **keine bezahlten Zusatz-Durchgänge**, keine Lootboxen.
+- So bleibt es ein Spielmechanismus und kein Glücksspiel um Geld.
 
-**Damast** ist das Meisterthema: Man legt Lagen aus hartem und weichem Stahl aufeinander, schweißt sie im Feuer, faltet und schweißt erneut. Jede Faltung verdoppelt die Lagen. Zu wenige Faltungen = kein Muster, zu viele = das Metall verliert durch Verbrennung Material und bekommt Fehler. **Das ideale Muster entsteht bei einer mittleren Zahl.** Jede Damastklinge hat ein **einzigartiges Muster**, das zufällig aus dem Vorgang entsteht. Kein Damast gleicht dem anderen.
+## Demo-Umfang
 
-## 6. Was man schmieden kann (Rezepte)
-
-Rezepte sind **Formen**, keine Zauberformeln. Man bekommt sie durch Lehrer, Bücher, Aufträge oder eigenes Ausprobieren (siehe Abschnitt 8).
-
-**Werkzeuge:** Nagel, Hufeisen, Messer, Sichel, Spitzhacke, Axt, Hammer, Zange, Meißel, Feile, Schere, Pflugschar.
-**Waffen:** Dolch, Kurzschwert, Langschwert, Anderthalbhänder, Breitschwert, Säbel, Streitaxt, Bartaxt, Streithammer, Kriegshammer, Speer, Hellebarde, Pfeilspitzen, Armbrustbolzen.
-**Rüstung:** Kettenringe und Kettenhemd, Helm (Kalotte, Nasalhelm, Schaller), Platten (Brust, Arme, Beine, Handschuhe), Schildbuckel, Schildrand.
-**Haus und Welt:** Scharniere, Schlösser, Schlüssel, Gitter, Laternen, Kerzenhalter, Ketten, Kessel, Pfannen, Glocken (Bronze), Brückenteile.
-**Glut:** Fokusringe, Stäbe, Amulette (Feinschmieden + Erzseele).
-
-**Die Demo enthält:** Nagel, Hufeisen, Messer, Spitzhacke, Axt, Kurzschwert, Langschwert, Streithammer, Kettenringe, Laterne, Scharnier, Schloss. Das sind 12 Rezepte. Davon sind **drei Waffen** (Kurzschwert, Langschwert, Streithammer) der Hauptfokus.
-
-## 7. Verschleiß und Reparatur
-
-- Jeder Gegenstand hat **Haltbarkeit**. Benutzen senkt sie.
-- Bei 0 % ist er **beschädigt**, nicht zerstört: Er wirkt schwächer, bis er repariert ist.
-- **Reparatur** kann nur ein Spieler mit passender Fertigkeit machen (oder ein teurer NPC in der Stadt).
-- **Jede Reparatur senkt die Höchsthaltbarkeit ein wenig.** Nach vielen Reparaturen ist ein Stück „müde“ und muss ersetzt oder neu geschmiedet werden.
-- **Pflege:** Ölen und Schleifen nach Gebrauch verlangsamt den Verschleiß („Mor nimmt, was niemand pflegt“).
-
-So bleibt immer Arbeit für Schmiede, und alte Gegenstände verschwinden langsam aus der Wirtschaft.
-
-## 8. Entdecken statt nur Lernen
-
-Manche Rezepte bekommt man nicht beim Lehrer, sondern durch **Ausprobieren**: Wer zum Beispiel beim Anlassen bei einer bestimmten Farbe herausnimmt und das Stück in Salzwasser härtet, entdeckt vielleicht eine neue Eigenschaft. Entdeckungen werden im **Werkbuch** des Spielers notiert. Wer etwas als Erster auf dem Server entdeckt, wird in der **Zunftchronik** genannt.
-
-## 9. Erzseelen und beseelte Waffen
-
-- **Erzseelen** sind seltene Erzbrocken mit innerer Glut.
-- Man verarbeitet sie in einem besonderen Schritt: Die Erzseele muss beim Feuerschweißen in die Klinge eingebracht werden, ohne zu „verlöschen“ (ein schwieriges Hitze-Minispiel).
-- Gelingt es, bekommt die Waffe eine **Seeleneigenschaft** (zufällig aus einer Liste, je nach Region der Erzseele) und kann **legendär** werden. Der Spieler gibt ihr einen Namen.
-- Beispiele für Eigenschaften: *Warm* (schützt vor Kälte), *Wachsam* (leuchtet schwach, wenn Feinde nahe sind), *Treu* (verliert langsamer Haltbarkeit), *Rostbann* (stärker gegen Rostwesen), *Funkenflug* (Treffer erzeugen Funken, die kurz blenden).
-- **Die Waffe merkt sich ihre Geschichte:** Wer sie trug, welche großen Gegner sie besiegte. Man kann diese Chronik lesen.
-
-## 10. Andere Handwerke kurz
-
-- **Köhlerei:** Holz aufschichten, mit Erde abdecken, zünden, Luftlöcher öffnen und schließen. Zu viel Luft = Asche, zu wenig = kein Brand. Dauert echte Minuten (Hintergrundprozess).
-- **Verhüttung:** Rennofen mit Erz und Kohle in Schichten füllen, Blasebalg betreiben, Temperatur halten, nach einer Weile Ofen aufbrechen und die Luppe herausziehen. Gemeinschaftsarbeit: Mehrere Spieler können gleichzeitig blasen und füllen.
-- **Holzarbeit:** Schnitzen und Sägen als einfache Zieh-Bewegungen.
-- **Lederarbeit:** Schneiden nach Schablone, Nähen als Takt.
-- **Kräuterkunde:** Mörser und Kessel, Mischverhältnisse.
-
-Diese Handwerke sind **einfacher** als das Schmieden. Sie sollen Spaß machen, aber das Schmieden bleibt der Höhepunkt.
-
-## 11. Barrierefreiheit beim Schmieden
-
-- Hilfsanzeigen (Temperatur als Zahl, Taktanzeige, Sollform deutlicher) einzeln zuschaltbar.
-- Farbenblind-Modus für Glüh- und Anlauffarben (zusätzlich Muster/Zahlen).
-- Schwierigkeit „Gemütlich“: breitere Fenster, langsameres Abkühlen. Ergebnisse sind dann höchstens „Fein“, damit der Markt fair bleibt.
+- Glutesse Stufe 1–3 in der eigenen Werkstatt in Esseldorf.
+- Metalle: Raseneisen, Eisenbarren, Kupfer, Bronze.
+- Vorrat: Messer, Kurzschwert, Langschwert, Streithammer, Axt, Spitzhacke, Helm, Kettenhemd, Laterne, Hufeisen.
+- Zusätze: Wolfszahn, Rostkern, Erzseele (1, aus der Geschichte).
+- Glückstabelle, Einschmelzen, Reparatur, Werkbuch-Sammlung.
 
 ## Entscheidungen
 
-- Schmieden ist ein mehrteiliges Geschicklichkeitsspiel mit Hitze, Ziel, Kraft und Takt.
-- Glüh- und Anlauffarben wie in echt als Hauptanzeige.
-- Verschleiß mit abnehmender Höchsthaltbarkeit hält die Wirtschaft lebendig.
-- Demo: 12 Rezepte, drei Waffen als Fokus.
+- Schmiede-Minispiel gestrichen, ersetzt durch die Glutesse mit reinem Glück.
+- Material bestimmt Grundwerte und Art-Vorrat, Glück bestimmt Art und Qualität.
+- Wahrscheinlichkeiten sind fest, für alle gleich und sichtbar.
+- Kein Echtgeld in der Nähe des Glücks.
 
 ## Offene Fragen
 
-1. Soll das Feuerschweißen (und damit Damast) schon in der Demo spielbar sein, oder als Ausblick?
-2. Soll der Zuschläger (zwei Spieler an einem Amboss) im Mehrspieler-Prototyp der Demo vorkommen?
+1. Passen die Wahrscheinlichkeiten (2 % Legendär, 6 % Meisterhaft), oder soll es seltener bzw. häufiger etwas Gutes geben?
+2. Soll es einen kleinen Trost geben, z. B. nach 30 Durchgängen ohne Meisterstück eines garantiert? (Vorschlag: nein – du wolltest reines Glück.)
+3. Soll die Art des Gegenstands auch Glück sein (wie jetzt), oder soll man wenigstens „Waffe“, „Rüstung“ oder „Werkzeug“ wählen dürfen?

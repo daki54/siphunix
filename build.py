@@ -80,7 +80,7 @@ def seitenleiste(kapitel, aktiv):
 def kopfzeile():
     return ('<header class="top"><a class="logo" href="index.html">SIPHUNIX</a>'
             '<nav class="topnav"><a href="lore.html">Lore</a><a href="regionen.html">Welt</a>'
-            '<a href="handwerk.html">Schmieden</a><a href="demo-plan.html">Demo-Plan</a><a href="galerie.html">Galerie</a>'
+            '<a href="handwerk.html">Glutesse</a><a href="demo-plan.html">Demo-Plan</a><a href="galerie.html">Galerie</a>'
             '<a href="offene-fragen.html" class="btn small">Offene Fragen</a></nav>'
             '<button class="menue-knopf" aria-label="Kapitel anzeigen" onclick="document.body.classList.toggle(\'menue-offen\')">☰</button>'
             '</header>')
@@ -215,9 +215,9 @@ def startseite(kapitel, gesamt):
 <section class="band saeulen reveal">
   <h2>Die fünf Säulen</h2>
   <div class="cols">
-    <article><h3>Handwerk</h3><p>Schmieden als echtes Geschicklichkeitsspiel: Glühfarben, Takt, Härten und Anlassen.</p></article>
+    <article><h3>Glück</h3><p>Die Glutesse: Materialien nach Hause bringen, einlegen – und reines Glück entscheidet, ob eine Legende herauskommt.</p></article>
     <article><h3>Welt</h3><p>Die Haldmark erkaltet. Jede Esse, die wieder brennt, wärmt das Land für alle.</p></article>
-    <article><h3>Gemeinschaft</h3><p>Lehrlinge und Meister, Gilden, Zuschläger am selben Amboss.</p></article>
+    <article><h3>Gemeinschaft</h3><p>Gilden, Handel mit Glücksfunden, gemeinsames Staunen bei jeder Legende.</p></article>
     <article><h3>Abenteuer</h3><p>Erz aus der Tiefen Zeche, Rostwesen, die Kalten aus dem Norden.</p></article>
     <article><h3>Ruf</h3><p>Jedes Meisterstück trägt dein Zeichen und erzählt seine Geschichte.</p></article>
   </div>

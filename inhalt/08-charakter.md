@@ -16,8 +16,8 @@ Damit nicht jeder alles meistert, gibt es eine **Obergrenze an Fertigkeitspunkte
 
 | Wert | Wirkt auf | Steigt durch |
 |---|---|---|
-| **Kraft** | Schlagstärke (Hammer, Waffe), Tragelast, schwere Rüstung | Schmieden mit schwerem Hammer, Bergbau, Nahkampf |
-| **Geschick** | Treffgenauigkeit (Rhythmus, Feinarbeit), Ausweichen, Bögen | Feinschmieden, Gravur, Fernkampf |
+| **Kraft** | Schlagstärke, Tragelast, schwere Rüstung | Bergbau, Holzschlag, Nahkampf |
+| **Geschick** | Treffgenauigkeit, Ausweichen, Bögen | Fernkampf, Jagd |
 | **Ausdauer** | Länge der Arbeit ohne Pause, Leben, Kälteschutz | Lange Arbeit, Reisen, Laufen |
 
 Grundwerte steigen **langsam durch Tun**, nicht durch Punkte-Verteilen. Das ist leicht zu verstehen und belohnt Spielen statt Rechnen.
@@ -28,19 +28,18 @@ Fertigkeiten haben Stufen von **0 bis 100**. Sie steigen durch Anwendung. Je hö
 
 **Obergrenze:** Insgesamt **700 Punkte** auf alle Fertigkeiten. Beispiel: Ein Charakter kann 7 Fertigkeiten auf 100 bringen, oder viele auf mittlere Stufen. Wer umlernen will, kann Fertigkeiten bewusst „vergessen“ lassen (sinkt langsam, wenn man es einstellt).
 
-### Handwerk
+### Sammeln und Verarbeiten
 | Fertigkeit | Was sie macht |
 |---|---|
-| **Schmieden** | Waffen, Rüstungen, Werkzeuge aus Eisen und Stahl |
-| **Feinschmieden** | Schmuck, Fokusse für Glutsprecher, Gravuren, Edelmetalle |
-| **Verhüttung** | Aus Erz Metall gewinnen: Rennofen, später Hochofen, Legierungen |
-| **Bergbau** | Erz und Stein abbauen, Adern finden, Stollen sichern |
-| **Köhlerei** | Holzkohle brennen (Meiler), Brennstoffqualität |
-| **Holzarbeit** | Griffe, Schäfte, Bögen, Werkbänke, Karren |
-| **Lederarbeit** | Griffwicklungen, Scheiden, leichte Rüstung, Taschen |
-| **Schneiderei** | Kleidung, Polsterung unter Rüstungen, Wärmeschutz |
-| **Kräuterkunde** | Heiltränke, Härtemittel, Ölpflege für Klingen |
-| **Schleifen** | Klingen schärfen und polieren, Pflege, Reparatur |
+| **Bergbau** | Erz und Stein abbauen, Adern finden, mehr Erz je Schlag |
+| **Köhlerei** | Mehr Holzkohle je Meiler |
+| **Verhüttung** | Mehr Barren je Rennofen, Zugang zu besseren Metallen (Stahl, Silber) |
+| **Holzarbeit** | Holz schlagen, Möbel für die Werkstatt |
+| **Jagd und Gerben** | Felle, Leder, Trophäen als Zusätze für die Glutesse |
+| **Kräuterkunde** | Heiltränke, Pflegeöl gegen Verschleiß |
+| **Glutkunde** | Ausbau der Glutesse (Serienbrand, schnellere Brände, Kosmetik) |
+
+**Wichtig:** Keine Fertigkeit verändert die **Glückstabelle** der Glutesse. Fertigkeiten bringen mehr und bessere Materialien und mehr Bequemlichkeit – das Ergebnis eines Brandes bleibt reines Glück.
 
 ### Abenteuer
 | Fertigkeit | Was sie macht |
@@ -61,13 +60,13 @@ Fertigkeiten haben Stufen von **0 bis 100**. Sie steigen durch Anwendung. Je hö
 
 ## Zunftränge: Lehrling, Geselle, Meister
 
-Neben den Fertigkeitsstufen gibt es **Zunftränge** pro Handwerk. Sie sind nicht nur Zahlen, sondern **Prüfungen**:
+Neben den Fertigkeitsstufen gibt es **Zunftränge**. Sie sind nicht nur Zahlen, sondern **Prüfungen**, und sie zeigen Ansehen – sie verändern nie das Glück:
 
 | Rang | Voraussetzung | Was er freischaltet |
 |---|---|---|
-| **Lehrling** | Start | Grundrezepte, Zunft-Lehrmeister |
-| **Geselle** | Fertigkeit 30 + **Gesellenstück** (eine bestimmte Arbeit in Mindestqualität vor dem Zunftmeister) | Wanderschaft (Aufträge in anderen Regionen), eigene Werkstatt |
-| **Meister** | Fertigkeit 70 + **Meisterstück** (eine Arbeit, die drei andere Meister prüfen; im Spiel NPC-Meister, später auch Spielermeister) | Eigenes Schmiedezeichen auf Waffen, Lehrlinge annehmen, Zunftstimme |
+| **Lehrling** | Start | Glutesse Stufe 1, Zunft-Lehrmeister |
+| **Geselle** | Fertigkeit 30 + **Gesellenstück** (ein Stück in Mindestqualität „Solide“ aus der eigenen Glutesse vorzeigen) | Wanderschaft (Aufträge in anderen Regionen), eigene Werkstatt |
+| **Meister** | Fertigkeit 70 + **Meisterstück** (ein meisterhaftes Stück aus der eigenen Glutesse vorzeigen – mit Glück) | Eigenes Schmiedezeichen auf Waffen, Lehrlinge annehmen, Zunftstimme |
 | **Großmeister** | Fertigkeit 100 + besondere Aufgabe (z. B. eine beseelte Waffe schaffen) | Titel, Zugang zur Unterglut-Schmiede, Name auf der Meistertafel in Kronamboss |
 
 **Die Wanderschaft** ist ein schöner historischer Brauch: Gesellen zogen früher von Ort zu Ort, um zu lernen. Im Spiel bekommen Gesellen Aufträge in fremden Regionen, die nur sie annehmen können. So zieht das Handwerk die Spieler in die Welt.
@@ -86,7 +85,7 @@ Das ist ein **Kernsystem für die Gemeinschaft**: Erfahrene Spieler haben einen 
 | Anzeige | Bedeutung |
 |---|---|
 | **Leben** | Sinkt durch Schaden, Kälte, Verbrennung. Steigt durch Ruhe, Essen, Heilung. |
-| **Ausdauer** | Wird bei Arbeit und Kampf verbraucht. Jeder Hammerschlag kostet etwas. Steigt in Ruhe. Leer = langsam und ungenau. |
+| **Ausdauer** | Wird bei Arbeit und Kampf verbraucht. Jeder Spitzhackenschlag kostet etwas. Steigt in Ruhe. Leer = langsam und ungenau. |
 | **Wärme** | Sinkt in Kälte, steigt am Feuer, mit Kleidung und warmem Essen. Zu niedrig = Ausdauer sinkt schneller. |
 | **Sättigung** | Langsam sinkend. Gut gegessen = Ausdauer erholt sich schneller. Hungrig = Malus, aber nie Tod durch Hunger. |
 
@@ -107,7 +106,7 @@ Es gibt **keine Charakterstufe** (kein „Level 50“). Stärke entsteht aus:
 1. Fertigkeitsstufen
 2. Ausrüstung (vor allem von Spielern gemacht)
 3. Zunftrang und Ansehen
-4. Wissen (Rezepte, Wege, Erzfundstellen)
+4. Wissen (Wege, Erzfundstellen) und Glück
 
 **Warum?** Ohne Stufenzahl gibt es keine harte Trennung zwischen alten und neuen Spielern. Ein neuer Spieler mit guter Ausrüstung von einem Freund kann schon früh mithelfen. Die Gebietsstufen in der Weltkarte sind nur Empfehlungen.
 

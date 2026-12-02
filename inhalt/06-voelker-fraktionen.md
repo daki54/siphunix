@@ -48,7 +48,7 @@ Völker in Siphunix unterscheiden sich vor allem durch **Kultur, Aussehen und Ha
 **Aussehen:** Dunkle Haut mit feinen, glimmenden Linien (wie Risse in abkühlender Lava), die bei starker Gefühlsregung heller leuchten. Haar schwarz oder aschgrau. Kleidung aus hitzefestem Leinen und Lederplatten.
 **Kultur:** Leidenschaftlich, direkt, laut, gastfreundlich. Sie sagen, was sie denken. Bei ihnen zählt Mut mehr als Herkunft. Viele haben die Glut im Blut und sind Glutsprecher.
 **Handwerkstradition:** Hitze. Legierungen, Glas, Feuerkunst. Sie können Metall heißer machen als alle anderen.
-**Kleiner Bonus:** *Glutblut* – das Hitzefenster beim Schmieden ist ein klein wenig breiter (leichter zu treffen).
+**Kleiner Bonus:** *Glutblut* – Brände in der Glutesse dauern ein wenig kürzer (nur Bequemlichkeit, kein besseres Glück).
 **Startort:** Esseldorf (als Reisende; ihre Heimat Glutmund kommt später).
 **Typische Namen:** Kael, Nyra, Odrin, Tesh, Vara, Azun.
 
@@ -130,7 +130,7 @@ Fraktionen sind Gruppen, bei denen der Spieler **Ansehen** sammelt. Ansehen scha
 ## Entscheidungen
 
 - Vier spielbare Völker mit kleinen, ausgewogenen Boni.
-- Demo: zwei Völker spielbar (Vorschlag: Haldmärker und Grubenvolk, weil sie am besten zum Schmieden passen).
+- Demo: zwei Völker spielbar (Vorschlag: Haldmärker und Grubenvolk, weil sie am besten zum Sammeln und zur Werkstatt passen).
 - Sieben Fraktionen, eine davon Gegner.
 
 ## Offene Fragen

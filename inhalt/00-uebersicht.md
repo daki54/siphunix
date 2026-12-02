@@ -16,22 +16,22 @@ gruppe: Grundlagen
 
 **In einer Welt, deren inneres Feuer erlischt, sind die Schmiede die Helden.**
 
-Siphunix ist ein Online-Rollenspiel, in dem nicht der stärkste Krieger die Welt rettet, sondern die Menschen, die Waffen, Werkzeuge, Brücken und Schlösser machen. Jeder Spieler kann kämpfen, aber jede Klinge, jeder Helm und jedes Hufeisen in der Welt stammt aus der Hand eines Spielers. Wer gut schmiedet, wird gebraucht. Wer gebraucht wird, hat Ruf. Und wer Ruf hat, verändert die Welt.
+Siphunix ist ein Online-Rollenspiel, in dem nicht der stärkste Krieger die Welt rettet, sondern die Menschen, die Waffen, Werkzeuge, Brücken und Schlösser machen. Jeder Spieler kann kämpfen, aber jede Klinge, jeder Helm und jedes Hufeisen in der Welt kommt aus der Glutesse eines Spielers. Wer viel sammelt und Glück hat, besitzt seltene Stücke. Wer seltene Stücke hat, wird gebraucht. Und wer gebraucht wird, hat Ruf.
 
 ## Warum dieses Spiel
 
-Die meisten Rollenspiele behandeln Handwerk als Nebenbeschäftigung: ein Menü, ein Balken, ein fertiges Schwert. Spieler, die gern bauen, herstellen und handeln, bekommen selten ein Spiel, das ihre Arbeit ernst nimmt. Siphunix dreht das um:
+In den meisten Rollenspielen ist Herstellen eine trockene Nebenbeschäftigung: ein Menü, ein Balken, immer dasselbe Schwert. Siphunix macht daraus einen Höhepunkt: Jeder Brand in der Glutesse ist spannend, weil niemand weiß, was herauskommt.
 
-- **Handwerk ist spielbar, nicht nur ein Knopf.** Schmieden ist ein eigenes Geschicklichkeitsspiel mit Hitze, Rhythmus und Gefühl. Ein Meisterschmied ist besser, weil er besser spielt, nicht nur weil er länger geklickt hat.
+- **Die Glutesse.** Jeder Spieler hat zu Hause einen magischen Schmiedeofen. Man legt Materialien hinein, und reines Glück entscheidet, ob ein grobes Messer oder eine legendäre Klinge herauskommt. Jeder Brand ist ein kleiner Glücksmoment.
 - **Die Wirtschaft gehört den Spielern.** Händler im Spiel verkaufen nur das Nötigste. Gute Ausrüstung entsteht in Spielerwerkstätten und wird auf Märkten gehandelt.
-- **Gegenstände tragen Namen.** Jedes Meisterstück trägt das Zeichen seines Schmieds. Wer eine berühmte Klinge findet, sieht, wer sie gemacht hat.
+- **Gegenstände tragen Namen.** Jedes Meisterstück trägt das Zeichen dessen, aus dessen Ofen es kam. Legendäre Stücke bekommen einen eigenen Namen.
 - **Gegenstände nutzen sich ab.** Waffen und Rüstungen verschleißen. Dadurch bleibt Arbeit für Schmiede, und die Wirtschaft bleibt lebendig.
 
 ## Die fünf Säulen
 
 | Säule | Frage, die sie beantwortet | Was der Spieler fühlt |
 |---|---|---|
-| **Handwerk** | Wie entsteht etwas Wertvolles? | Stolz auf eigene Arbeit |
+| **Glück** | Wie entsteht etwas Wertvolles? | Spannung und Freude bei jeder Enthüllung |
 | **Welt** | Wo lebe ich, und verändert sie sich? | Neugier, Heimat |
 | **Gemeinschaft** | Mit wem arbeite ich, wem verkaufe ich? | Zugehörigkeit |
 | **Abenteuer** | Woher kommen Erz, Ruhm und Gefahr? | Spannung |
@@ -41,9 +41,9 @@ Die meisten Rollenspiele behandeln Handwerk als Nebenbeschäftigung: ein Menü, 
 
 ## Für wen ist Siphunix?
 
-**Hauptzielgruppe – die Macher.** Spieler, die in anderen Spielen gern bauen, herstellen, handeln und optimieren. Sie spielen abends 1–3 Stunden und am Wochenende länger. Sie wollen sehen, dass ihre Arbeit Spuren hinterlässt.
+**Hauptzielgruppe – die Sammler.** Spieler, die gern sammeln, Beute öffnen, handeln und ihre Sammlung vervollständigen. Sie spielen abends 1–3 Stunden und am Wochenende länger. Sie wollen sehen, dass ihre Arbeit Spuren hinterlässt.
 
-**Zweite Zielgruppe – die Abenteurer.** Spieler, die erkunden und kämpfen wollen. Sie brauchen die Macher, weil sie deren Ausrüstung tragen. Sie liefern im Gegenzug Rohstoffe, Trophäen und Aufträge.
+**Zweite Zielgruppe – die Abenteurer.** Spieler, die erkunden und kämpfen wollen. Sie bringen die Materialien nach Hause und tragen, was die Glutesse schenkt. Sie liefern im Gegenzug Rohstoffe, Trophäen und Aufträge.
 
 **Dritte Zielgruppe – die Gemeinschaftsbauer.** Spieler, die Gilden leiten, Märkte organisieren und Ereignisse planen.
 
@@ -51,7 +51,7 @@ Die meisten Rollenspiele behandeln Handwerk als Nebenbeschäftigung: ein Menü, 
 
 ## Was Siphunix besonders macht (Alleinstellung)
 
-1. **Spielbares Schmieden** mit echten Schmiedetechniken (Ausrecken, Stauchen, Feuerschweißen, Härten, Anlassen), übersetzt in Geschicklichkeitsspiele.
+1. **Die Glutesse:** Sammeln draußen, Glück zu Hause. Die Enthüllung mit Licht, Funken und Klang ist der Herzschlag des Spiels.
 2. **Signatur-System:** Jedes Meisterstück trägt das Zeichen seines Schöpfers und eine kleine Geschichte (wer es trug, welche Kämpfe es überstand).
 3. **Die erkaltende Welt:** Ein weltweiter Zustand, den alle Spieler gemeinsam beeinflussen. Je mehr große Essen wieder brennen, desto wärmer und reicher wird die Welt.
 4. **Werkstatt als Zuhause:** Statt eines leeren Hauses besitzt jeder Spieler eine Werkstatt, die er ausbaut und in der er Kunden empfängt.

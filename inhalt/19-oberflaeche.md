@@ -29,11 +29,7 @@ gruppe: Gestaltung
 | Geld | Nur im Rucksack und beim Handeln | – |
 | Uhrzeit und Wetter | Kleines Symbol am Kompass | Draußen |
 
-**In der Werkstatt** verschwindet fast alles. Stattdessen:
-- Hitze des Werkstücks (optional als Zahl, sonst nur Farbe).
-- Takt-Anzeige (optional).
-- Sollform als feine Linie auf dem Werkstück.
-- Ausdauer, wenn sie sinkt.
+**An der Glutesse** verschwindet fast alles. Stattdessen erscheinen die drei Fächer (Metall, Brennstoff, Zusatz), ein Knopf „Glut entfachen“ und bei Ausbaustufe 3 die Anzahl für den Serienbrand. Nach der Enthüllung: Gegenstandskarte mit Qualität, Werten und Knöpfen „Behalten“, „Einschmelzen“, „Nochmal“.
 
 ## Fenster und Bücher
 
@@ -41,7 +37,7 @@ gruppe: Gestaltung
 |---|---|---|
 | **I** | Rucksack | Gegenstände nach Gewicht, Sortieren, Vergleich mit Ausrüstung |
 | **C** | Charakter | Ausrüstung am Körper, Werte, Fertigkeiten, Titel |
-| **B** | **Werkbuch** | Bekannte Rezepte, Entdeckungen, Notizen zu Materialien, Glüh- und Anlauffarben-Tafel |
+| **B** | **Werkbuch** | Sammlung aller erhaltenen Gegenstände, Vorrat je Metall, Glückstabelle |
 | **J** | Tagebuch | Aufträge (aktiv, erledigt), Geschichte, Figuren, Gerüchte |
 | **M** | Karte | Weltkarte mit Wärmekarte, besuchte Orte, eigene Markierungen |
 | **G** | Gilde | Mitglieder, Kasse, Lager, Aufträge |
@@ -59,7 +55,7 @@ gruppe: Gestaltung
 | Leertaste | Springen / Ausweichen |
 | E | Benutzen, Sprechen, Aufheben |
 | F | Waffe ziehen / wegstecken |
-| Linke Maustaste | Angriff / Hammerschlag |
+| Linke Maustaste | Angriff |
 | Rechte Maustaste | Blocken / Zange (Werkstück drehen) |
 | Mausrad | Werkstück drehen / Kamera-Abstand |
 | Q, E, R | Fähigkeiten (im Kampfmodus) |
@@ -70,11 +66,11 @@ gruppe: Gestaltung
 
 **Alle Tasten sind frei belegbar.** Controller-Unterstützung ist für die Vollversion geplant, nicht für die Demo.
 
-## Werkstatt-Bedienung
+## Glutesse-Bedienung
 
-- Werkstück greift man mit der Zange (rechte Maustaste halten), dreht es mit dem Mausrad, bewegt es zwischen Esse, Amboss und Trog mit einer kurzen automatischen Bewegung (ein Druck auf A/D wechselt die Station).
-- Hammerschlag: linke Maustaste halten (ausholen) und loslassen (schlagen).
-- Blasebalg: Taste S rhythmisch drücken oder gedrückt halten.
+- Materialien per Ziehen aus dem Rucksack in die Fächer oder per Doppelklick.
+- „Glut entfachen“ mit Linksklick oder Leertaste.
+- Während der Enthüllung kann man mit Leertaste überspringen (nach dem ersten Mal).
 
 ## Karte
 
@@ -101,7 +97,7 @@ gruppe: Gestaltung
 ## Barrierefreiheit
 
 - Textgröße der Oberfläche (3 Stufen).
-- Farbenblind-Modi (3 Arten), besonders wichtig für Glüh- und Anlauffarben: zusätzliche Muster und Zahlen.
+- Farbenblind-Modi (3 Arten), besonders wichtig für die Lichtfarben der Enthüllung: zusätzlich Symbol und Name der Qualität.
 - Hoher Kontrast für Oberfläche.
 - Untertitel für alle Laute und wichtigen Geräusche („[Zischen – Riss]“).
 - Bildschirmwackeln, Bewegungsunschärfe und Blitzeffekte abschaltbar.

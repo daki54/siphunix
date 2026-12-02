@@ -24,8 +24,7 @@ Ein echtes MMORPG mit hunderten gleichzeitigen Spielern ist **die schwierigste A
 - Position und Bewegung der Spieler
 - Aussehen und angelegte Ausrüstung
 - Sprechen-Chat (Umkreis)
-- Werkstatt: Ein zweiter Spieler sieht das Werkstück und die Schläge des ersten
-- (Wenn die Zeit reicht) Zuschläger: Zwei Spieler schlagen auf dasselbe Werkstück
+- Werkstatt: Ein zweiter Spieler sieht die Enthüllung an der Glutesse des anderen mit
 
 **Was nicht synchron ist:**
 - Aufträge, Geld, Rucksack (jeder hat seinen eigenen Stand)
@@ -57,13 +56,12 @@ Ein echtes MMORPG mit hunderten gleichzeitigen Spielern ist **die schwierigste A
 - **Relevanz:** Jeder Spieler bekommt nur Daten über Dinge in seiner Nähe.
 - **Ziel:** Spielbar bis 150 ms Ping.
 
-## Schmieden im Mehrspieler
+## Die Glutesse im Mehrspieler
 
-Schmieden ist eine Geschicklichkeitsaufgabe und braucht schnelle Rückmeldung. Lösung:
-- Der Client zeigt Schläge **sofort** (Funken, Klang, Verformung).
-- Er schickt die Eingaben (Zeitpunkt, Position, Kraft) an den Server.
-- Der Server rechnet nach denselben Regeln und bestätigt. Bei Abweichung korrigiert er (selten, weil die Regeln gleich sind).
-- Das Endergebnis (Qualität) kommt **nur** vom Server.
+- Der Zufall wird **nur auf dem Server** gewürfelt. Der Client schickt nur „Brand starten“ mit den eingelegten Materialien.
+- Der Server prüft, ob die Materialien wirklich im Rucksack sind, entfernt sie, würfelt und schickt das Ergebnis.
+- Die Enthüllungs-Animation läuft auf dem Client, das Ergebnis steht aber schon fest. So kann niemand das Glück fälschen.
+- Jeder Brand wird protokolliert (für Support und gegen Betrug).
 
 ## Betrug und Missbrauch
 

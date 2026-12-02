@@ -32,71 +32,63 @@ Sie stellt eine Schale Eintopf hin. „Iss. Dann geh zu ihm. Er wird dich wegsch
 
 ## Minute 6–12: Der alte Meister
 
-Die Alte Dorfesse ist ein dunkler Raum voller Staub. Brann sitzt auf dem Amboss und schnitzt an einem Stück Holz. Seine linke Hand ist aus Stahl und glänzt matt.
+Die Alte Dorfesse ist ein dunkler Raum voller Staub. An der Nordwand steht ein seltsamer Ofen: aus schwarzem Stein, mit Runen in Kupfer, die Tür geformt wie ein offener Mund. Die **Glutesse**. Brann sitzt davor und schnitzt an einem Stück Holz. Seine linke Hand ist aus Stahl und glänzt matt.
 
-„Geh. Hier gibt's nichts.“
+„Geh. Die Esse hört nicht auf jeden.“
 
-Der Spieler bleibt (Antwortmöglichkeiten: „Ich will schmieden lernen.“ / „Hilde schickt mich.“ / „Was ist mit deiner Hand?“). Jede Antwort ärgert ihn auf eine andere Art. Am Ende: „Kannst du überhaupt eine Esse flicken? Nein? Dann lern's. Lehm vom Bach, Kohle von Torvik. Und komm nicht wieder, wenn du's nicht kannst.“
+Der Spieler bleibt (Antwortmöglichkeiten: „Ich will schmieden lernen.“ / „Hilde schickt mich.“ / „Was ist das für ein Ofen?“). Am Ende: „Sie ist gerissen. Lehm vom Bach, Kohle von Torvik. Dann sehen wir, ob sie dich mag.“
 
-Der Spieler holt Lehm (mit den Händen am Bachufer, matschiges Geräusch) und Kohle (Torvik: „Kohle?“ – „Ja.“ – „Gut.“). Er flickt die Esse: Lehm in die Risse drücken, eine einfache Tätigkeit mit der Maus. Die Esse sieht danach sichtbar besser aus.
+Der Spieler holt Lehm und Kohle (Torvik: „Kohle?“ – „Ja.“ – „Gut.“) und streicht die Risse am Ofen zu.
 
 | Gefühl | Prüfung |
 |---|---|
-| Trotz, erste kleine Leistung | Lächeln Tester bei Torviks Einsilbigkeit? |
+| Neugier auf den Ofen | Fragen Tester „Was ist das?“, wenn sie den Ofen sehen? |
 
 ## Minute 12–18: Das erste Feuer
 
-Kohle in die Esse. Zunder. Ein Funke. Der Spieler drückt den Blasebalg, zuerst zu hektisch (die Glut flackert und stirbt fast), dann gleichmäßig. Das Feuer wächst. **Der Raum färbt sich orange.** Schatten tanzen an der Wand. Das Brummen der Esse füllt den Raum.
+Kohle in den Ofen, ein Griff am Blasebalg. Erst passiert nichts. Dann glimmt die erste Rune auf, dann die zweite, dann alle. **Der Raum färbt sich orange.** Ein tiefes Brummen, als würde unter dem Boden jemand atmen.
 
-Brann steht im Tor. Er sagt nichts. Dann: „Hm. Nicht ganz dumm.“
-
-Er wirft dem Spieler einen Eisenstab zu. „Mach einen Nagel. Einen. Nicht zehn schlechte.“
+Brann steht auf. Zum ersten Mal sieht er nicht mürrisch aus, sondern erschrocken. „Zwei Jahre ist sie nicht angegangen. Für mich nicht.“
 
 | Gefühl | Prüfung |
 |---|---|
-| **Wärme, Magie des Feuers, Stolz** | **Der wichtigste Moment.** Sagen Tester spontan etwas wie „schön“ oder „cool“, wenn das Licht wechselt? |
+| **Wärme, Magie, Staunen** | **Der wichtigste Moment.** Sagen Tester spontan etwas wie „schön“ oder „cool“, wenn das Licht wechselt? |
 
-## Minute 18–28: Der Nagel
+## Minute 18–28: Der erste Brand
 
-Der Spieler legt den Stab ins Feuer. Er sieht, wie das Ende von Schwarz zu Dunkelrot, zu Orange, zu Gelb wechselt. Brann: „Gelb. Jetzt.“
+Brann gibt dem Spieler ein Stück Raseneisen. „Rein damit. Was rauskommt, entscheidet Ommar. Nicht du.“
 
-Zange greifen, zum Amboss. Eine feine Linie auf dem glühenden Eisen zeigt die Form des Nagels. Ausholen, schlagen. *Tock.* Funken. Das Eisen wird ein kleines Stück länger. Noch ein Schlag. Drehen. Schlag. Der Rhythmus kommt. *Tock. Tock. Tock.* Die Funken werden größer, der Klang voller.
+Metall ins erste Fach, Kohle ins zweite. Tür zu. Das Licht durch die Ritzen flackert grau, weiß, grün – Herzklopfen – dann springt die Tür auf. Auf dem Amboss liegt ein **Messer**. Grob? Brauchbar? Vielleicht sogar fein. Egal was: Brann nimmt es, dreht es im Licht. „Ommar hat dich nicht ausgelacht. Das ist mehr, als die meisten kriegen.“
 
-Das Eisen wird dunkler. Ein Schlag zu viel: *Ping.* Brann: „Zu kalt. Zurück ins Feuer.“ Der Spieler lernt den Takt der echten Arbeit: Feuer, Amboss, Feuer, Amboss.
-
-Am Ende: Spitze ausrecken, Kopf stauchen, abschneiden. Ein Nagel. Er fällt zischend in den Wassertrog. Brann nimmt ihn, dreht ihn im Licht. Lange Pause.
-
-„Der hält.“
+Am Auftragsbrett hängt ein Zettel von Gerd: vier Hufeisen. Vier Brände, vier Mal Spannung. Gerd zahlt für jedes, für gute mehr.
 
 | Gefühl | Prüfung |
 |---|---|
-| Konzentration, Rhythmus, Stolz über etwas Kleines | Wollen Tester gleich noch einen machen? Wie viele Versuche brauchen sie? (Ziel: 1–3) |
+| Spannung bei jeder Enthüllung, Freude über Glück | Wollen Tester sofort noch einen Brand machen? |
 
-## Minute 28–40: Arbeit, Erz und Feuer
+## Minute 28–40: Erz und Feuer
 
-Am Auftragsbrett hängt ein Zettel von Gerd: vier Hufeisen. Der erste bezahlte Auftrag. Biegen am Horn des Ambosses, Löcher stechen. Gerd zahlt, nickt anerkennend. Zum ersten Mal Geld in der Tasche.
+Brann zeigt das Raseneisenfeld. Gemeinsam bauen sie einen Rennofen aus Lehm, füllen Erz und Kohle hinein und warten. Brann erzählt dabei zum ersten Mal etwas über sich: „Früher hatte ich zwei Lehrlinge. Einer hatte mehr Glück als ich.“ Mehr sagt er nicht.
 
-Brann zeigt dem Spieler das Raseneisenfeld. Gemeinsam bauen sie den Rennofen aus Lehm. Schichten aus Erz und Kohle, dann lange blasen. Brann erzählt dabei zum ersten Mal etwas über sich: „Früher hatte ich zwei Lehrlinge am Blasebalg. Einer war schneller als ich.“ Mehr sagt er nicht.
-
-Der Ofen wird aufgebrochen. Die **Luppe** glüht im Abendlicht, ein schwammiger, funkelnder Klumpen. Der Spieler schmiedet sie zu einem Barren. Schlacke spritzt.
+Aus dem Rennofen kommt eine glühende **Luppe**, daraus werden Eisenbarren. „Barren sind besser als Dreck aus der Wiese. Das Glück bleibt dasselbe. Aber was das Glück dir gibt, ist besser.“
 
 | Gefühl | Prüfung |
 |---|---|
-| Vom Rohstoff zum Werk – „Ich habe das selbst gemacht“ | Verstehen Tester, woher das Eisen kommt? |
+| Vom Rohstoff zum Werk – „Ich habe das selbst geholt“ | Verstehen Tester, warum Barren besser sind als Erz? |
 
-## Minute 40–48: Das Messer und die Farben
+## Minute 40–48: Glück und Asche
 
-Aus dem eigenen Eisen schmiedet der Spieler ein Messer. Zum ersten Mal: **Härten.** Kirschrot ins Wasser, Dampf, Zischen. Dann **Anlassen.** Brann hält die Klinge über die Glut. Die Farben wandern: Strohgelb, Braun, Purpur. „Jetzt.“ Er gibt dem Spieler einen Zettel mit den Farben. Der Zettel kommt ins Werkbuch.
+Mehrere Brände mit Eisenbarren. Ein Kurzschwert in **Gold-Licht** – Meisterhaft! – oder drei grobe Äxte hintereinander. Brann zeigt auf die eingeritzte Tafel an der Ofenwand: die Glückstabelle. „Dreißig von hundert sind Mist. Zwei von hundert sind Legenden. Und die Legenden brauchen eine Seele.“ Er sagt nicht, was er damit meint.
 
-Schleifen am Stein, Funkenstrahl. Griff aus Buchenholz. Das erste eigene Werkzeug, mit Qualitätsstufe.
+Ein misslungenes Stück wandert zurück in den Ofen: **Einschmelzen**. Ein Teil des Eisens kommt zurück.
 
 | Gefühl | Prüfung |
 |---|---|
-| Staunen über echtes Wissen (Farben!) | Erinnern sich Tester nach der Demo an die Anlauffarben? |
+| Verstehen der Regeln, Hoffnung auf das große Glück | Erinnern sich Tester nach der Demo an „2 % Legendär“? |
 
 ## Minute 48–55: Wölfe
 
-Es dämmert. Ulrich, der Nachtwächter, kommt aufgeregt in die Werkstatt: Wölfe am Waldrand, ein Schaf ist weg. Mit Messer, Spitzhacke und einer Fackel geht es in den Wald. Der Himmel ist rosa, dann blau. Zwischen den Bäumen leuchten Augen.
+Es dämmert. Ulrich, der Nachtwächter, kommt aufgeregt in die Werkstatt: Wölfe am Waldrand, ein Schaf ist weg. Mit dem besten Stück aus dem Ofen, einer Spitzhacke und einer Fackel geht es in den Wald. Der Himmel ist rosa, dann blau. Zwischen den Bäumen leuchten Augen.
 
 Der erste Kampf ist hart. Ausdauer reicht nicht, wenn man wild schlägt. Die Fackel hält die Wölfe auf Abstand. Am Ende fliehen sie, als das Leittier fällt. Eine Wunde am Arm. Verbinden.
 
@@ -108,9 +100,9 @@ Auf dem Rückweg: Aus dem dunklen Wald sieht man die warmen Lichter von Esseldor
 
 ## Minute 55–60: Eine richtige Waffe
 
-Zurück in der Werkstatt wartet Brann. Er hat zwei Becher Bier hingestellt. „Wölfe, hm. Mit einem Messer.“ Er schiebt ein vergilbtes Blatt über die Werkbank: das Rezept für ein Kurzschwert.
+Zurück in der Werkstatt wartet Brann. Er hat zwei Becher Bier hingestellt. „Wölfe, hm. Mit einem Messer.“ Er zeigt auf die Wolfszähne in der Tasche des Spielers. „Leg einen davon mit rein. Manchmal merkt sich das Eisen, wovon es geträumt hat.“
 
-„Morgen machst du ein Schwert. Mareth oben in der Zeche hat Ratten. Rostratten. Die brauchen keine Nägel.“
+„Morgen gehst du hoch zu Mareth in die Zeche. Rostratten. Und nimm das Beste mit, was dir der Ofen gibt.“
 
 Ende des ersten Abends. Der Spieler kann im Gasthaus schlafen oder weiterschmieden. Die Hauptgeschichte geht weiter mit der Zeche, dem Langschwert oder Streithammer, den Wasserkammern und der Rostmutter (weitere 30 Minuten).
 
@@ -120,7 +112,7 @@ Ende des ersten Abends. Der Spieler kann im Gasthaus schlafen oder weiterschmied
 
 ## Was die erste Stunde beweisen muss
 
-1. **Schmieden macht Spaß** – auch für Leute, die nie geschmiedet haben.
+1. **Die Glutesse macht süchtig** – jede Enthüllung ist ein kleiner Glücksmoment.
 2. **Die Welt ist schön** – zu jeder Tageszeit.
 3. **Es gibt Menschen, die einem wichtig werden** – Brann vor allem.
 4. **Es gibt ein Geheimnis** – warum hat Brann aufgehört? Wer waren die zwei Lehrlinge?

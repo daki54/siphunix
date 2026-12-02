@@ -14,30 +14,24 @@ Hier landen alle Ideen, auch kleine und verrückte. Jede ist bewertet:
 
 Die Spalte **Prüfung** sagt kurz, warum die Idee so bewertet wurde (siehe die vier Prüffragen im Kapitel Qualität).
 
-## Schmieden
+## Glutesse
 
 | Idee | Wert | Demo? | Prüfung |
 |---|---|---|---|
-| Glühfarben als Hauptanzeige der Hitze | Muss | ✦ | Echt, schön, lehrreich |
-| Anlauffarben beim Anlassen | Muss | ✦ | Einfach zu lernen, schwer zu meistern |
-| Takt und Glutserie | Muss | ✦ | Macht Schmieden körperlich spürbar |
-| Klang verrät Hitze und Treffer | Muss | ✦ | Echte Schmiede hören das auch |
-| Sollform als feine Linie | Muss | ✦ | Ohne Ziel kein Können |
-| Zuschläger (zwei Spieler) | Soll | ✦ wenn Zeit | Bestes Mehrspieler-Erlebnis |
-| Feuerschweißen | Soll | – | Wichtig für Damast, aber schwer |
-| Damast mit einzigartigem Muster | Soll | – | Langzeitziel für Meister |
-| Ruß im Gesicht nach der Arbeit | Kann | ✦ | Kleines Detail mit großer Wirkung |
-| Leerschlag auf den Amboss zum Takthalten | Kann | ✦ | Echte Gewohnheit, macht Klang lebendig |
-| Funken brennen kleine Löcher in die Schürze | Kann | – | Witzig, aber kann nerven |
-| Werkstück fällt bei schlechtem Griff herunter | Kann | – | Physik-Spaß, Risiko Frust |
-| Gesenke für Serienarbeit (Nägel, Kettenringe schneller) | Soll | – | Gegen Langeweile bei Massenware |
-| Wasserhammer an der Mühle | Soll | – | Ausbau-Ziel, schwere Arbeit leichter |
-| Gravur und Ätzen mit Rostkern-Säure | Kann | – | Verbindung Kampf–Handwerk |
-| Schmiedezeichen frei gestalten | Muss | ✦ (einfach) | Identität |
-| Chronik jeder Waffe | Soll | – | Geschichten entstehen von selbst |
-| Werkbuch mit Entdeckungen | Muss | ✦ | Wissen als Fortschritt |
-| Erstentdeckungen in der Zunftchronik | Soll | – | Server-Ruhm |
-| Blasebalg-Lehrling (NPC) als Werkstatt-Ausbau | Kann | – | Bequemlichkeit gegen Geld |
+| Enthüllung mit Lichtfarbe durch die Ofenritzen | Muss | ✦ | Herz des Spiels |
+| Sichtbare Glückstabelle | Muss | ✦ | Fair und ehrlich |
+| Legendär nur mit Erzseele | Muss | ✦ | Macht Erzseelen wertvoll |
+| Einschmelzen (30 % zurück) | Muss | ✦ | Trost und Geldsenke |
+| Werkbuch als Sammelbuch | Muss | ✦ | Langzeitziel für Sammler |
+| Zusätze (Wolfszahn, Rostkern) mit Eigenschaften | Soll | ✦ | Gibt Jagd und Kampf Sinn |
+| Serienbrand (3–5 Durchgänge) | Soll | ✦ (Stufe 3) | Bequemlichkeit |
+| Ruß im Gesicht nach dem Brand | Kann | ✦ | Kleines Detail mit großer Wirkung |
+| Zuschauen bei Enthüllungen anderer Spieler | Soll | – | Gemeinschaftsmoment |
+| Server-Ansage bei Legendär („Brann aus Esseldorf hat eine Legende gezogen!“) | Soll | – | Ruhm, Gesprächsstoff |
+| Glücks-Rangliste (meiste Legenden) | Kann | – | Wettbewerb |
+| Kosmetische Ofen-Skins (Ausbaustufen) | Kann | – | Persönlicher Stil |
+| Glücksbringer-Gegenstände | **Verworfen** | – | Würden das reine Glück verfälschen |
+| Garantie nach X Fehlschlägen | Offen | – | Entwickler wollte reines Glück (siehe Offene Fragen) |
 
 ## Welt
 
@@ -92,9 +86,9 @@ Die Spalte **Prüfung** sagt kurz, warum die Idee so bewertet wurde (siehe die v
 
 | Idee | Wert | Demo? | Prüfung |
 |---|---|---|---|
-| Geschmiedete Werte wirken direkt | Muss | ✦ | Verbindet Handwerk und Kampf |
+| Werte aus der Glutesse wirken direkt | Muss | ✦ | Verbindet Glück und Kampf |
 | Boss nutzt vom Spieler Gebautes (Pumpen) | Soll | ✦ | Starker Moment |
-| Streithammer stark gegen Rostwesen | Muss | ✦ | Grund, verschiedene Waffen zu schmieden |
+| Streithammer stark gegen Rostwesen | Muss | ✦ | Grund, verschiedene Waffen zu sammeln |
 | Halbschwert-Technik | Kann | – | Historisch, für Kenner |
 | Kopfgeld auf Spieler, die Schwächere töten | Soll | – | Fairness |
 | Grab mit Rucksack nach dem Tod | Muss | ✦ | Fairer Verlust |
@@ -104,8 +98,7 @@ Die Spalte **Prüfung** sagt kurz, warum die Idee so bewertet wurde (siehe die v
 | Idee | Wert | Demo? | Prüfung |
 |---|---|---|---|
 | Minimales HUD | Muss | ✦ | Welt sehen |
-| Farbenblind-Modus für Glüh-/Anlauffarben | Muss | ✦ | Barrierefreiheit |
-| Schwierigkeit „Gemütlich“ beim Schmieden | Soll | ✦ | Mehr Spieler erreichen |
+| Farbenblind-Modus für die Enthüllungsfarben | Muss | ✦ | Barrierefreiheit |
 | Fotomodus | Soll | – | Spieler machen Werbung |
 | Werkbuch mit Zeichnungen | Soll | ✦ (einfach) | Stil |
 
@@ -115,7 +108,7 @@ Die Spalte **Prüfung** sagt kurz, warum die Idee so bewertet wurde (siehe die v
 |---|---|---|---|
 | Wärmekarte live auf der Website | Kann | – | Braucht Server |
 | Entwicklungstagebuch jede Woche | Muss | ✦ | Vertrauen |
-| Kurze Schmiede-Videos für soziale Netze | Muss | ✦ | Billigste Werbung |
+| Kurze Enthüllungs-Videos für soziale Netze | Muss | ✦ | Billigste Werbung |
 | Galerie berühmter Spielerklingen | Kann | – | Braucht Server |
 | Presse-Paket | Soll | ✦ | Erleichtert Berichte |
 
@@ -125,6 +118,7 @@ Die Spalte **Prüfung** sagt kurz, warum die Idee so bewertet wurde (siehe die v
 |---|---|
 | Lootboxen | Unfair, Glücksspiel |
 | Kaufbare Erfahrungspunkte | Bezahlen für Stärke |
+| Schmiede-Minispiel (Hammer, Takt, Glühfarben) | Ersetzt durch die Glutesse (Entscheidung 02.12.) |
 | Echte Flüssigkeitssimulation für Pfützen | Viel zu teuer für den Laptop |
 | Charakterstufen (Level 1–60) | Trennt Spieler, passt nicht zu Fertigkeiten |
 | Feste Klassen | Passt nicht zum Handwerk |

@@ -42,8 +42,10 @@ gruppe: Produktion
 | **Erzseele** | Erzbrocken mit Glut; für beseelte Waffen |
 | **Rostfäule** | Krankheit, die Metall frisst und Rostwesen erzeugt |
 | **Wärmekarte** | Weltzustand jeder Region (0–100) |
-| **Glutserie** | Folge von Schlägen im Takt |
-| **Sollform** | Die Zielform eines Rezepts |
+| **Glutesse** | Magischer Schmiedeofen im Zuhause; reines Glück entscheidet das Ergebnis |
+| **Glückstabelle** | Feste Wahrscheinlichkeiten der Qualitätsstufen |
+| **Vorrat** | Alle Gegenstände, die ein Metall hervorbringen kann |
+| **Enthüllung** | Der Moment, in dem die Glutesse aufspringt |
 | **Werkbuch** | Wissensbuch des Spielers |
 | **Zunftchronik** | Ehrentafel des Servers |
 | **Haldmark** | Der Kontinent des Spiels |
